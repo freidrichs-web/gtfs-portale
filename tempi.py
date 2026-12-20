@@ -32,8 +32,8 @@ import urllib3
 from scipy.spatial import cKDTree
 from shapely.geometry import shape
 
-OMI = "https://raw.githubusercontent.com/addisfederico-web/omi-portale/main/dati"
-CENTRI = "https://raw.githubusercontent.com/addisfederico-web/meteo-portale/main/dati/punti_comuni.csv"
+OMI = "https://raw.githubusercontent.com/freidrichs-web/omi-portale/main/dati"
+CENTRI = "https://raw.githubusercontent.com/freidrichs-web/meteo-portale/main/dati/punti_comuni.csv"
 AUTO, PIEDI = "http://localhost:5000", "http://localhost:5001"
 USCITA = os.path.join("dati", "tempi")
 CANDIDATI = 3
@@ -75,7 +75,7 @@ def zone_omi():
     for r in csv.DictReader(io.StringIO(t.text)):
         anag[(r["codice_catastale"], r["zona"])] = r
     zone = []
-    elenco = s.get("https://api.github.com/repos/addisfederico-web/omi-portale/contents/dati/perimetri",
+    elenco = s.get("https://api.github.com/repos/freidrichs-web/omi-portale/contents/dati/perimetri",
                    timeout=120).json()
     for f in elenco:
         if not f["name"].endswith(".geojson.gz"):
