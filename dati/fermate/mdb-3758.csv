@@ -1,0 +1,1301 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3758,Brescia Trasporti S.p.A.,p1,"Brescia, Carpaccio 1",45.512409,10.244332,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,p10,"Roncadelle, F.lli Cervi 67",45.534773,10.163872,bus,1,19,13
+mdb-3758,Brescia Trasporti S.p.A.,p100,"Gussago, Trieste 51",45.578398,10.154629,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,p101,"Gussago, Trieste fr. 51",45.578389,10.154584,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,p102,"Brescia, S. Polo 2",45.522866,10.244309,bus,1,37,0
+mdb-3758,Brescia Trasporti S.p.A.,p103,"Brescia, Valsabbina,Pronto Soccorso",45.559321,10.230364,bus,1,1,0
+mdb-3758,Brescia Trasporti S.p.A.,p104,"Concesio, Aldo Moro,Piscina",45.606731,10.20479,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,p11,"Bovezzo, Dante 12",45.585617,10.240541,bus,1,39,25
+mdb-3758,Brescia Trasporti S.p.A.,p12,"Rezzato, Mazzini",45.51523,10.298426,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,p13,"Brescia, Dodicesima 60,Vill. Sereno",45.514391,10.189964,bus,2,93,49
+mdb-3758,Brescia Trasporti S.p.A.,p14,"Brescia, Piave 227",45.530394,10.250178,bus,2,98,45
+mdb-3758,Brescia Trasporti S.p.A.,p15,"Brescia, Camozzi fr. 37",45.546449,10.209353,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,p16,"Brescia, Malibran fr. 19,Scuole",45.499713,10.16985,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p17,"Brescia, Manzoni 20/a",45.543724,10.209569,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,p18,"Brescia, Torricella Di Sopra 174",45.564216,10.184219,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,p19,"Brescia, Parenzo fr. 6-8",45.523196,10.195214,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,p1a,"Brescia, La Spezia 14",45.524727,10.181897,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,p1b,"Castel Mella, Capolinea",45.504003,10.146898,bus,2,109,60
+mdb-3758,Brescia Trasporti S.p.A.,p1c,"Brescia, S. Eufemia,Italmark",45.517916,10.287382,bus,1,33,18
+mdb-3758,Brescia Trasporti S.p.A.,p1d,"Brescia, Caduti Del Lavoro 67",45.553666,10.189691,bus,2,79,47
+mdb-3758,Brescia Trasporti S.p.A.,p1e,"Brescia, Nona 117,Vill. Sereno",45.511788,10.186814,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,p1f,"Brescia, Pusterla fr. 67",45.543924,10.22959,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p1g,"Poncarale, Roma 43,fr. Cimitero",45.460957,10.179756,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,p1h,"Brescia, Trisia fr. 42",45.540218,10.166071,bus,1,19,13
+mdb-3758,Brescia Trasporti S.p.A.,p1i,"Brescia, S. Gottardo 9,Vedetta",45.542971,10.248207,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p1j,"Brescia, Turati 44,S.Camillo",45.540874,10.231592,bus,2,55,39
+mdb-3758,Brescia Trasporti S.p.A.,p1k,"Borgosatollo, 4 Novembre 132",45.480744,10.239751,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,p1l,"Cellatica, Caporalino,fr. Edicola",45.583122,10.171174,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,p1m,"Brescia, Terza 5,Villaggio Violino",45.544082,10.175213,bus,1,44,25
+mdb-3758,Brescia Trasporti S.p.A.,p1n,"Brescia, Fura fr. 38",45.52538,10.195719,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p1o,"Nave, Brescia 37",45.585826,10.287097,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,p1p,"Brescia, Panoramica 80",45.541091,10.237462,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p1q,"Brescia, XXV Aprile,Carceri",45.532577,10.23012,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,p1r,"Brescia, Zamboni",45.547294,10.207594,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,p1s,"Brescia, Interna fr. 2",45.565347,10.200666,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p1t,"Brescia, Valle Camonica 14-F",45.546607,10.174524,bus,2,101,50
+mdb-3758,Brescia Trasporti S.p.A.,p1u,"Brescia, Seconda 1,Vill. Sereno",45.512169,10.192567,bus,1,60,29
+mdb-3758,Brescia Trasporti S.p.A.,p1v,"Brescia, Zara 12-14",45.532127,10.206781,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,p1w,"Brescia, Orzinuovi 58,Chiesanuova",45.530013,10.186855,bus,2,42,20
+mdb-3758,Brescia Trasporti S.p.A.,p1x,"Barghe, SP237 Guglielmo Marconi",45.680579,10.408879,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,p1y,"Gussago, IV Novembre fr. 32",45.590858,10.156381,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,p1z,"Brescia, Ferrari,ACI",45.514483,10.251406,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,p2,"Brescia, Di Vittorio 28",45.515043,10.157177,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,p20,"Brescia, Torricella Di Sopra 56",45.558631,10.194137,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,p21,"Brescia, Pusterla 23",45.545241,10.223606,bus,5,194,97
+mdb-3758,Brescia Trasporti S.p.A.,p22,"Brescia, C. Cattaneo",45.538647,10.224405,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,p23,"Brescia, Repubblica",45.53458,10.211394,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,p24,"Brescia, Seconda fr. 30,Vill. Sereno",45.510182,10.191856,bus,1,60,29
+mdb-3758,Brescia Trasporti S.p.A.,p25,"Cellatica, Attico,Cimitero",45.57966,10.179046,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,p26,"Brescia, San Zeno",45.492094,10.209892,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,p27,"Brescia, Stocchetta fr. Capolinea",45.584156,10.224377,bus,1,42,27
+mdb-3758,Brescia Trasporti S.p.A.,p28,"Brescia, L. Da Vinci 10",45.545547,10.21955,bus,5,110,52
+mdb-3758,Brescia Trasporti S.p.A.,p29,"Brescia, Parenzo 104",45.52546,10.18508,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p2a,"Castel Mella, Matteotti fr. 27",45.507891,10.145091,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,p2b,"Brescia, Malta,Folzano Capolinea",45.495335,10.203661,bus,1,98,50
+mdb-3758,Brescia Trasporti S.p.A.,p2c,"Brescia, Panoramica 1/a",45.539582,10.232286,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p2d,"Brescia, Prima 140,Vill. Badia",45.549963,10.156504,bus,1,61,23
+mdb-3758,Brescia Trasporti S.p.A.,p2e,"Concesio, Kennedy 5",45.601417,10.225404,bus,1,20,13
+mdb-3758,Brescia Trasporti S.p.A.,p2f,"Brescia, Montesuello 6",45.548579,10.221944,bus,2,51,28
+mdb-3758,Brescia Trasporti S.p.A.,p2g,"Roncadelle, Fermi fr. 41",45.532471,10.146196,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,p2h,"Brescia, Orzinuovi 8,Pietra",45.527721,10.194811,bus,2,42,20
+mdb-3758,Brescia Trasporti S.p.A.,p2i,"Brescia, Violino,Capolinea",45.54128,10.165152,bus,1,35,19
+mdb-3758,Brescia Trasporti S.p.A.,p2j,"Brescia, Repubblica",45.534552,10.21076,bus,3,106,53
+mdb-3758,Brescia Trasporti S.p.A.,p2k,"Brescia, Ospedale,Lato Est",45.555419,10.233347,bus,5,184,98
+mdb-3758,Brescia Trasporti S.p.A.,p2l,"Flero, Umberto I,Scuole",45.484024,10.173564,bus,1,36,23
+mdb-3758,Brescia Trasporti S.p.A.,p2m,"Brescia, Labirinto,Cavalcavia Sud",45.520854,10.192988,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,p2n,"Flero, Manzoni 63",45.496038,10.166364,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p2o,"Brescia, Ottava fr. 48,Vill. Badia",45.55256,10.158249,bus,1,66,25
+mdb-3758,Brescia Trasporti S.p.A.,p2p,"Brescia, Goldoni fr. 51/b",45.525319,10.293165,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,p2q,"Brescia, Fiorentini 29/b",45.512322,10.256616,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p2r,"Brescia, Lippi",45.51458,10.255128,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,p2s,"Roncadelle, Marconi 90",45.527632,10.158819,bus,3,62,34
+mdb-3758,Brescia Trasporti S.p.A.,p2t,"Brescia, Diciottesima 8,Vill. Sereno",45.51136,10.184367,bus,1,59,29
+mdb-3758,Brescia Trasporti S.p.A.,p2u,"Botticino, Speri fr. 129",45.53475,10.306545,bus,2,47,20
+mdb-3758,Brescia Trasporti S.p.A.,p2v,"Brescia, Europa,Politecnico",45.566239,10.237205,bus,1,24,0
+mdb-3758,Brescia Trasporti S.p.A.,p2w,"Brescia, Milano 94",45.545433,10.194713,bus,2,104,51
+mdb-3758,Brescia Trasporti S.p.A.,p2x,"Brescia, Savona 36",45.523773,10.183286,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,p2y,"Brescia, S. M.Battaglia 11",45.536409,10.222019,bus,5,254,126
+mdb-3758,Brescia Trasporti S.p.A.,p2z,"Brescia, S. Polo 207",45.513899,10.250965,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,p3,"Brescia, Bornata 80",45.527716,10.259226,bus,2,112,49
+mdb-3758,Brescia Trasporti S.p.A.,p30,"Botticino, Mazzini 143",45.529125,10.304657,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,p31,"Flero, Quinzano fr. 18",45.495846,10.1623,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,p32,"Brescia, Vill. Sereno,Capolinea",45.508569,10.186808,bus,1,84,35
+mdb-3758,Brescia Trasporti S.p.A.,p33,"Concesio, Bachelet fr. 11",45.611514,10.205662,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,p34,"Brescia, Verrocchio 16",45.523455,10.255695,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,p35,"Brescia, Risorgimento 17-19",45.562328,10.203916,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,p36,"Botticino, S. Gallo fr. 68",45.56607,10.309156,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,p37,"Castel Mella, Santuario 111",45.512421,10.145966,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,p38,"Botticino, S. Gallo fr. 163",45.572212,10.319992,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,p39,"Brescia, Europa fr. 14",45.559422,10.233628,bus,3,89,48
+mdb-3758,Brescia Trasporti S.p.A.,p3a,"Brescia, Dei Mille 33-35,Lotto Sud",45.540149,10.211448,bus,5,194,95
+mdb-3758,Brescia Trasporti S.p.A.,p3b,"Brescia, Dodicesima 23,Vill. Sereno",45.515045,10.190703,bus,2,95,49
+mdb-3758,Brescia Trasporti S.p.A.,p3c,"Brescia, S.Bartolomeo 16",45.556219,10.212616,bus,2,79,39
+mdb-3758,Brescia Trasporti S.p.A.,p3d,"Collebeato, Fermi fr. 5",45.583072,10.210488,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,p3e,"Brescia, Badia 21",45.547269,10.176769,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p3f,"Cellatica, Risorgimento fr. 25,Scuole",45.583349,10.176065,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,p3g,"Concesio, Delle Camerate 57",45.59687,10.229982,bus,1,20,13
+mdb-3758,Brescia Trasporti S.p.A.,p3h,"Flero, XX Settembre fr. 33",45.491674,10.165844,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p3i,"Botticino, S. Gallo fr. 165",45.574531,10.325316,bus,1,5,0
+mdb-3758,Brescia Trasporti S.p.A.,p3j,"Brescia, Goldoni,Scuole",45.521892,10.284323,bus,2,73,28
+mdb-3758,Brescia Trasporti S.p.A.,p3k,"Brescia, Crocifissa Di Rosa fr. 74",45.551613,10.227778,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p3l,"Brescia, Dalmazia fr. 113",45.530308,10.199878,bus,3,94,47
+mdb-3758,Brescia Trasporti S.p.A.,p3m,"Brescia, Noce,Capolinea",45.517941,10.177258,bus,2,103,52
+mdb-3758,Brescia Trasporti S.p.A.,p3n,"Castel Mella, Gramsci fr. 7",45.510757,10.145174,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,p3o,"Brescia, Tamburini 28",45.577942,10.230827,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p3p,"Brescia, Parenzo 162",45.526396,10.181897,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p3q,"Brescia, Rocca dAnfo",45.549338,10.220172,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,p3r,"Brescia, Foppa",45.53466,10.213703,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,p3s,"Brescia, Badia 61",45.547905,10.174541,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p3t,"Roncadelle, Berlinguer 5",45.528132,10.142999,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,p3u,"Concesio, Cottinelli fr. 26/a,Chiesa",45.609258,10.193554,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,p3v,"Botticino, Panoramica fr. 45",45.543122,10.300051,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,p3w,"Serle, Castello fr. 90",45.574882,10.336618,bus,1,5,0
+mdb-3758,Brescia Trasporti S.p.A.,p3x,"Collebeato, Quaglieni 1",45.584297,10.21618,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,p3y,"Brescia, Bevilacqua 12",45.546489,10.198043,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,p3z,"Flero, Don Maestrini",45.468357,10.174964,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,p4,"Brescia, Lamarmora 12",45.524149,10.203367,bus,5,166,73
+mdb-3758,Brescia Trasporti S.p.A.,p40,"Brescia, Re Rotari 19",45.54616,10.169255,bus,2,78,45
+mdb-3758,Brescia Trasporti S.p.A.,p41,"Brescia, Diaz 17",45.5308,10.229578,bus,4,107,50
+mdb-3758,Brescia Trasporti S.p.A.,p42,"Borgosatollo, IV Novembre 57",45.477891,10.240051,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,p43,"Brescia, Stazione,Portici",45.533324,10.212631,bus,9,234,117
+mdb-3758,Brescia Trasporti S.p.A.,p44,"Brescia, Labirinto,Cavalcavia Nord",45.521671,10.195606,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,p45,"Brescia, Togni fr. 40",45.535635,10.203714,bus,2,37,19
+mdb-3758,Brescia Trasporti S.p.A.,p46,"Brescia, S. Faustino 35",45.542451,10.219633,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,p47,"Brescia, Nicolini fr. 15",45.546465,10.195609,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,p48,"Borgosatollo, Molino Vecchio 14",45.476394,10.241237,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,p49,"Brescia, Tadini",45.522552,10.183044,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,p4a,"Botticino, S. Gallo fr. 34",45.561062,10.307237,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,p4b,"Bovezzo, Dei Prati 1",45.589471,10.242296,bus,1,39,25
+mdb-3758,Brescia Trasporti S.p.A.,p4c,"Rezzato, L.Da Vinci, PP.TT.",45.512386,10.323151,bus,1,35,18
+mdb-3758,Brescia Trasporti S.p.A.,p4d,"Borgosatollo, Brescia 41,Piffione",45.491639,10.237324,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,p4e,"Brescia, Cascina Pontevica 50",45.499469,10.206725,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,p4f,"Brescia, Magenta fr. 49",45.535931,10.225369,bus,3,105,47
+mdb-3758,Brescia Trasporti S.p.A.,p4g,"Brescia, Cremona 76",45.526599,10.223431,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p4h,"Rezzato, Leonardo Da Vinci 4,Scuole",45.5132,10.315779,bus,1,35,18
+mdb-3758,Brescia Trasporti S.p.A.,p4i,"Brescia, San Zeno",45.516616,10.215103,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,p4j,"Brescia, Montebaldo 4",45.556019,10.218503,bus,2,51,26
+mdb-3758,Brescia Trasporti S.p.A.,p4k,"Brescia, Schivardi 73-96",45.561986,10.237294,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,p4l,"Brescia, Triumplina 9",45.560444,10.22815,bus,3,38,23
+mdb-3758,Brescia Trasporti S.p.A.,p4m,"Flero, Fiume 60",45.468198,10.175003,bus,1,28,9
+mdb-3758,Brescia Trasporti S.p.A.,p4n,"Botticino, Molini",45.53105,10.309889,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,p4o,"Brescia, Amendola fr. 25",45.520233,10.228337,bus,5,44,19
+mdb-3758,Brescia Trasporti S.p.A.,p4p,"Brescia, Turati fr. 42,S. Camillo",45.540333,10.2315,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,p4q,"Brescia, Di Vittorio 26",45.51691,10.157902,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,p4r,"Brescia, A.Franchi 23",45.555438,10.203886,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,p4s,"Brescia, Verrocchio 201",45.520652,10.257781,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,p4t,"Nave, Trento 148,Valle",45.599796,10.307913,bus,1,31,20
+mdb-3758,Brescia Trasporti S.p.A.,p4u,"Brescia, Stretta 181",45.580388,10.224766,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,p4v,"Brescia, Val Venosta 15",45.555005,10.23812,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,p4w,"Brescia, Cefalonia 39",45.526063,10.21225,bus,3,221,107
+mdb-3758,Brescia Trasporti S.p.A.,p4x,"Brescia, Conicchio 34",45.579453,10.235897,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,p4y,"Brescia, Gadola 57-59",45.57935,10.227647,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,p4z,"Roncadelle, Vittorio Emanuele II",45.529924,10.165619,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,p5,"Brescia, IX 146,Vill. Sereno",45.511882,10.186761,bus,2,97,51
+mdb-3758,Brescia Trasporti S.p.A.,p50,"Concesio, Delle Camerate 109",45.593311,10.228528,bus,2,31,13
+mdb-3758,Brescia Trasporti S.p.A.,p51,"Brescia, Orzinuovi,fr. Ortomercato",45.531613,10.173711,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,p52,"Brescia, Tiepolo fr. 2",45.525036,10.24927,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,p53,"Brescia, Chiusure 331",45.557102,10.195211,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,p54,"Brescia, S. Faustino 76",45.544484,10.220009,bus,1,15,0
+mdb-3758,Brescia Trasporti S.p.A.,p55,"Brescia, Bramante 54",45.523849,10.25122,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,p56,"Brescia, Zanardelli",45.53393,10.21817,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,p57,"Bovezzo, Brede fr. 24",45.592636,10.233785,bus,1,20,13
+mdb-3758,Brescia Trasporti S.p.A.,p58,"Brescia, Del Brolo 20,Vill. Prealpino",45.582858,10.230838,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p59,"Brescia, Montini 28",45.565842,10.245067,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,p5a,"Brescia, Ghislandi fr. 41",45.520223,10.166872,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,p5b,"Brescia, Villa Glori 19,Circoscrizione",45.542032,10.19247,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,p5c,"Brescia, Vittorio Veneto 3",45.548631,10.214348,bus,2,91,43
+mdb-3758,Brescia Trasporti S.p.A.,p5d,"Brescia, Cascina Pontevica",45.498796,10.211898,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,p5e,"Brescia, Panoramica 61",45.541094,10.237884,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p5f,"Brescia, Bornata fr. 60",45.528202,10.258434,bus,2,112,51
+mdb-3758,Brescia Trasporti S.p.A.,p5g,"Brescia, S. Eufemia 106",45.519428,10.281254,bus,1,59,21
+mdb-3758,Brescia Trasporti S.p.A.,p5h,"Brescia, S. Polo 63",45.522286,10.245314,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,p5i,"Borgosatollo, 4 Novembre fr. 259",45.488247,10.238445,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,p5j,"Castel Mella, Santuario 5/a",45.521273,10.149437,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,p5k,"Brescia, XX Settembre 72,Porta Cremona",45.532785,10.222231,bus,2,111,53
+mdb-3758,Brescia Trasporti S.p.A.,p5l,"Brescia, Milano 32",45.543605,10.203933,bus,2,104,51
+mdb-3758,Brescia Trasporti S.p.A.,p5m,"Brescia, Corsica 116",45.527419,10.204756,bus,2,77,38
+mdb-3758,Brescia Trasporti S.p.A.,p5n,"Brescia, Oberdan 7",45.55856,10.224307,bus,2,77,44
+mdb-3758,Brescia Trasporti S.p.A.,p5o,"Botticino, Marconi 84",45.541478,10.320493,bus,2,56,20
+mdb-3758,Brescia Trasporti S.p.A.,p5p,"Borgosatollo, 4 Novembre 192",45.485938,10.238878,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,p5q,"Brescia, Trento 11/b",45.547883,10.220981,bus,3,53,28
+mdb-3758,Brescia Trasporti S.p.A.,p5r,"Brescia, Milano 45",45.545324,10.194875,bus,2,101,48
+mdb-3758,Brescia Trasporti S.p.A.,p5s,"Brescia, San Zeno fr. 152",45.518322,10.216123,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,p5t,"Brescia, A.Cantore fr. 8,ITIS",45.555844,10.216247,bus,3,93,45
+mdb-3758,Brescia Trasporti S.p.A.,p5u,"Brescia, Crotte 5",45.556732,10.19966,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,p5v,"Brescia, Cefalonia 10",45.527224,10.20666,bus,2,59,32
+mdb-3758,Brescia Trasporti S.p.A.,p5w,"Brescia, Oberdan 4/b",45.558494,10.2258,bus,3,76,45
+mdb-3758,Brescia Trasporti S.p.A.,p5x,"Botticino, Marconi 140",45.538126,10.317036,bus,2,54,20
+mdb-3758,Brescia Trasporti S.p.A.,p5y,"Brescia, Rocca dAnfo 7",45.549137,10.220713,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,p5z,"Brescia, Indipendenza 71/b",45.521136,10.274448,bus,2,73,28
+mdb-3758,Brescia Trasporti S.p.A.,p6,"Brescia, Flero 127",45.50646,10.191111,bus,1,35,23
+mdb-3758,Brescia Trasporti S.p.A.,p60,"Brescia, S. DAcquisto fr. 69,Giardini",45.553337,10.216448,bus,3,141,72
+mdb-3758,Brescia Trasporti S.p.A.,p61,"Brescia, Lippi",45.514483,10.255173,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,p62,"Brescia, Del Brolo 54",45.585181,10.23176,bus,1,59,29
+mdb-3758,Brescia Trasporti S.p.A.,p63,"Botticino, S. Gallo fr. 119",45.569928,10.30985,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,p64,"Brescia, S. Polo 69",45.520655,10.246553,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,p65,"Brescia, Cremona",45.524594,10.223145,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p66,"Brescia, Veneto 58",45.55138,10.215561,bus,3,141,72
+mdb-3758,Brescia Trasporti S.p.A.,p67,"Brescia, Cadorna 4-B",45.531935,10.233825,bus,2,38,20
+mdb-3758,Brescia Trasporti S.p.A.,p68,"Brescia, S. Gottardo 11",45.542297,10.244917,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p69,"Brescia, Lamarmora,Metro",45.521496,10.212247,bus,2,110,47
+mdb-3758,Brescia Trasporti S.p.A.,p6a,"Brescia, S. Orsola 76/a",45.520847,10.280143,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,p6b,"Rezzato, Matteotti 135",45.508069,10.312004,bus,1,9,0
+mdb-3758,Brescia Trasporti S.p.A.,p6c,"Brescia, Piave 89",45.53072,10.242195,bus,2,98,45
+mdb-3758,Brescia Trasporti S.p.A.,p6d,"Rezzato, Leonardo Da Vinci fr. 4,Scuole",45.513336,10.31579,bus,1,33,18
+mdb-3758,Brescia Trasporti S.p.A.,p6e,"Brescia, Panoramica 38",45.541919,10.234598,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p6f,"Brescia, Abruzzi 15,Liceo Copernico",45.525577,10.231645,bus,5,43,25
+mdb-3758,Brescia Trasporti S.p.A.,p6g,"Brescia, Inganni 10",45.531206,10.229654,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p6h,"Roncadelle, F.lli Cervi 11",45.530596,10.159803,bus,1,19,13
+mdb-3758,Brescia Trasporti S.p.A.,p6i,"Roncadelle, Roma 15",45.526766,10.149052,bus,2,43,20
+mdb-3758,Brescia Trasporti S.p.A.,p6j,"Brescia, Triumplina 161",45.574495,10.230861,bus,2,55,27
+mdb-3758,Brescia Trasporti S.p.A.,p6k,"Brescia, Caduti Del Lavoro 12",45.551744,10.185738,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,p6l,"Brescia, Europa fr. 30",45.562491,10.234825,bus,2,89,48
+mdb-3758,Brescia Trasporti S.p.A.,p6m,"Brescia, Spalto S. Marco 37/f",45.532808,10.22745,bus,2,90,48
+mdb-3758,Brescia Trasporti S.p.A.,p6n,"Brescia, Cascina Pontevica",45.498758,10.211514,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,p6o,"Brescia, Flero,Carcere",45.500971,10.187139,bus,1,35,23
+mdb-3758,Brescia Trasporti S.p.A.,p6p,"S. Z. Naviglio, Volta,Cavalcavia Est",45.498344,10.227292,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,p6q,"Brescia, Parma 15",45.522946,10.185678,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,p6r,"Brescia, Prima fr. 56,Vill. Prealpino",45.582328,10.232066,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p6s,"Brescia, Venezia 236",45.531444,10.246995,bus,3,94,50
+mdb-3758,Brescia Trasporti S.p.A.,p6t,"Brescia, Oberdan 13",45.559033,10.221472,bus,2,77,44
+mdb-3758,Brescia Trasporti S.p.A.,p6u,"Brescia, Borgosatollo,Area Spettacoli",45.513052,10.229144,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,p6v,"Concesio, Europa,Centro Commerciale",45.587357,10.225647,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,p6w,"Brescia, Spalto S.Marco 49,Porta Venezia",45.535763,10.230978,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,p6x,"Rezzato, IV Novembre 124,CTM",45.512087,10.313633,bus,1,33,18
+mdb-3758,Brescia Trasporti S.p.A.,p6y,"Brescia, Cefalonia,Carnevali",45.524997,10.217675,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,p6z,"Brescia, Europa 30",45.562119,10.23478,bus,2,89,49
+mdb-3758,Brescia Trasporti S.p.A.,p7,"Brescia, Oberdan 50",45.560708,10.210736,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,p70,"Brescia, Triumplina fr. 101",45.572314,10.231661,bus,2,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p71,1232,45.526541,10.159252,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,p72,"Brescia, Flero 29",45.516374,10.195217,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p73,"Concesio, Delle Camerate 100",45.593264,10.22858,bus,1,20,13
+mdb-3758,Brescia Trasporti S.p.A.,p74,"Brescia, A.Franchi 16-18",45.554105,10.209555,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,p75,"Collebeato, Capolinea",45.581669,10.207549,bus,1,72,40
+mdb-3758,Brescia Trasporti S.p.A.,p76,"Brescia, Branze 22",45.563136,10.235667,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p77,"Brescia, Don Bosco,fr. Salesiani",45.529585,10.202089,bus,2,93,46
+mdb-3758,Brescia Trasporti S.p.A.,p78,"Brescia, Della Volta fr. 179",45.5098,10.22504,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,p79,"Brescia, Bettole 54",45.502047,10.261598,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p7a,"Brescia, Giotto 30",45.511899,10.24117,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,p7b,"Brescia, Lechi 16,Porta Venezia",45.535434,10.232441,bus,5,53,20
+mdb-3758,Brescia Trasporti S.p.A.,p7c,"Brescia, Serenissima 37",45.494749,10.271768,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p7d,"Brescia, Scuole,Oratorio",45.565275,10.219211,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,p7e,"Brescia, Fontane 48",45.572908,10.243725,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,p7f,"Nave, Brescia 191",45.583781,10.271219,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,p7g,"Brescia, San Zeno fr. 141",45.518869,10.216328,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,p7h,"Brescia, Tredicesima 109-111,V. Sereno",45.509435,10.183644,bus,1,59,29
+mdb-3758,Brescia Trasporti S.p.A.,p7i,"Brescia, Riccobelli fr. 35",45.558228,10.238431,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,p7j,"Brescia, Corsica 14",45.53236,10.2088,bus,4,144,75
+mdb-3758,Brescia Trasporti S.p.A.,p7k,"Botticino, Longhetta,Scuole",45.531775,10.306943,bus,2,62,20
+mdb-3758,Brescia Trasporti S.p.A.,p7l,"Brescia, Quarta 13, Quartiere Abba",45.560735,10.194069,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p7m,"Brescia, Della Rimembranza 150",45.523427,10.267915,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,p7n,"Brescia, Carducci 43,Scuole Romanino",45.548238,10.197796,bus,2,77,42
+mdb-3758,Brescia Trasporti S.p.A.,p7o,"Brescia, Cefalonia,Parco Gallo",45.527708,10.206395,bus,2,59,31
+mdb-3758,Brescia Trasporti S.p.A.,p7p,"Preseglie, Roma/Fante",45.66907,10.39779,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,p7q,"Brescia, Solferino 33",45.532565,10.218565,bus,3,106,50
+mdb-3758,Brescia Trasporti S.p.A.,p7r,"Brescia, Beccaria,Capolinea",45.548149,10.205022,bus,1,31,0
+mdb-3758,Brescia Trasporti S.p.A.,p7s,"Brescia, Nicolini 6",45.54646,10.195836,bus,3,77,42
+mdb-3758,Brescia Trasporti S.p.A.,p7t,"Brescia, S. Faustino 56",45.542566,10.21987,bus,1,15,0
+mdb-3758,Brescia Trasporti S.p.A.,p7u,"Bovezzo, Dante 50",45.586459,10.236991,bus,1,39,25
+mdb-3758,Brescia Trasporti S.p.A.,p7v,"Botticino, Mazzini fr. 139",45.528846,10.304792,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,p7w,"Brescia, Drammis 49",45.569027,10.209855,bus,1,75,32
+mdb-3758,Brescia Trasporti S.p.A.,p7x,"Brescia, Prima 18,Vill. Badia",45.54896,10.164546,bus,1,63,27
+mdb-3758,Brescia Trasporti S.p.A.,p7y,"Brescia, Agazzi 49",45.569861,10.239291,bus,2,52,27
+mdb-3758,Brescia Trasporti S.p.A.,p7z,"Brescia, San Zeno 138",45.520705,10.217339,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,p8,"Brescia, Montenero 26",45.550185,10.2159,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,p80,"Brescia, Lama",45.567414,10.247703,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,p81,"Brescia, Triumplina 37",45.565844,10.229261,bus,2,55,27
+mdb-3758,Brescia Trasporti S.p.A.,p82,"Brescia, Repubblica",45.534455,10.211229,bus,3,107,54
+mdb-3758,Brescia Trasporti S.p.A.,p83,"Brescia, Vannucci 24",45.51518,10.259262,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,p84,"S. Z. Naviglio, Della Volta fr. 201",45.502979,10.221987,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,p85,"Brescia, Battisti 8,Porta Trento",45.545899,10.22053,bus,2,51,28
+mdb-3758,Brescia Trasporti S.p.A.,p86,"Brescia, Colombo 30",45.555002,10.190538,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p87,"Botticino, Speri 15",45.534911,10.300857,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,p88,"Castel Mella, Dei Caduti 31-51",45.493213,10.156472,bus,1,32,17
+mdb-3758,Brescia Trasporti S.p.A.,p89,"Rezzato, L. Da Vinci 78",45.512603,10.32786,bus,1,35,18
+mdb-3758,Brescia Trasporti S.p.A.,p8a,"Brescia, Del Rione 6",45.498899,10.207934,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,p8b,"Brescia, Magenta 64",45.535757,10.228826,bus,3,105,47
+mdb-3758,Brescia Trasporti S.p.A.,p8c,"Brescia, Settima 54,Vill. Sereno",45.513321,10.190447,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p8d,"Brescia, Panoramica 35,Tomba Del Cane",45.538011,10.238395,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p8e,"Brescia, XXV Aprile 8",45.532317,10.224955,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p8f,"Brescia, Piave 6",45.530916,10.238475,bus,2,97,43
+mdb-3758,Brescia Trasporti S.p.A.,p8g,"Bovezzo, Brede 22",45.593824,10.233613,bus,1,22,12
+mdb-3758,Brescia Trasporti S.p.A.,p8h,"Flero, XX Settembre 57,Capolinea",45.49246,10.161722,bus,1,46,28
+mdb-3758,Brescia Trasporti S.p.A.,p8i,"Brescia, Diaz 5",45.53087,10.225988,bus,3,107,50
+mdb-3758,Brescia Trasporti S.p.A.,p8j,"Concesio, Capolinea",45.607272,10.216243,bus,2,64,27
+mdb-3758,Brescia Trasporti S.p.A.,p8k,"Botticino, Molini fr. 38",45.531011,10.310054,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,p8l,"Brescia, Cremona, Giardini Leonessa",45.520967,10.224466,bus,3,114,50
+mdb-3758,Brescia Trasporti S.p.A.,p8m,"Brescia, Noce",45.523046,10.179305,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,p8n,"Brescia, Spalto S.Marco 7,Porta Cremona",45.533197,10.223867,bus,2,90,48
+mdb-3758,Brescia Trasporti S.p.A.,p8o,"Borgosatollo, Matteotti fr. 36",45.479552,10.238078,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,p8p,"Brescia, Venezia 83",45.531488,10.247364,bus,4,94,50
+mdb-3758,Brescia Trasporti S.p.A.,p8q,"Serle, Castello fr. 42",45.57521,10.335706,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,p8r,"Brescia, Panoramica 120",45.541366,10.238595,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p8s,"Brescia, Triumplina 132",45.574897,10.230913,bus,2,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p8t,"Brescia, Fiorentini fr. 41",45.511822,10.25237,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,p8u,"Brescia, Della Chiesa 26",45.559416,10.196555,bus,2,109,52
+mdb-3758,Brescia Trasporti S.p.A.,p8v,"Brescia, S. Antonio fr. 42",45.574092,10.240041,bus,2,52,27
+mdb-3758,Brescia Trasporti S.p.A.,p8w,"Brescia, Panoramica 84",45.54078,10.237992,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p8x,"Brescia, Marini 1",45.531005,10.251956,bus,1,5,0
+mdb-3758,Brescia Trasporti S.p.A.,p8y,"Brescia, Del Rione 30",45.496871,10.208311,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,p8z,"Concesio, Don Cattina,Cimitero",45.614636,10.202062,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,p9,"Rezzato, Matteotti 26",45.510356,10.312829,bus,1,31,18
+mdb-3758,Brescia Trasporti S.p.A.,p90,"Brescia, Lombroso 52",45.54694,10.225579,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p91,"Caino, Trento/Villa Sera",45.61017,10.314155,bus,1,32,21
+mdb-3758,Brescia Trasporti S.p.A.,p92,"Brescia, Lonati,Lato Sud",45.525863,10.250706,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,p93,"Botticino, Molini",45.533162,10.311886,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,p94,"Bovezzo, dei Prati 33",45.590131,10.237041,bus,1,42,25
+mdb-3758,Brescia Trasporti S.p.A.,p95,"Brescia, Donatello 88-92",45.523283,10.247206,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,p96,"Bovezzo, Brede 24",45.592597,10.233671,bus,1,42,25
+mdb-3758,Brescia Trasporti S.p.A.,p97,"Castel Mella, Dei Caduti 26",45.493741,10.152236,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,p98,"Rezzato, L. Da Vinci,PP.TT.",45.512467,10.322957,bus,1,33,18
+mdb-3758,Brescia Trasporti S.p.A.,p99,"Brescia, Cremona 7-9",45.528977,10.223964,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p9a,"Roncadelle, F.lli Cervi 121",45.537232,10.167052,bus,1,19,13
+mdb-3758,Brescia Trasporti S.p.A.,p9b,"Brescia, S. Polo 42",45.523572,10.244187,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p9c,"Brescia, Orzinuovi 55",45.528069,10.193144,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,p9d,"Brescia, Scuole",45.563559,10.217281,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,p9e,"Brescia, S.Eufemia 54,Metro",45.520433,10.274752,bus,1,59,21
+mdb-3758,Brescia Trasporti S.p.A.,p9f,"Brescia, S. Rocchino 43",45.548269,10.228861,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,p9g,"Brescia, Re Rotari 76",45.543138,10.167538,bus,2,79,47
+mdb-3758,Brescia Trasporti S.p.A.,p9h,"Brescia, San Zeno 268",45.506441,10.214628,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,p9i,"Borgosatollo, Santissima 161",45.469272,10.242117,bus,1,44,23
+mdb-3758,Brescia Trasporti S.p.A.,p9j,"Brescia, Triumplina 90",45.566563,10.229873,bus,2,56,27
+mdb-3758,Brescia Trasporti S.p.A.,p9k,"Brescia, Gadola 32",45.57947,10.227738,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,p9l,"Brescia, S. Gottardo 26,Vedetta",45.54289,10.248658,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,p9m,"Brescia, Maggia 8,Croce Bianca",45.510616,10.235378,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,p9n,"Brescia, Fura fr. 64",45.526716,10.1891,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p9o,"Borgosatollo, Molino Vecchio 179",45.477783,10.253893,bus,1,30,7
+mdb-3758,Brescia Trasporti S.p.A.,p9p,"Roncadelle, Ghislandi",45.531324,10.144129,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,p9q,"Brescia, Della Volta 179",45.510122,10.225164,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,p9r,"Collebeato, Roma,Cimitero",45.579076,10.215671,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,p9s,"Brescia, F.lli Ugoni 4",45.540885,10.210502,bus,6,192,91
+mdb-3758,Brescia Trasporti S.p.A.,p9t,"Rezzato, Giovanni XXIII",45.508708,10.303159,bus,1,9,0
+mdb-3758,Brescia Trasporti S.p.A.,p9u,"Brescia, Settima 4-6,Quartiere Abba",45.561024,10.196419,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,p9v,"Brescia, Oberdan 27",45.560113,10.214561,bus,2,77,44
+mdb-3758,Brescia Trasporti S.p.A.,p9w,"Brescia, Venturi fr. 117,Boninsegna",45.496941,10.167933,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,p9x,"Botticino, S. Gallo 168",45.571569,10.314901,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,p9y,"Brescia, Del Franzone 1-3",45.550883,10.179902,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,p9z,"Brescia, Sanson 37",45.531797,10.254339,bus,1,5,0
+mdb-3758,Brescia Trasporti S.p.A.,pa,"Botticino, Marconi fr. 51",45.541142,10.320268,bus,2,54,20
+mdb-3758,Brescia Trasporti S.p.A.,pa0,"Botticino, Panoramica 81",45.554056,10.304067,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pa1,"Brescia, A.Franchi fr. 20",45.554823,10.206554,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pa2,"Brescia, Vitt. Emanuele II,INPS",45.533916,10.219784,bus,6,204,99
+mdb-3758,Brescia Trasporti S.p.A.,pa3,"Gussago, IV Novembre fr. 102",45.58756,10.156237,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pa4,"Brescia, Cattaneo 45",45.538167,10.227399,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,pa5,"Brescia, Bevilacqua 27",45.546683,10.198086,bus,2,77,42
+mdb-3758,Brescia Trasporti S.p.A.,pa6,"Brescia, Ducco 31",45.553501,10.229477,bus,2,93,50
+mdb-3758,Brescia Trasporti S.p.A.,pa7,"Brescia, Chiusure 4",45.548148,10.183975,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pa8,"Brescia, Altipiani dAsiago 11",45.556138,10.222314,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pa9,"Brescia, San Zeno",45.51686,10.215375,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,paa,"Brescia, San Zeno fr. 192,Colombere",45.509927,10.215548,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,pab,"Brescia, Buozzi 28",45.519079,10.159722,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pac,"Collebeato, Martinengo 14",45.584372,10.212294,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,pad,"Brescia, Venezia 158-160",45.532905,10.242114,bus,3,94,50
+mdb-3758,Brescia Trasporti S.p.A.,pae,"Castenedolo, Monte Pasubio 16/a",45.470124,10.26324,bus,1,30,7
+mdb-3758,Brescia Trasporti S.p.A.,paf,"Botticino, Panoramica fr. 65",45.550756,10.298419,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pag,"Brescia, Lombroso 44",45.54684,10.225401,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pah,"Brescia, Conicchio 14",45.576792,10.233069,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,pai,"Brescia, Labirinto fr. 328",45.510991,10.182355,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,paj,"Brescia, Trisia",45.53958,10.170002,bus,2,66,38
+mdb-3758,Brescia Trasporti S.p.A.,pak,"Castel Mella, Santuario 99",45.516899,10.147508,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,pal,"Brescia, Corsica 175",45.529042,10.206297,bus,3,95,50
+mdb-3758,Brescia Trasporti S.p.A.,pam,"Brescia, Cremona 44",45.527774,10.223586,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pan,"Brescia, Grandi 31",45.516421,10.165927,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pao,"Brescia, Stocchetta,Capolinea",45.584106,10.224503,bus,1,62,29
+mdb-3758,Brescia Trasporti S.p.A.,pap,"Brescia, Risorgimento 30",45.563252,10.201427,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,paq,"Borgosatollo, Rovetta fr. 48",45.473783,10.236773,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,par,"Brescia, S. Eufemia 15",45.52263,10.267926,bus,1,61,23
+mdb-3758,Brescia Trasporti S.p.A.,pas,"Brescia, A.Cantore 9,ITIS",45.555999,10.215922,bus,3,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pat,"Concesio, Mattei fr. 94",45.604447,10.220935,bus,1,20,13
+mdb-3758,Brescia Trasporti S.p.A.,pau,"Brescia, Lamarmora fr. 60",45.52428,10.203445,bus,3,165,74
+mdb-3758,Brescia Trasporti S.p.A.,pav,"Brescia, S. Benedetto 2",45.499523,10.277937,bus,1,44,28
+mdb-3758,Brescia Trasporti S.p.A.,paw,"Brescia, Ghislandi",45.519102,10.171875,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pax,"Brescia, Corsica 87/a",45.53216,10.208706,bus,4,146,76
+mdb-3758,Brescia Trasporti S.p.A.,pay,"Brescia, Badia fr. 113",45.548641,10.168899,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,paz,"Brescia, Montedenno,Mompiano",45.574403,10.241561,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,pb,"Gussago, Bazzani,Capolinea",45.592093,10.154507,bus,1,79,35
+mdb-3758,Brescia Trasporti S.p.A.,pb0,"Flero, Brescia fr. 50",45.493474,10.181575,bus,1,36,23
+mdb-3758,Brescia Trasporti S.p.A.,pb1,"Gussago, Caporalino 47",45.58328,10.159579,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pb2,"Poncarale, Roma 8-10",45.460819,10.175861,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,pb3,"Brescia, Crotte 49",45.557555,10.197005,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pb4,"Brescia, Repubblica",45.534807,10.210938,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pb5,"Brescia, Marconi 14",45.552099,10.224826,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pb6,"Brescia, Foro Boario 11",45.528043,10.236215,bus,2,80,44
+mdb-3758,Brescia Trasporti S.p.A.,pb7,"Brescia, Bramante fr. 218",45.521658,10.251892,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pb8,"Brescia, San Zeno,Teatro Tenda",45.514541,10.215336,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,pb9,"Brescia, Ottava 92,Vill. Badia",45.554099,10.160079,bus,1,66,25
+mdb-3758,Brescia Trasporti S.p.A.,pba,"Botticino, Cavour fr. 42",45.533478,10.297845,bus,2,60,20
+mdb-3758,Brescia Trasporti S.p.A.,pbb,"Brescia, Montini",45.566522,10.24268,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,pbc,"Brescia, Gadola 39",45.576969,10.22778,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,pbd,"Flero, Don Maestrini fr. 51",45.478246,10.178061,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,pbe,"Botticino, Panoramica fr. 51",45.546511,10.298915,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pbf,"Brescia, Prima fr. 24,Vill. Badia",45.548974,10.163877,bus,1,61,25
+mdb-3758,Brescia Trasporti S.p.A.,pbg,"Brescia, Tartaglia 53,Canton DAlbera",45.545935,10.212919,bus,4,91,43
+mdb-3758,Brescia Trasporti S.p.A.,pbh,"Brescia, Ospedale,Staufer",45.555291,10.230508,bus,2,128,70
+mdb-3758,Brescia Trasporti S.p.A.,pbi,"Brescia, Torricella Di Sopra 81",45.561675,10.189168,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pbj,"Brescia, Arici 79",45.508407,10.259176,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pbk,"Caino, SS237 Del Caffaro",45.603285,10.308775,bus,1,31,20
+mdb-3758,Brescia Trasporti S.p.A.,pbl,"Brescia, San Zeno fr. 7",45.501213,10.214106,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,pbm,"Brescia, S. Polo,Margherita dEste",45.514724,10.250512,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pbn,"Brescia, S. Orsola 201",45.530053,10.293906,bus,2,77,29
+mdb-3758,Brescia Trasporti S.p.A.,pbo,"Brescia, Lombroso 2",45.545445,10.224757,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pbp,"Brescia, Chiusure 21/c",45.549835,10.18533,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pbq,"Brescia, Zambaldi 44",45.524294,10.290709,bus,2,63,20
+mdb-3758,Brescia Trasporti S.p.A.,pbr,"Brescia, S. Polo 329",45.506049,10.256929,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pbs,"Brescia, Panoramica 49",45.539493,10.238123,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pbt,"Roncadelle, Marconi 37",45.527743,10.158616,bus,3,64,33
+mdb-3758,Brescia Trasporti S.p.A.,pbu,"Brescia, Fura 36",45.525394,10.195994,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pbv,"Brescia, Torricella Di Sopra fr. Suore",45.564294,10.183519,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pbw,"Brescia, Fornaci 57",45.497324,10.164247,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pbx,"Brescia, Milano 117",45.547078,10.184944,bus,1,61,25
+mdb-3758,Brescia Trasporti S.p.A.,pby,"Brescia, Lamarmora 230",45.520463,10.21515,bus,5,110,46
+mdb-3758,Brescia Trasporti S.p.A.,pbz,"Brescia, S. Eufemia 72",45.51965,10.28082,bus,1,61,23
+mdb-3758,Brescia Trasporti S.p.A.,pc,"Brescia, Crocifissa Di Rosa 60",45.548983,10.2266,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pc0,"Brescia, S.Polo 20,Questura",45.525872,10.242264,bus,2,77,42
+mdb-3758,Brescia Trasporti S.p.A.,pc1,"Brescia, Duca Degli Abruzzi 92,Cimitero",45.516879,10.227912,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,pc2,"Brescia, Stretta 112",45.570128,10.223325,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,pc3,"Roncadelle, Capolinea",45.521224,10.143257,bus,2,86,41
+mdb-3758,Brescia Trasporti S.p.A.,pc4,"Castel Mella, Martiri Della Liberta 6",45.52336,10.152741,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,pc5,"Brescia, Triumplina 57-59",45.56902,10.230977,bus,2,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pc6,"Brescia, V 34,Vill. Sereno",45.516871,10.190539,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pc7,"Castel Mella, Umberto I 7/a",45.49589,10.142419,bus,1,32,17
+mdb-3758,Brescia Trasporti S.p.A.,pc8,"Brescia, Orzinuovi 117",45.530146,10.185908,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,pc9,"Brescia, Dei Mille 47",45.535827,10.211714,bus,4,153,71
+mdb-3758,Brescia Trasporti S.p.A.,pca,"Brescia, Olves Di Prata",45.51515,10.266164,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,pcb,"Brescia, Volturno 62",45.547955,10.207755,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pcc,"Nave, Capolinea",45.586814,10.298074,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pcd,"Brescia, Giotto fr. 2",45.510888,10.238301,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pce,"Brescia, Dalmazia 73-75",45.531658,10.200411,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pcf,"Brescia, Violino,Capolinea",45.542924,10.170707,bus,1,85,49
+mdb-3758,Brescia Trasporti S.p.A.,pcg,"Brescia, Volturno 34-36",45.54726,10.210344,bus,3,110,52
+mdb-3758,Brescia Trasporti S.p.A.,pch,"Brescia, Flero fr. 18",45.522659,10.198901,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pci,"Caino, SS237 Del Caffaro,Ferriera",45.60331,10.30863,bus,1,32,21
+mdb-3758,Brescia Trasporti S.p.A.,pcj,"Brescia, M.Belfiore",45.539441,10.222717,bus,5,232,107
+mdb-3758,Brescia Trasporti S.p.A.,pck,"Brescia, Vittorio Veneto 20",45.549083,10.214614,bus,2,90,44
+mdb-3758,Brescia Trasporti S.p.A.,pcl,"Brescia, Corsica 315",45.52511,10.203061,bus,2,78,39
+mdb-3758,Brescia Trasporti S.p.A.,pcm,"Brescia, Arici 57",45.508968,10.261239,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pcn,"Brescia, V fr. 19,Vill. Sereno",45.51603,10.193006,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pco,"Botticino, S. Gallo fr. 106",45.563767,10.308439,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pcp,"Brescia, Corsica fr. 44-46,ASL",45.530291,10.207414,bus,3,93,49
+mdb-3758,Brescia Trasporti S.p.A.,pcq,"Brescia, Re Rotari 61",45.542913,10.16756,bus,2,78,45
+mdb-3758,Brescia Trasporti S.p.A.,pcr,"Brescia, Flero fr. 131",45.505985,10.190739,bus,1,34,23
+mdb-3758,Brescia Trasporti S.p.A.,pcs,"Borgosatollo, Santissima 78",45.472474,10.241476,bus,1,44,23
+mdb-3758,Brescia Trasporti S.p.A.,pct,"Nave, Zanardelli 73,Cimitero",45.587395,10.258522,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pcu,"Brescia, Gadola fr. 7-9",45.574242,10.226238,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,pcv,"Brescia, Cipani 3",45.550508,10.22285,bus,2,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pcw,"Brescia, S.Eufemia fr. 54,Metro",45.520547,10.274659,bus,1,61,23
+mdb-3758,Brescia Trasporti S.p.A.,pcx,"Brescia, Fontane fr. 19",45.570544,10.242089,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,pcy,"Brescia, Schivardi 48",45.556819,10.234467,bus,4,184,98
+mdb-3758,Brescia Trasporti S.p.A.,pcz,"Brescia, Duca Degli Abruzzi,Cimitero",45.51703,10.22805,bus,2,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pd,"Brescia, Trento 1",45.546763,10.220411,bus,3,53,28
+mdb-3758,Brescia Trasporti S.p.A.,pd0,"Brescia, Venezia 97",45.531286,10.249914,bus,4,94,50
+mdb-3758,Brescia Trasporti S.p.A.,pd1,"Brescia, Duca Degli Abruzzi 2",45.529002,10.233289,bus,2,41,25
+mdb-3758,Brescia Trasporti S.p.A.,pd2,"Brescia, Noce 71",45.523007,10.1795,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pd3,"Brescia, Buffalora 73-75",45.498937,10.27688,bus,1,44,28
+mdb-3758,Brescia Trasporti S.p.A.,pd4,"Roncadelle, M. Della Liberta fr. 6-8",45.523766,10.153515,bus,1,19,13
+mdb-3758,Brescia Trasporti S.p.A.,pd5,"Brescia, Milano 3",45.542223,10.209505,bus,2,101,48
+mdb-3758,Brescia Trasporti S.p.A.,pd6,"Brescia, Parma",45.521585,10.190408,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pd7,"Botticino, S. Gallo 109",45.568354,10.30957,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pd8,"Brescia, Vitt. Emanuele II 9",45.534948,10.214434,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pd9,"Bovezzo, Dei Prati 8",45.589575,10.241927,bus,1,20,13
+mdb-3758,Brescia Trasporti S.p.A.,pda,"Brescia, Livorno 54",45.525566,10.179764,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pdb,"Brescia, Stassano",45.507171,10.159253,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pdc,"Concesio, Pascoli fr. Municipio",45.606336,10.215935,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pdd,"Rezzato, Giovanni XXIII",45.511658,10.300098,bus,1,9,0
+mdb-3758,Brescia Trasporti S.p.A.,pde,"Botticino, Speri,Casa Di Riposo",45.535636,10.304654,bus,2,47,20
+mdb-3758,Brescia Trasporti S.p.A.,pdf,"Brescia, Crotte 18",45.557385,10.197724,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pdg,"Brescia, Porta Venezia",45.536077,10.232771,bus,2,90,50
+mdb-3758,Brescia Trasporti S.p.A.,pdh,"Roncadelle, F.lli Cervi 42",45.53475,10.163942,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,pdi,"Brescia, Trento 15/z",45.549846,10.222074,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,pdj,"Gussago, Caporalino 46",45.583255,10.159459,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pdk,"Brescia, Re Rotari fr. 19",45.546349,10.169262,bus,2,79,47
+mdb-3758,Brescia Trasporti S.p.A.,pdl,"Cellatica, Fantasina 13",45.575567,10.179239,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pdm,"Brescia, Zambaldi fr. 49",45.525575,10.292012,bus,2,77,29
+mdb-3758,Brescia Trasporti S.p.A.,pdn,"Botticino, Marconi",45.539509,10.318229,bus,2,56,20
+mdb-3758,Brescia Trasporti S.p.A.,pdo,"Brescia, Amendola 8-10",45.520272,10.225131,bus,5,44,19
+mdb-3758,Brescia Trasporti S.p.A.,pdp,"Brescia, Corsica 340",45.522624,10.195606,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pdq,"Brescia, Ottava 44,Vill. Badia",45.552502,10.15826,bus,1,61,23
+mdb-3758,Brescia Trasporti S.p.A.,pdr,"Brescia, Malta fr. 12",45.526915,10.215478,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pds,"Flero, Don Maestrini 99",45.471907,10.176917,bus,1,28,9
+mdb-3758,Brescia Trasporti S.p.A.,pdt,"Brescia, A.Franchi,Innse",45.554099,10.20995,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pdu,"Brescia, Venezia 8-13",45.535918,10.233936,bus,5,105,50
+mdb-3758,Brescia Trasporti S.p.A.,pdv,"Botticino, Mazzini",45.533049,10.301191,bus,2,61,20
+mdb-3758,Brescia Trasporti S.p.A.,pdw,"Poncarale, Sorelle Girelli fr. 77",45.459429,10.187384,bus,1,28,9
+mdb-3758,Brescia Trasporti S.p.A.,pdx,"Botticino, Speri fr. 79",45.5354,10.303575,bus,2,47,20
+mdb-3758,Brescia Trasporti S.p.A.,pdy,"Brescia, Solferino 63",45.531481,10.22325,bus,4,178,80
+mdb-3758,Brescia Trasporti S.p.A.,pdz,"Brescia, Maestri del Lavoro 2",45.555521,10.183638,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pe,"Collebeato, Quaglieni",45.582228,10.215588,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,pe0,"Cellatica, Caporalino,Edicola",45.58301,10.16986,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pe1,"Brescia, Toscana 50-52",45.530554,10.204676,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pe2,"Brescia, Lippi 6",45.513899,10.253456,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,pe3,"Brescia, Risorgimento 49",45.563308,10.200805,bus,2,109,52
+mdb-3758,Brescia Trasporti S.p.A.,pe4,"Brescia, Borgosatollo 2",45.513544,10.227837,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,pe5,"Nave, Trento fr. 148,Valle",45.598801,10.308566,bus,1,32,21
+mdb-3758,Brescia Trasporti S.p.A.,pe6,"Cellatica, Caporalino 36/d",45.582529,10.164946,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pe7,"Serle, Castello",45.575279,10.341201,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pe8,"Flero, D. F. Maestrini 9",45.482375,10.178838,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,pe9,"Brescia, Di Vittorio 32",45.512093,10.15608,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pea,"Brescia, Dalmazia 127",45.525753,10.198035,bus,2,122,56
+mdb-3758,Brescia Trasporti S.p.A.,peb,"Brescia, Piave 70",45.530308,10.249926,bus,2,97,43
+mdb-3758,Brescia Trasporti S.p.A.,pec,"Brescia, Del Franzone 31,Clinica S. Anna",45.553279,10.181337,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,ped,"Brescia, Milano fr. 74",45.544653,10.198074,bus,2,101,48
+mdb-3758,Brescia Trasporti S.p.A.,pee,"Borgosatollo, IV Novembre fr. 172",45.483872,10.238701,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,pef,"Brescia, Mario",45.536697,10.23097,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,peg,"Brescia, Duca Degli Abruzzi 84",45.51878,10.228545,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,peh,"Bovezzo, Rota 15,Capolinea",45.592551,10.242662,bus,1,44,24
+mdb-3758,Brescia Trasporti S.p.A.,pei,"Brescia, Della Volta 33",45.514523,10.225688,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pej,"Brescia, Lonati,Lato Nord",45.526022,10.250509,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pek,"Brescia, Goldoni 157",45.530014,10.295304,bus,2,74,29
+mdb-3758,Brescia Trasporti S.p.A.,pel,"Botticino, Carini 82",45.538522,10.30207,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pem,"Brescia, Scarampella 3-5",45.556166,10.190494,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pen,"Brescia, Pusterla 24",45.544887,10.225946,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,peo,"Brescia, Salgari 41",45.525388,10.200792,bus,2,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pep,"Rezzato, Scalabrini 35",45.51606,10.312663,bus,1,26,18
+mdb-3758,Brescia Trasporti S.p.A.,peq,"Rezzato, Giovanni XXIII,Ex Pama",45.507192,10.306304,bus,1,9,0
+mdb-3758,Brescia Trasporti S.p.A.,per,"Brescia, Gadola 7-9",45.574211,10.22613,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,pes,"Brescia, Valle Camonica 10",45.547169,10.180499,bus,2,101,50
+mdb-3758,Brescia Trasporti S.p.A.,pet,"Brescia,Fiumicello,Capolinea",45.547583,10.195219,bus,1,76,39
+mdb-3758,Brescia Trasporti S.p.A.,peu,"Caino, Nazionale SP237",45.607571,10.310955,bus,1,31,20
+mdb-3758,Brescia Trasporti S.p.A.,pev,"Brescia, S. Eufemia 32",45.522614,10.267729,bus,1,59,21
+mdb-3758,Brescia Trasporti S.p.A.,pew,"Brescia, Scarampella 28",45.55611,10.190577,bus,2,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pex,"Brescia, Serenissima",45.494836,10.270732,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pey,"Botticino, Capolinea",45.542721,10.32258,bus,2,110,40
+mdb-3758,Brescia Trasporti S.p.A.,pez,"Brescia, Goldoni fr. 11",45.521883,10.287226,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,pf,"Brescia, Ferrari fr. ACI",45.514527,10.251365,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pf0,"Botticino, Panoramica 67",45.550986,10.298537,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pf1,"Brescia, Cefalonia 56",45.525742,10.212986,bus,3,147,73
+mdb-3758,Brescia Trasporti S.p.A.,pf2,"Brescia, Donatello 204",45.520912,10.248865,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pf3,"Brescia, Panoramica 107",45.541108,10.238604,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pf4,"Flero, Capolinea",45.483452,10.179278,bus,1,42,37
+mdb-3758,Brescia Trasporti S.p.A.,pf5,"Brescia, Milano 166/a",45.547271,10.184424,bus,1,63,27
+mdb-3758,Brescia Trasporti S.p.A.,pf6,"Brescia, Violino Di Sopra 39-41",45.544628,10.172202,bus,1,44,25
+mdb-3758,Brescia Trasporti S.p.A.,pf7,"Brescia, Canovetti",45.56665,10.218116,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,pf8,"Brescia, Costalunga 21-23",45.553489,10.23717,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pf9,"Brescia, Verrocchio,Cimitero",45.523583,10.255753,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pfa,"Brescia, Arici 92",45.508966,10.26094,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pfb,"Brescia, Verrocchio 254",45.520588,10.25774,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pfc,"Brescia, Arici 138-140",45.507652,10.256367,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pfd,"Brescia, Della Volta 81",45.512833,10.226189,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pfe,"Brescia, Oberdan 39",45.560497,10.20997,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pff,"Brescia, Veneto 69",45.553516,10.216239,bus,3,144,71
+mdb-3758,Brescia Trasporti S.p.A.,pfg,"Brescia, Corsica 341",45.524329,10.200654,bus,2,95,49
+mdb-3758,Brescia Trasporti S.p.A.,pfh,"Brescia, Della Volta 6/e",45.518521,10.224738,bus,3,114,50
+mdb-3758,Brescia Trasporti S.p.A.,pfi,"Botticino, Panoramica fr. 81",45.553667,10.304265,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pfj,"Brescia, Caduti Del Lavoro 24-26",45.552503,10.186848,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pfk,"Botticino, Speri 135",45.534992,10.306337,bus,2,47,20
+mdb-3758,Brescia Trasporti S.p.A.,pfl,"Brescia, Labirinto fr. 450",45.505491,10.175194,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pfm,"Brescia, Merisi",45.51656,10.265116,bus,2,79,46
+mdb-3758,Brescia Trasporti S.p.A.,pfn,"Caino, Trieste 3",45.613046,10.316805,bus,1,32,21
+mdb-3758,Brescia Trasporti S.p.A.,pfo,"Brescia, Orzinuovi,Ortomercato",45.531882,10.173347,bus,2,42,20
+mdb-3758,Brescia Trasporti S.p.A.,pfp,"Collebeato, Verdi 4",45.581119,10.213299,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,pfq,"Brescia, Maestri del Lavoro 11",45.554959,10.183905,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pfr,"Brescia, Torricella Di Sopra 15",45.558433,10.194271,bus,2,111,47
+mdb-3758,Brescia Trasporti S.p.A.,pfs,"Brescia, Indipendenza 15",45.523266,10.268609,bus,2,73,28
+mdb-3758,Brescia Trasporti S.p.A.,pft,"Brescia, Gabbiane",45.566844,10.219261,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,pfu,"Brescia, Fornaci 13",45.502216,10.170603,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pfv,"Brescia, Ottava,Vill. Prealpino",45.585017,10.234422,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pfw,"Brescia, Orzinuovi,Zucchini",45.531,10.181959,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,pfx,"Brescia, Panoramica 11",45.54049,10.234599,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pfy,"Brescia, Oberdan 12-C,Ist.Tartaglia",45.559794,10.217603,bus,6,76,45
+mdb-3758,Brescia Trasporti S.p.A.,pfz,"Rezzato, Mazzini",45.51325,10.307168,bus,1,2,0
+mdb-3758,Brescia Trasporti S.p.A.,pg,"Brescia, M.Belfiore",45.53921,10.222817,bus,5,233,107
+mdb-3758,Brescia Trasporti S.p.A.,pg0,"Brescia, Parenzo fr. 32",45.523185,10.192931,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pg1,"Brescia, Dalmazia fr. 59,Distr. carb.",45.529882,10.1995,bus,3,93,46
+mdb-3758,Brescia Trasporti S.p.A.,pg2,"Roncadelle, Marconi,fr. Cimitero",45.529192,10.152377,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,pg3,"Nave, Brescia 108",45.585052,10.281587,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pg4,"Brescia, Bornata fr. 110,Pastori",45.526748,10.262095,bus,2,112,51
+mdb-3758,Brescia Trasporti S.p.A.,pg5,"Brescia, Venezia 65,Boifava",45.532341,10.243842,bus,4,94,50
+mdb-3758,Brescia Trasporti S.p.A.,pg6,"Brescia, Caduti Del Lavoro 114",45.554985,10.193558,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pg7,"Brescia, Oberdan 20/e",45.560463,10.213401,bus,2,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pg8,"Brescia, Del Rione 48",45.495235,10.208531,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,pg9,"Castel Mella, Santuario 4",45.521118,10.149235,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,pga,"Brescia, Genova fr. 54",45.524135,10.185014,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pgb,"Brescia, Fiume 34",45.550693,10.211489,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pgc,"Botticino, Cavour 84",45.531742,10.295768,bus,2,63,20
+mdb-3758,Brescia Trasporti S.p.A.,pgd,"Brescia, Carpaccio 28",45.512594,10.245028,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,pge,"Brescia, Del Brolo 80,Vill. Prealpino",45.587153,10.232421,bus,1,59,29
+mdb-3758,Brescia Trasporti S.p.A.,pgf,"Brescia, S. Orsola fr. 44",45.520628,10.278204,bus,2,73,28
+mdb-3758,Brescia Trasporti S.p.A.,pgg,"Brescia, Caduti Del Lavoro 17",45.551374,10.185466,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pgh,"Brescia, Venezia fr. 94",45.534441,10.237987,bus,4,94,50
+mdb-3758,Brescia Trasporti S.p.A.,pgi,"Brescia, Schivardi 80",45.558933,10.235125,bus,4,95,49
+mdb-3758,Brescia Trasporti S.p.A.,pgj,"Concesio, Camerate,Retro Auchan",45.588378,10.228066,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pgk,"Brescia, Triumplina fr. 70,Ca Noa",45.563836,10.228541,bus,3,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pgl,"Brescia, Foro Boario 4-12",45.527908,10.236845,bus,2,77,42
+mdb-3758,Brescia Trasporti S.p.A.,pgm,"Botticino, S. Gallo fr. 109",45.568304,10.30965,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pgn,"Brescia, Cremona 49",45.52733,10.223635,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pgo,"Brescia, Piave 201",45.530399,10.246917,bus,2,98,45
+mdb-3758,Brescia Trasporti S.p.A.,pgp,"Castenedolo, Monte Pasubio 108",45.477766,10.260409,bus,1,30,7
+mdb-3758,Brescia Trasporti S.p.A.,pgq,"Brescia, Grandi 45",45.513108,10.164354,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pgr,"Brescia, Indipendenza 37",45.521916,10.271717,bus,2,73,28
+mdb-3758,Brescia Trasporti S.p.A.,pgs,"Cellatica, Attico fr. Cimitero",45.579666,10.179207,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pgt,"Brescia, Valle Camonica 19",45.546827,10.17046,bus,2,99,47
+mdb-3758,Brescia Trasporti S.p.A.,pgu,"Brescia, Flero 27",45.516374,10.195092,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pgv,"Brescia, Lippi fr. 6",45.513989,10.253413,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pgw,"Brescia, Dodicesima 42,Vill. Sereno",45.515391,10.190892,bus,2,93,49
+mdb-3758,Brescia Trasporti S.p.A.,pgx,"Brescia, Malta fr. 38",45.49958,10.204734,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,pgy,"Brescia, Labirinto 6",45.522755,10.19672,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pgz,"Brescia, Bornata,Pastori",45.526539,10.262137,bus,4,112,49
+mdb-3758,Brescia Trasporti S.p.A.,ph,"Caino, Trento fr. 19",45.612718,10.316733,bus,1,31,20
+mdb-3758,Brescia Trasporti S.p.A.,ph0,"Brescia, Dal Monte fr. 4",45.555519,10.228083,bus,4,89,48
+mdb-3758,Brescia Trasporti S.p.A.,ph1,"Brescia, Torricella Di Sopra 37",45.559643,10.192423,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,ph2,"Brescia, Cipani 17",45.553166,10.224436,bus,2,0,0
+mdb-3758,Brescia Trasporti S.p.A.,ph3,"Concesio, S. Gervasio 153",45.597767,10.221599,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,ph4,"Brescia, Torricella Di Sopra 112",45.559841,10.192477,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,ph5,"Brescia, Cremona 105",45.525672,10.223375,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,ph6,"Brescia, Goldoni 13",45.521969,10.287154,bus,2,73,28
+mdb-3758,Brescia Trasporti S.p.A.,ph7,"Gussago, IV Novembre fr. 124",45.585352,10.156232,bus,1,33,18
+mdb-3758,Brescia Trasporti S.p.A.,ph8,"Brescia, Zadei 53-55",45.55638,10.224208,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,ph9,"Brescia, Fura 53",45.526049,10.192681,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pha,"Brescia, Volturno fr. 86,Scuole Romanino",45.54918,10.197327,bus,2,112,54
+mdb-3758,Brescia Trasporti S.p.A.,phb,"Brescia, Volturno",45.548691,10.203289,bus,2,71,30
+mdb-3758,Brescia Trasporti S.p.A.,phc,"Brescia, F.Boario",45.528426,10.233514,bus,3,78,43
+mdb-3758,Brescia Trasporti S.p.A.,phd,"Brescia, S. Polo 11,Lonati",45.526736,10.241339,bus,2,80,44
+mdb-3758,Brescia Trasporti S.p.A.,phe,"Brescia, Triumplina 70,Ca Noa",45.563557,10.228645,bus,3,38,22
+mdb-3758,Brescia Trasporti S.p.A.,phf,"Brescia, Orzinuovi 46/a",45.529371,10.189047,bus,2,42,20
+mdb-3758,Brescia Trasporti S.p.A.,phg,"Brescia, Europa fr. Politecnico",45.564878,10.236339,bus,1,24,0
+mdb-3758,Brescia Trasporti S.p.A.,phh,"Brescia, Canovetti 5-7",45.564353,10.216989,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,phi,"Brescia, Giorgione",45.513355,10.249028,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,phj,"Brescia, Stretta 134",45.571811,10.224186,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,phk,"Brescia, Villa",45.521352,10.228748,bus,2,43,20
+mdb-3758,Brescia Trasporti S.p.A.,phl,"Brescia, Branze 38,Lato Nord",45.564114,10.231022,bus,2,94,50
+mdb-3758,Brescia Trasporti S.p.A.,phm,"Botticino, Molini 75",45.52824,10.307234,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,phn,"Roncadelle, Martiri D.Liberta,Farmacia",45.526473,10.158986,bus,1,19,13
+mdb-3758,Brescia Trasporti S.p.A.,pho,"Brescia, Collebeato 36",45.567577,10.209413,bus,1,75,32
+mdb-3758,Brescia Trasporti S.p.A.,php,"Brescia, S. Zeno fr. 93",45.523577,10.218803,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,phq,"Rezzato, Matteotti 62",45.507981,10.311921,bus,1,31,18
+mdb-3758,Brescia Trasporti S.p.A.,phr,"Borgosatollo, IV Novembre 275",45.48826,10.238292,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,phs,"Brescia, Santellone 2",45.548188,10.165765,bus,2,103,50
+mdb-3758,Brescia Trasporti S.p.A.,pht,"Brescia, Prima fr. 120,Vill. Badia",45.549668,10.158463,bus,1,61,25
+mdb-3758,Brescia Trasporti S.p.A.,phu,"Brescia, Goldoni 227",45.527413,10.294141,bus,2,74,29
+mdb-3758,Brescia Trasporti S.p.A.,phv,"Brescia, S. Polo fr. 69",45.520447,10.246601,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,phw,"Borgosatollo, Molino Vecchio fr. 179",45.477736,10.254231,bus,1,30,7
+mdb-3758,Brescia Trasporti S.p.A.,phx,"Serle, Castello 100",45.573335,10.334589,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,phy,"Brescia, Tiboni fr. 43",45.563987,10.203315,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,phz,"Castel Mella, IV Novembre 76",45.501104,10.14733,bus,1,32,17
+mdb-3758,Brescia Trasporti S.p.A.,pi,"Nave, Trento 45,S.Rocco",45.587051,10.294766,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pi0,"Botticino, Marconi 3",45.535325,10.312887,bus,2,56,20
+mdb-3758,Brescia Trasporti S.p.A.,pi1,"Brescia, Saleri fr. 15",45.522516,10.269026,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,pi2,"Brescia, Arici 110",45.508399,10.258931,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pi3,"Borgosatollo, Brescia fr. 75,Piffione",45.492583,10.237223,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pi4,"Bovezzo, Veneto 48",45.587259,10.242372,bus,1,39,25
+mdb-3758,Brescia Trasporti S.p.A.,pi5,"Brescia, Vannucci 21",45.514791,10.257845,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pi6,"Brescia, Malta 12",45.526499,10.214917,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pi7,"Botticino, Cavour 42",45.533595,10.297765,bus,2,63,20
+mdb-3758,Brescia Trasporti S.p.A.,pi8,"Flero, Manzoni 5",45.492624,10.166961,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pi9,"Brescia, Bornata 30",45.529633,10.253537,bus,3,116,49
+mdb-3758,Brescia Trasporti S.p.A.,pia,"Brescia, S. Gottardo 4",45.541212,10.24172,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pib,"Brescia, Rose Di Sotto 111",45.535802,10.194689,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pic,"Brescia, Lunga fr. 2,Breda",45.539705,10.192338,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pid,"Brescia, S.Bartolomeo fr. 16",45.555983,10.212436,bus,2,77,40
+mdb-3758,Brescia Trasporti S.p.A.,pie,"Brescia, Zola 32",45.579419,10.232724,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pif,"Brescia, Bettole 31",45.502483,10.261176,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pig,"Brescia, S. Donino 47",45.558544,10.215911,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,pih,"Brescia, S. Bartolomeo 38",45.558396,10.213434,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pii,"Brescia, Marconi 38/Corvi",45.554911,10.226934,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pij,"Brescia, Togni,Freccia Rossa",45.533802,10.207842,bus,2,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pik,"Brescia, S. Rocchino 22",45.545122,10.22997,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pil,"Poncarale, Roma fr. 37,Cimitero",45.461044,10.178992,bus,1,28,9
+mdb-3758,Brescia Trasporti S.p.A.,pim,"Brescia, Panoramica 137,Medaglioni",45.542319,10.239195,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pin,"Brescia, Goldoni 2-4,Scuole",45.521566,10.28399,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,pio,"Brescia, Labirinto 328",45.510682,10.181631,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pip,"Brescia, Marconi 2/c",45.550619,10.223536,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,piq,"Brescia, Pusterla 45",45.544691,10.227006,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pir,"Brescia, S. Faustino 75",45.543718,10.219661,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,pis,"Collebeato, S. Francesco 11",45.584969,10.220597,bus,1,42,27
+mdb-3758,Brescia Trasporti S.p.A.,pit,"Borgosatollo, Di Vittorio 49",45.475085,10.244829,bus,1,51,23
+mdb-3758,Brescia Trasporti S.p.A.,piu,"Borgosatollo, Di Vittorio fr. 11",45.473858,10.242512,bus,1,18,7
+mdb-3758,Brescia Trasporti S.p.A.,piv,"Botticino, S. Gallo 143",45.571698,10.314066,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,piw,"Brescia, Milano 52",45.544308,10.200005,bus,2,104,51
+mdb-3758,Brescia Trasporti S.p.A.,pix,"Brescia, Europa fr. 80",45.567136,10.237519,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,piy,"S. Z. Naviglio, San Zeno 7-9",45.501183,10.2142,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,piz,"Brescia, Dei Cominazzi 57-59",45.558441,10.192591,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pj,"Brescia, Piave 52/b",45.53027,10.247723,bus,2,97,43
+mdb-3758,Brescia Trasporti S.p.A.,pj0,"Brescia, Triumplina 132",45.568877,10.231104,bus,2,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pj1,"Brescia, S. Bartolomeo 23/b",45.558722,10.21338,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pj2,"Brescia, Maggia fr. 8",45.510863,10.235064,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pj3,"Brescia, Saffi,Stazione FS",45.533116,10.21267,bus,5,152,70
+mdb-3758,Brescia Trasporti S.p.A.,pj4,"Brescia, Veneto 25",45.550552,10.215104,bus,3,144,71
+mdb-3758,Brescia Trasporti S.p.A.,pj5,"Nave, Trento fr. 45,S.Rocco",45.586918,10.294569,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,pj6,"Brescia, A.Franchi",45.555535,10.203916,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pj7,"Brescia, Cremona 284,Sperimentale",45.522719,10.22322,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pj8,"Poncarale, Girelli fr. 17",45.460894,10.182867,bus,1,28,9
+mdb-3758,Brescia Trasporti S.p.A.,pj9,"Brescia, Masaccio 29",45.523902,10.253601,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pja,"Brescia, S.Bartolomeo 4",45.554527,10.211991,bus,2,79,39
+mdb-3758,Brescia Trasporti S.p.A.,pjb,"Brescia, Panoramica 28",45.542109,10.233229,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pjc,"Brescia, Re Rotari 98",45.541588,10.166468,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pjd,"Brescia, Piave 17",45.531085,10.238164,bus,2,98,45
+mdb-3758,Brescia Trasporti S.p.A.,pje,"Brescia, L. Di Toscana",45.544744,10.213303,bus,4,90,44
+mdb-3758,Brescia Trasporti S.p.A.,pjf,"Botticino, Speri",45.535111,10.301776,bus,2,47,20
+mdb-3758,Brescia Trasporti S.p.A.,pjg,"Brescia, Cremona 197,Giardini Leonessa",45.520858,10.224639,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pjh,"S. Z. Naviglio, Volta,Cavalcavia Ovest",45.498505,10.227298,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pji,"Brescia, Salgari fr. 41",45.526119,10.199892,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pjj,"Brescia, Zara 39",45.532241,10.20605,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pjk,"Brescia, Di Vittorio 52-54",45.508546,10.155011,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pjl,"Bovezzo, Veneto 31",45.587734,10.242569,bus,1,40,25
+mdb-3758,Brescia Trasporti S.p.A.,pjm,"Brescia, Cipro 76",45.523735,10.210468,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pjn,"Brescia, Milano 138/d",45.546229,10.190121,bus,1,63,27
+mdb-3758,Brescia Trasporti S.p.A.,pjo,"Brescia, Stretta 148",45.573141,10.224511,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,pjp,"Brescia, Della Volta 21",45.518601,10.224928,bus,5,110,46
+mdb-3758,Brescia Trasporti S.p.A.,pjq,"Brescia, S. Rocchino 52",45.548702,10.228942,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pjr,"Brescia, Fossabagni,Galleria Speri",45.544497,10.224442,bus,5,233,107
+mdb-3758,Brescia Trasporti S.p.A.,pjs,"Brescia, Panoramica 19",45.542072,10.233097,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pjt,"Brescia, S. Gottardo 126,Medaglioni",45.542329,10.239081,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pju,"Collebeato, De Gasperi",45.579211,10.213433,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,pjv,"Brescia, Genova 26",45.526624,10.186405,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pjw,"Brescia, Gussalli 13",45.509379,10.161575,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pjx,"Cellatica, Bertulli 12",45.582936,10.179149,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pjy,"Caino, Nazionale SP237/S.Rocco",45.607357,10.310736,bus,1,32,21
+mdb-3758,Brescia Trasporti S.p.A.,pjz,"Brescia, Solferino 17/c",45.533244,10.215839,bus,4,68,30
+mdb-3758,Brescia Trasporti S.p.A.,pk,"Brescia, Gamba,Campo Calcio",45.558488,10.218783,bus,2,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pk0,"Roncadelle, F.lli Cervi fr. 25",45.531535,10.160471,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,pk1,"Brescia, Cavalcavia Kennedy",45.532233,10.21757,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pk2,"Brescia, Ambaraga 124",45.56895,10.241289,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,pk3,"Rezzato, S. Eufemia,SS11 Continente",45.515594,10.297159,bus,1,33,18
+mdb-3758,Brescia Trasporti S.p.A.,pk4,"Brescia, Bissolati 6",45.520188,10.229937,bus,4,41,16
+mdb-3758,Brescia Trasporti S.p.A.,pk5,"Brescia, S.Polo 108",45.516424,10.249676,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pk6,"Poncarale, Sorelle Girelli 67",45.460644,10.18357,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,pk7,"Brescia, Risorgimento 8/b",45.562402,10.204041,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pk8,"Flero, Brescia 19",45.489985,10.176922,bus,1,36,23
+mdb-3758,Brescia Trasporti S.p.A.,pk9,"Brescia, Badia 113",45.548574,10.169613,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pka,"Brescia, Solferino 55/a",45.532026,10.221024,bus,4,178,80
+mdb-3758,Brescia Trasporti S.p.A.,pkb,"Brescia, Della Chiesa 23",45.560033,10.196694,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pkc,"Brescia, Della Chiesa 53",45.562919,10.198316,bus,2,109,53
+mdb-3758,Brescia Trasporti S.p.A.,pkd,"Brescia, S.Polo 167",45.516763,10.249542,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pke,"Brescia, Duca DAosta fr. 3-5",45.530957,10.23439,bus,3,136,63
+mdb-3758,Brescia Trasporti S.p.A.,pkf,"Brescia, Duca Degli Abruzzi 13",45.527972,10.232869,bus,2,43,25
+mdb-3758,Brescia Trasporti S.p.A.,pkg,"Brescia, Brusato 22",45.538397,10.229728,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,pkh,"Brescia, XX Settembre fr. 22",45.533554,10.218869,bus,3,132,68
+mdb-3758,Brescia Trasporti S.p.A.,pki,"Brescia, Malta 49",45.494421,10.205956,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,pkj,"Brescia, Fossa Bagni,Galleria",45.544174,10.224233,bus,6,249,124
+mdb-3758,Brescia Trasporti S.p.A.,pkk,"Brescia, Conicchio 17",45.5766,10.232747,bus,2,93,48
+mdb-3758,Brescia Trasporti S.p.A.,pkl,"Brescia, Prima 68,Vill. Badia",45.549443,10.160576,bus,1,63,27
+mdb-3758,Brescia Trasporti S.p.A.,pkm,"Nave, Brescia,Muratello",45.584087,10.275578,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,pkn,"Brescia, Ragazzi Del 99 fr. 40",45.567316,10.207686,bus,1,75,32
+mdb-3758,Brescia Trasporti S.p.A.,pko,"Brescia, Oberdan fr. 12,Ist.Tartaglia",45.559574,10.218036,bus,5,77,44
+mdb-3758,Brescia Trasporti S.p.A.,pkp,"Brescia, Cremona 171,Sperimentale",45.522947,10.223261,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pkq,"Collebeato, Moro fr. 6",45.586983,10.215544,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,pkr,"Brescia, Del Gallo 13",45.569272,10.220094,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,pks,"Brescia, Panoramica 55",45.540783,10.237575,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pkt,"Brescia, Corsica 259",45.527555,10.205078,bus,2,78,39
+mdb-3758,Brescia Trasporti S.p.A.,pku,"Brescia, Torricella Di Sopra fr. 81",45.562138,10.188499,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pkv,"Brescia, Crocifissa Di Rosa 74",45.55168,10.227675,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pkw,"Cellatica, Fantasina fr. 70",45.57059,10.179765,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pkx,"Brescia, Togni 31,Freccia Rossa",45.53401,10.207428,bus,2,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pky,"Roncadelle, F.lli Cervi fr. 121",45.537717,10.168479,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,pkz,"Brescia, Gramsci 14",45.535891,10.218636,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pl,"Botticino, S. Gallo 119",45.57034,10.310331,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pl0,"Brescia, Ugoni,Freccia Rossa",45.535688,10.21062,bus,5,152,68
+mdb-3758,Brescia Trasporti S.p.A.,pl1,"Flero, XXV Aprile fr. 165",45.493234,10.182548,bus,1,35,23
+mdb-3758,Brescia Trasporti S.p.A.,pl2,"Brescia, Re Rotari 113",45.5413,10.166342,bus,2,62,36
+mdb-3758,Brescia Trasporti S.p.A.,pl3,"Brescia, Villa Glori 10",45.544685,10.193397,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pl4,"Brescia, XX Settembre 48",45.533361,10.219164,bus,2,111,53
+mdb-3758,Brescia Trasporti S.p.A.,pl5,"Brescia, Caduti Del Lavoro 159",45.555138,10.193688,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pl6,"Brescia, San Zeno",45.51453,10.215636,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,pl7,"Botticino, Longhetta,Scuole",45.531956,10.307309,bus,2,60,20
+mdb-3758,Brescia Trasporti S.p.A.,pl8,"Brescia, Vill. Prealpino,Capolinea",45.586656,10.234966,bus,1,74,31
+mdb-3758,Brescia Trasporti S.p.A.,pl9,"Brescia, Venezia 94",45.534487,10.237707,bus,3,94,50
+mdb-3758,Brescia Trasporti S.p.A.,pla,"Brescia, Venezia 196",45.532186,10.244131,bus,3,94,50
+mdb-3758,Brescia Trasporti S.p.A.,plb,"Brescia, Merisi",45.515218,10.263034,bus,2,77,45
+mdb-3758,Brescia Trasporti S.p.A.,plc,"Brescia, Corsica 204,Flaminia",45.524488,10.201017,bus,2,93,49
+mdb-3758,Brescia Trasporti S.p.A.,pld,"Castenedolo, Monte Pasubio fr. 16",45.470061,10.263154,bus,1,30,7
+mdb-3758,Brescia Trasporti S.p.A.,ple,"Collebeato, Togliatti",45.580658,10.211058,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,plf,"Bovezzo, Dei Prati 58",45.590256,10.236677,bus,1,20,13
+mdb-3758,Brescia Trasporti S.p.A.,plg,"Brescia, Volturno fr. 36",45.547074,10.21078,bus,3,109,52
+mdb-3758,Brescia Trasporti S.p.A.,plh,"Brescia, Piave 40",45.530583,10.242923,bus,2,97,43
+mdb-3758,Brescia Trasporti S.p.A.,pli,"Brescia, Europa 39,Politecnico",45.564603,10.236039,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,plj,"Rezzato, L. Da Vinci",45.512675,10.328143,bus,1,33,18
+mdb-3758,Brescia Trasporti S.p.A.,plk,"Brescia, Schivardi 96",45.561401,10.236978,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pll,"Brescia, Scuole fr. 12",45.561813,10.2149,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,plm,"Brescia, Balestrieri, Copernico",45.524342,10.232468,bus,7,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pln,"Brescia, Dei Cominazzi 56",45.55843,10.192772,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,plo,"Brescia, Valle Camonica fr. 15",45.546538,10.174035,bus,2,99,47
+mdb-3758,Brescia Trasporti S.p.A.,plp,"Brescia, Bornata 117",45.525981,10.263808,bus,3,112,51
+mdb-3758,Brescia Trasporti S.p.A.,plq,"Cellatica, Caporalino fr. 34",45.582449,10.165085,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,plr,"Brescia, Della Volta fr. 97",45.512258,10.22567,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,pls,"Brescia, Buffalora 87",45.496896,10.274315,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,plt,"Rezzato, Amendola",45.510844,10.305693,bus,1,31,18
+mdb-3758,Brescia Trasporti S.p.A.,plu,"Brescia, Panoramica 2",45.539616,10.232525,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,plv,"Collebeato, S. Francesco 51",45.585022,10.220721,bus,1,39,24
+mdb-3758,Brescia Trasporti S.p.A.,plw,"Caino, Nazionale 65",45.613305,10.321785,bus,1,63,41
+mdb-3758,Brescia Trasporti S.p.A.,plx,"Brescia, Cantore fr. 28",45.555699,10.217417,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,ply,"Concesio, Montini 26/a",45.607533,10.21291,bus,2,44,14
+mdb-3758,Brescia Trasporti S.p.A.,plz,"Cellatica, Risorgimento 14",45.583163,10.175485,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pm,"Brescia, Leonardo Da Vinci 9",45.545361,10.219599,bus,4,109,52
+mdb-3758,Brescia Trasporti S.p.A.,pm0,"Serle, Castello fr. 100",45.573404,10.334578,bus,1,5,0
+mdb-3758,Brescia Trasporti S.p.A.,pm1,"Roncadelle, Marconi,Cimitero",45.529232,10.152392,bus,2,42,20
+mdb-3758,Brescia Trasporti S.p.A.,pm2,"Castenedolo, Monte Pasubio fr. 108",45.477294,10.260431,bus,1,30,7
+mdb-3758,Brescia Trasporti S.p.A.,pm3,"Flero, XXV Aprile 114",45.487949,10.180791,bus,1,35,23
+mdb-3758,Brescia Trasporti S.p.A.,pm4,"Brescia, Trisia 56",45.540319,10.165953,bus,2,66,38
+mdb-3758,Brescia Trasporti S.p.A.,pm5,"Brescia, Lamarmora 138/a",45.521244,10.212296,bus,5,110,46
+mdb-3758,Brescia Trasporti S.p.A.,pm6,"Brescia, Vaiarini 1",45.532375,10.234569,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pm7,"Borgosatollo, S. ,Capolinea",45.466141,10.242673,bus,1,47,32
+mdb-3758,Brescia Trasporti S.p.A.,pm8,"Brescia, Gadola fr. 41-43",45.577853,10.227819,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,pm9,"Brescia, Orzinuovi 76",45.53141,10.181705,bus,2,42,20
+mdb-3758,Brescia Trasporti S.p.A.,pma,"Brescia, Altipiani dAsiago 20",45.555938,10.222167,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,pmb,"Borgosatollo, Facchi fr. 49",45.473069,10.23922,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pmc,"Brescia, S.Bartolomeo 4,Medie Fermi",45.554277,10.211822,bus,2,77,40
+mdb-3758,Brescia Trasporti S.p.A.,pmd,"Brescia, Panoramica 115",45.543051,10.237716,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pme,"Concesio, Kennedy fr. 41",45.599117,10.228274,bus,2,31,13
+mdb-3758,Brescia Trasporti S.p.A.,pmf,"Brescia, Fura 64/a",45.52677,10.189019,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pmg,"Brescia, Orzinuovi 71-73",45.528957,10.190078,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,pmh,"Brescia, Malta 73",45.492119,10.20547,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,pmi,"Botticino, Molini fr. 67",45.52885,10.307762,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,pmj,"Brescia, Baresani",45.494169,10.210203,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,pmk,"Nave, Brescia fr. 43",45.58592,10.287347,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pml,"Brescia, Dodicesima 37,Vill. Sereno",45.513074,10.189107,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pmm,"Brescia, Saleri fr. 49",45.521544,10.272001,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,pmn,"Brescia, Volturno",45.547885,10.207475,bus,3,86,30
+mdb-3758,Brescia Trasporti S.p.A.,pmo,"Brescia, Seriola Vescovada,Cimitero",45.498225,10.281057,bus,1,44,28
+mdb-3758,Brescia Trasporti S.p.A.,pmp,"Botticino, Mazzini 55/a",45.532747,10.301962,bus,1,21,0
+mdb-3758,Brescia Trasporti S.p.A.,pmq,"Brescia, Panoramica 23",45.541791,10.235045,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pmr,"Brescia, Villa Glori 5/a",45.545027,10.193636,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pms,"Brescia, Divisione Acqui 27",45.535914,10.200501,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pmt,"Brescia, Dal Monte 6",45.555425,10.228206,bus,2,90,48
+mdb-3758,Brescia Trasporti S.p.A.,pmu,"Brescia, Divisione Acqui 105",45.536868,10.196256,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pmv,"Brescia, Verziano",45.501655,10.172528,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pmw,"Brescia, Verrocchio Metro",45.518479,10.258921,bus,1,76,39
+mdb-3758,Brescia Trasporti S.p.A.,pmx,"S. Z. Naviglio, Brescia 34",45.495312,10.23497,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pmy,"Brescia, Lonati 12-16",45.525772,10.246331,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pmz,"Brescia, Serenissima,Capolinea",45.496876,10.274055,bus,1,85,52
+mdb-3758,Brescia Trasporti S.p.A.,pn,"Brescia, Collebeato,Edicola",45.565499,10.207347,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pn0,"Brescia, Chiesanuova,Capolinea",45.527607,10.177552,bus,1,142,60
+mdb-3758,Brescia Trasporti S.p.A.,pn1,"Botticino, S. Gallo fr. 5",45.556178,10.305006,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pn2,"Brescia, Tartaglia 47",45.544046,10.211928,bus,4,91,43
+mdb-3758,Brescia Trasporti S.p.A.,pn3,"Brescia, Cipani 39",45.555158,10.225475,bus,2,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pn4,"Roncadelle, V.Emanuele II 39",45.529898,10.165494,bus,2,42,20
+mdb-3758,Brescia Trasporti S.p.A.,pn5,"Brescia, V 19,Vill. Sereno",45.515876,10.193089,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pn6,"Brescia, Conicchio/S.Antonio",45.578242,10.234463,bus,2,93,48
+mdb-3758,Brescia Trasporti S.p.A.,pn7,"Brescia, Lonati fr. 12-16",45.525744,10.246078,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pn8,"Poncarale, Roma 15,Scuole",45.460916,10.175539,bus,1,28,9
+mdb-3758,Brescia Trasporti S.p.A.,pn9,"Brescia, Giotto 2",45.511019,10.238862,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,pna,"Brescia, Flero,fr. Carcere",45.500291,10.186525,bus,1,34,23
+mdb-3758,Brescia Trasporti S.p.A.,pnb,"Borgosatollo, Santissima 97",45.471841,10.241773,bus,1,44,23
+mdb-3758,Brescia Trasporti S.p.A.,pnc,"Brescia, Chiusure 234/b",45.556521,10.19508,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pnd,"Brescia, Tovini 21-23,Vill. Prealpino",45.582695,10.233191,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pne,"Botticino, S. Gallo 163",45.572251,10.32007,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pnf,"Brescia, Divisione Acqui 76",45.537021,10.195911,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,png,"Brescia, Fiume fr. 30",45.550474,10.211203,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pnh,"Brescia, S. Donino 34",45.558944,10.214453,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,pni,"Brescia, Giotto 1",45.511723,10.240383,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pnj,"Brescia, Solferino fr. 67",45.531384,10.22353,bus,2,63,24
+mdb-3758,Brescia Trasporti S.p.A.,pnk,"Botticino, Panoramica 45",45.543181,10.299993,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pnl,"Brescia, Dei Mille 41/b",45.538148,10.210898,bus,4,153,71
+mdb-3758,Brescia Trasporti S.p.A.,pnm,"Nave, Trento 62,Mitria",45.589905,10.305863,bus,1,31,20
+mdb-3758,Brescia Trasporti S.p.A.,pnn,"Brescia, Del Franzone 54,Clinica S. Anna",45.553646,10.181563,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pno,"Brescia, Indipendenza 78",45.520997,10.274698,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,pnp,"Brescia, Labirinto fr. 6",45.522772,10.196909,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pnq,"Flero, XXV Aprile fr. 15",45.485407,10.179992,bus,1,35,23
+mdb-3758,Brescia Trasporti S.p.A.,pnr,"Brescia, Valle Camonica 9",45.547185,10.181224,bus,2,99,47
+mdb-3758,Brescia Trasporti S.p.A.,pns,"Brescia, Schivardi 88",45.560091,10.235903,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pnt,"Brescia, Roma",45.528169,10.182686,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pnu,"Brescia, Stretta fr. 142",45.572494,10.224202,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,pnv,"Brescia, Valcamonica,Capolinea",45.548456,10.155174,bus,1,129,54
+mdb-3758,Brescia Trasporti S.p.A.,pnw,"Brescia, Gramsci 35,Controstrada",45.535093,10.218526,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pnx,"Rezzato, Giovanni XXIII 61",45.516942,10.302901,bus,1,25,17
+mdb-3758,Brescia Trasporti S.p.A.,pny,"Brescia, Arici 33-35",45.510933,10.261348,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pnz,"Brescia, Della Rimembranza 123",45.523941,10.267013,bus,2,73,28
+mdb-3758,Brescia Trasporti S.p.A.,po,"Brescia, Saffi 10",45.533163,10.217734,bus,3,60,35
+mdb-3758,Brescia Trasporti S.p.A.,po0,"Botticino, Panoramica 47/e",45.546014,10.298851,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,po1,"Brescia, Della Stazione fr. 48-50",45.533046,10.212367,bus,4,37,19
+mdb-3758,Brescia Trasporti S.p.A.,po2,"Brescia, S.Polo 33,Questura",45.525594,10.242728,bus,2,80,44
+mdb-3758,Brescia Trasporti S.p.A.,po3,"Nave, Zanardelli fr. 61/l",45.587689,10.257805,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,po4,"Concesio, Pascoli,Municipio",45.606416,10.215933,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,po5,"Roncadelle, Berlinguer",45.524307,10.142102,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,po6,"Brescia, Bornata 60,Whurer",45.528255,10.257398,bus,2,112,49
+mdb-3758,Brescia Trasporti S.p.A.,po7,"Brescia, Sanson 9",45.530491,10.257337,bus,1,5,0
+mdb-3758,Brescia Trasporti S.p.A.,po8,"Brescia, Corsica 192",45.525235,10.203039,bus,2,77,38
+mdb-3758,Brescia Trasporti S.p.A.,po9,"Rezzato, Matteotti fr. 74",45.505889,10.311665,bus,1,9,0
+mdb-3758,Brescia Trasporti S.p.A.,poa,"Brescia, S. Polo 250",45.506063,10.256743,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pob,"Brescia, Zadei 50",45.556175,10.224744,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,poc,"Brescia, Ghislandi 6",45.518213,10.17695,bus,1,48,0
+mdb-3758,Brescia Trasporti S.p.A.,pod,"Concesio, Kennedy 41",45.59925,10.228268,bus,1,20,13
+mdb-3758,Brescia Trasporti S.p.A.,poe,"Brescia, Togni 42",45.53578,10.203522,bus,2,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pof,"Cellatica, Martiri Della Liberta 5",45.584033,10.180327,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pog,"Brescia, Dalmazia fr. 127",45.525542,10.197791,bus,2,122,56
+mdb-3758,Brescia Trasporti S.p.A.,poh,"Brescia, Abruzzi 14,Liceo Copernico",45.52558,10.231562,bus,6,41,25
+mdb-3758,Brescia Trasporti S.p.A.,poi,"Brescia, San Zeno 184,Colombere",45.509769,10.215406,bus,1,48,25
+mdb-3758,Brescia Trasporti S.p.A.,poj,"Brescia, S. Rocchino 9",45.544952,10.229909,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pok,"Brescia, Duca Degli Abruzzi fr. 47",45.523041,10.230012,bus,3,80,42
+mdb-3758,Brescia Trasporti S.p.A.,pol,"Brescia, Melzi fr. 11",45.569891,10.222344,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,pom,"Brescia, Orzinuovi 101,Chiesanuova",45.529777,10.18725,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,pon,"Brescia, Tamburini 61",45.5807,10.232186,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,poo,"Brescia, Colombo 10",45.553608,10.191585,bus,2,112,54
+mdb-3758,Brescia Trasporti S.p.A.,pop,"Castel Mella, Santuario 58/h",45.517052,10.147477,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,poq,"Castel Mella, Marconi fr. 78",45.501088,10.145652,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,por,"Brescia, Panoramica 103",45.539486,10.239284,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pos,"Poncarale, Capolinea",45.459149,10.191709,bus,1,57,18
+mdb-3758,Brescia Trasporti S.p.A.,pot,"Brescia, S. Zeno 93",45.523772,10.219125,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,pou,"Brescia, Triumplina 105",45.571908,10.231517,bus,2,55,27
+mdb-3758,Brescia Trasporti S.p.A.,pov,"Brescia, Verrocchio 184",45.521724,10.256937,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pow,"Collebeato, Borghini fr. 2",45.584161,10.21376,bus,1,36,20
+mdb-3758,Brescia Trasporti S.p.A.,pox,"Brescia, Chiusure 7",45.548666,10.184305,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,poy,"Poncarale, Sorelle Girelli fr. 15",45.459319,10.187698,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,poz,"Brescia, Poliambulanza,Capolinea",45.520263,10.234974,bus,7,81,33
+mdb-3758,Brescia Trasporti S.p.A.,pp,"Botticino, S. Gallo 134",45.566523,10.309328,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pp0,"Brescia, Oberdan 6/r",45.559175,10.221655,bus,3,76,45
+mdb-3758,Brescia Trasporti S.p.A.,pp1,"Brescia, Albertano Da Brescia 5",45.547796,10.179469,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pp2,"Rezzato, Almici 75",45.518681,10.305607,bus,1,26,18
+mdb-3758,Brescia Trasporti S.p.A.,pp3,"Brescia, Branze 43,Lato Sud",45.563799,10.231746,bus,2,93,49
+mdb-3758,Brescia Trasporti S.p.A.,pp4,"Brescia, Vittorio E. II 35",45.534438,10.217108,bus,2,77,42
+mdb-3758,Brescia Trasporti S.p.A.,pp5,"Brescia, Trisia",45.539482,10.170094,bus,1,19,13
+mdb-3758,Brescia Trasporti S.p.A.,pp6,"Brescia, Fura Fronte 82",45.527343,10.186601,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pp7,"Concesio, Mazzini fr. 82",45.609347,10.198495,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pp8,"Bovezzo, Battisti 34",45.594295,10.237863,bus,1,22,12
+mdb-3758,Brescia Trasporti S.p.A.,pp9,"Brescia, Sanson",45.530008,10.259437,bus,1,5,0
+mdb-3758,Brescia Trasporti S.p.A.,ppa,"Brescia, Bettole 102",45.499811,10.26429,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,ppb,"Brescia, Ugoni 26",45.53852,10.209843,bus,6,192,91
+mdb-3758,Brescia Trasporti S.p.A.,ppc,"Brescia, Flero 18",45.522783,10.198867,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,ppd,"Brescia, Stazione 38",45.533402,10.212197,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,ppe,"Brescia, Val Di Fiemme 21",45.556375,10.239544,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,ppf,"Brescia, Ghislandi 58",45.519266,10.171297,bus,1,48,0
+mdb-3758,Brescia Trasporti S.p.A.,ppg,"Brescia, Lamarmora 39,Piscina",45.523283,10.206997,bus,3,165,74
+mdb-3758,Brescia Trasporti S.p.A.,pph,"Brescia, Martiri Della Liberta 35/a",45.536155,10.213753,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,ppi,"Brescia, Orzinuovi 9",45.52706,10.196628,bus,3,43,21
+mdb-3758,Brescia Trasporti S.p.A.,ppj,"Rezzato, Matteotti 74",45.506078,10.311701,bus,1,31,18
+mdb-3758,Brescia Trasporti S.p.A.,ppk,"Flero, Umberto I 52",45.48721,10.174558,bus,1,36,23
+mdb-3758,Brescia Trasporti S.p.A.,ppl,"Flero, Quinzano 12",45.493502,10.159255,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,ppm,"Rezzato, Broli 20",45.514483,10.31446,bus,1,26,18
+mdb-3758,Brescia Trasporti S.p.A.,ppn,"Brescia, Labirinto 428",45.505891,10.175286,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,ppo,"Brescia, Vannucci fr. 31",45.514633,10.25762,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,ppp,"Brescia, S. Donino,Mensa",45.558832,10.214037,bus,1,53,28
+mdb-3758,Brescia Trasporti S.p.A.,ppq,"Brescia, Schivardi Fronte 80",45.558819,10.234978,bus,4,55,27
+mdb-3758,Brescia Trasporti S.p.A.,ppr,"S. Z. Naviglio, Volta 5,Agricar",45.499872,10.222489,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pps,"Brescia, Valle Camonica fr. 19",45.546995,10.170338,bus,2,101,50
+mdb-3758,Brescia Trasporti S.p.A.,ppt,"Brescia, S. Donino fr. 37",45.558349,10.217358,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,ppu,"Brescia, Arici 123",45.50781,10.257123,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,ppv,"Brescia, S. Rocchino 104",45.553172,10.230353,bus,2,94,49
+mdb-3758,Brescia Trasporti S.p.A.,ppw,"Brescia, L. Gambara 34,Palagiustizia",45.531358,10.219675,bus,2,63,24
+mdb-3758,Brescia Trasporti S.p.A.,ppx,"Brescia, Ventunesima fr. 6,Vill. Violino",45.541935,10.169559,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,ppy,"Brescia, Fura fr. 53",45.526085,10.192858,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,ppz,"Brescia, Roncalli 6,Ospedale satellite",45.557686,10.227942,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pq,"Poncarale, Fiume 32",45.464308,10.174135,bus,1,28,9
+mdb-3758,Brescia Trasporti S.p.A.,pq0,"Brescia, Bettole 65",45.500266,10.263829,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pq1,"Borgosatollo, IV Novembre 149",45.480655,10.239676,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,pq2,"Poncarale, Fiume 7",45.463827,10.173999,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,pq3,"Brescia, Quarta 3,Quartiere Abba",45.559608,10.193488,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pq4,"Brescia, Panoramica 122",45.542836,10.238139,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pq5,"Brescia, Lamarmora 187",45.52058,10.215445,bus,2,110,47
+mdb-3758,Brescia Trasporti S.p.A.,pq6,"Brescia, Villa Glori 34",45.541802,10.192361,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pq7,"Cellatica, Fantasina 8",45.574801,10.179294,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pq8,"Brescia, Cairoli 2",45.539299,10.215036,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pq9,"Brescia, Lamarmora 92",45.522558,10.20856,bus,5,166,73
+mdb-3758,Brescia Trasporti S.p.A.,pqa,"Concesio, Morandi Gilli 97",45.614672,10.192351,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pqb,"Concesio, Mattei 140",45.602078,10.224388,bus,2,31,13
+mdb-3758,Brescia Trasporti S.p.A.,pqc,"Brescia, Tamburini 2",45.580425,10.232083,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,pqd,"Botticino, Marconi fr. 3",45.5354,10.313195,bus,2,54,20
+mdb-3758,Brescia Trasporti S.p.A.,pqe,"Brescia, Milano 99",45.546304,10.188888,bus,1,61,25
+mdb-3758,Brescia Trasporti S.p.A.,pqf,"Brescia, Della Pendolina,Capolinea",45.566688,10.206036,bus,1,146,62
+mdb-3758,Brescia Trasporti S.p.A.,pqg,"Brescia, Calatafimi 8/e",45.542238,10.212125,bus,3,90,44
+mdb-3758,Brescia Trasporti S.p.A.,pqh,"Brescia, Santellone 9",45.547949,10.165643,bus,2,102,49
+mdb-3758,Brescia Trasporti S.p.A.,pqi,"Concesio, Sorlini",45.612419,10.198351,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pqj,"Botticino, S. Gallo 77",45.563934,10.308517,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pqk,"Bovezzo, Canossi 5",45.587081,10.239208,bus,1,40,25
+mdb-3758,Brescia Trasporti S.p.A.,pql,"Brescia, S. Gottardo fr. 6,Capolinea",45.542548,10.251916,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pqm,"Nave, Brescia fr. 185",45.583901,10.271858,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pqn,"Brescia, Farfengo 16",45.554835,10.187013,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pqo,"Caino, Villa Sera/Trento fr. 29",45.609604,10.313997,bus,1,31,20
+mdb-3758,Brescia Trasporti S.p.A.,pqp,"Bovezzo, Veneto 21",45.590534,10.243171,bus,1,22,12
+mdb-3758,Brescia Trasporti S.p.A.,pqq,"Brescia, Q.re I Maggio 14",45.536358,10.200755,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pqr,"Castel Mella, IV Novembre 14",45.498232,10.145502,bus,1,32,17
+mdb-3758,Brescia Trasporti S.p.A.,pqs,"Roncadelle, Fermi 1",45.530699,10.150771,bus,2,43,21
+mdb-3758,Brescia Trasporti S.p.A.,pqt,"Brescia, S. M.Battaglia 2",45.536091,10.221764,bus,3,164,79
+mdb-3758,Brescia Trasporti S.p.A.,pqu,"Brescia, Panoramica 50",45.539316,10.238325,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pqv,"Brescia, Branze fr. 22",45.562941,10.235913,bus,2,107,54
+mdb-3758,Brescia Trasporti S.p.A.,pqw,"Brescia, Panoramica 42,Tomba Del Cane",45.537986,10.23837,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pqx,"Brescia, Fornaci 39",45.500171,10.167992,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pqy,"Castenedolo, Capolinea Capodimonte",45.467669,10.264409,bus,1,60,14
+mdb-3758,Brescia Trasporti S.p.A.,pqz,"Brescia, XX Settembre fr. 38",45.534369,10.214853,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pr,"Brescia, Malanotte 6",45.503585,10.173792,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pr0,"Brescia, Duca Degli Abruzzi 167",45.515149,10.227375,bus,2,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pr1,"Brescia, S.Rocchino 95",45.551586,10.228545,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,pr2,"Brescia, Panoramica 14",45.540722,10.234436,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pr3,"Brescia, Verrocchio 35",45.522074,10.25682,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pr4,"Brescia, S. Gottardo,Capolinea",45.542664,10.251903,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pr5,"Brescia, Farfengo 67",45.555171,10.185354,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pr6,"Brescia, Grandi fr. 2",45.519562,10.167308,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,pr7,"Brescia, Colombo 11",45.554599,10.190649,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pr8,"Brescia, Violino Di Sotto 96",45.540902,10.17261,bus,1,44,25
+mdb-3758,Brescia Trasporti S.p.A.,pr9,"Brescia, Bramante 1",45.525169,10.250345,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pra,"Brescia, Volturno 86,Scuole Romanino",45.549018,10.197356,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,prb,"Nave, Zanardelli,Villa Zanardelli",45.58542,10.263441,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,prc,"Brescia, Caionvico,Capolinea",45.523572,10.289898,bus,1,24,17
+mdb-3758,Brescia Trasporti S.p.A.,prd,"Brescia, Divisione Acqui 130",45.537638,10.192969,bus,1,39,20
+mdb-3758,Brescia Trasporti S.p.A.,pre,"Flero, Vittorio Emanuele II,Municipio",45.483624,10.174942,bus,1,36,23
+mdb-3758,Brescia Trasporti S.p.A.,prf,"Brescia, Castellini,Capolinea",45.534113,10.235962,bus,1,26,0
+mdb-3758,Brescia Trasporti S.p.A.,prg,"Brescia, Caduti Del Lavoro 31",45.552802,10.187324,bus,1,38,23
+mdb-3758,Brescia Trasporti S.p.A.,prh,"Flero, Don Maestrini 42",45.477796,10.178131,bus,1,28,9
+mdb-3758,Brescia Trasporti S.p.A.,pri,"Bovezzo, Verdi 38",45.584839,10.242897,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,prj,"Castel Mella, Matteotti 15",45.507057,10.1465,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,prk,"Brescia, Trento 119/c",45.557197,10.226128,bus,2,39,22
+mdb-3758,Brescia Trasporti S.p.A.,prl,"Brescia, Chiusure fr. 23/c",45.550022,10.185643,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,prm,"Brescia, Gamba,Campo Tennis",45.558597,10.218925,bus,3,0,0
+mdb-3758,Brescia Trasporti S.p.A.,prn,"Brescia, L. Da Vinci",45.546192,10.214954,bus,4,109,52
+mdb-3758,Brescia Trasporti S.p.A.,pro,"Brescia, Venezia fr. 154",45.533063,10.241882,bus,4,94,50
+mdb-3758,Brescia Trasporti S.p.A.,prp,"Brescia, S. Eufemia 108",45.517708,10.287798,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,prq,"Nave, Zanardelli 134",45.584978,10.264246,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,prr,"Nave, Brescia 117",45.585019,10.281774,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,prs,"S. Z. Naviglio, Volta,Agricar",45.499724,10.222603,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,prt,"Brescia, Seriola Vescovada fr. 98",45.496036,10.279048,bus,1,44,28
+mdb-3758,Brescia Trasporti S.p.A.,pru,"Brescia, San Zeno 115",45.520795,10.217634,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,prv,"Borgosatollo, Santissima 120",45.470609,10.241907,bus,1,44,23
+mdb-3758,Brescia Trasporti S.p.A.,prw,"Brescia, Don Bosco,Salesiani",45.529471,10.202384,bus,2,94,47
+mdb-3758,Brescia Trasporti S.p.A.,prx,"Brescia, Fiorentini 41",45.511809,10.252815,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pry,"Botticino, Panoramica 82",45.539981,10.303465,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,prz,"Brescia, Caduti Del Lavoro 70-72",45.553708,10.19008,bus,2,78,45
+mdb-3758,Brescia Trasporti S.p.A.,ps,"Concesio, Maniva,Costorio",45.61577,10.202332,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,ps0,"Brescia, Montini fr. 2",45.56589,10.245059,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,ps1,"Brescia, Fiorentini 86",45.512513,10.256995,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,ps2,"Brescia, Giorgione",45.513513,10.24919,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,ps3,"Brescia, Toscana 83",45.530355,10.204775,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,ps4,"Brescia, Del Gallo 48",45.569669,10.220339,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,ps5,"Concesio, S. Gervasio fr. 36",45.600975,10.217743,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,ps6,"Brescia, Arici 50",45.510972,10.261254,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,ps7,"Castel Mella, Santuario fr. 104",45.514716,10.14678,bus,1,22,13
+mdb-3758,Brescia Trasporti S.p.A.,ps8,"Brescia, S. Gottardo 12",45.542198,10.244545,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,ps9,"Nave, Trento 213,Mitria",45.590793,10.307061,bus,1,32,21
+mdb-3758,Brescia Trasporti S.p.A.,psa,"Concesio, Delle Camerate 44",45.596778,10.229885,bus,2,31,13
+mdb-3758,Brescia Trasporti S.p.A.,psb,"Brescia, Volturno 78,IVECO",45.548757,10.203502,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,psc,"Brescia, Gamba 10/Montebaldo 4",45.556513,10.218258,bus,4,51,28
+mdb-3758,Brescia Trasporti S.p.A.,psd,"Borgosatollo, IV Novembre 223",45.486047,10.238753,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,pse,"Brescia, Crocifissa Di Rosa 54",45.54895,10.226459,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,psf,"Brescia, Interna 20",45.564424,10.204825,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,psg,"Brescia, Milano 17,Cimitero",45.543741,10.202566,bus,2,101,48
+mdb-3758,Brescia Trasporti S.p.A.,psh,"Brescia, Del Franzone fr. 1",45.550738,10.179905,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,psi,"Brescia, V 65,Vill. Sereno",45.516994,10.190011,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,psj,"Brescia, Duca Degli Abruzzi fr. 40",45.521027,10.229404,bus,2,43,25
+mdb-3758,Brescia Trasporti S.p.A.,psk,"Brescia, Malta Folzano 41",45.49748,10.203731,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,psl,"Brescia, Girelli fr. 11",45.520493,10.162027,bus,1,49,0
+mdb-3758,Brescia Trasporti S.p.A.,psm,"Botticino, S. Gallo 165",45.574593,10.325259,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,psn,"Castel Mella, Dei Caduti fr. 12",45.493941,10.151161,bus,1,32,17
+mdb-3758,Brescia Trasporti S.p.A.,pso,"Brescia, Duca DAosta fr. 14",45.53109,10.235975,bus,2,98,45
+mdb-3758,Brescia Trasporti S.p.A.,psp,"Borgosatollo, Molino Vecchio 118",45.476836,10.245654,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,psq,"Brescia, Duca Degli Abruzzi 25",45.524135,10.230892,bus,2,43,25
+mdb-3758,Brescia Trasporti S.p.A.,psr,"Brescia, Costalunga fr. 14",45.553736,10.233681,bus,1,39,22
+mdb-3758,Brescia Trasporti S.p.A.,pss,"Brescia, Prima 114-116,Vill. Badia",45.549724,10.158385,bus,1,63,27
+mdb-3758,Brescia Trasporti S.p.A.,pst,"Brescia, Prima 27",45.495705,10.276859,bus,1,44,28
+mdb-3758,Brescia Trasporti S.p.A.,psu,"Brescia, Solferino",45.533874,10.21302,bus,2,0,0
+mdb-3758,Brescia Trasporti S.p.A.,psv,"Brescia, Livorno 3",45.527516,10.18045,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,psw,"Brescia, San Zeno fr. 268",45.506166,10.214725,bus,1,49,25
+mdb-3758,Brescia Trasporti S.p.A.,psx,"Brescia, Della Volta 38-40",45.515649,10.224714,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,psy,"Brescia, Milano 78/b",45.54486,10.197486,bus,2,104,51
+mdb-3758,Brescia Trasporti S.p.A.,psz,"Brescia, Ercoli 9-11",45.565072,10.204102,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pt,"Bovezzo, Verdi fr. 32",45.584915,10.242617,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pt0,"Brescia, Bornata 11/c,Edicola",45.529911,10.253349,bus,2,112,51
+mdb-3758,Brescia Trasporti S.p.A.,pt1,"Brescia, Venezia 272",45.53121,10.249505,bus,3,94,50
+mdb-3758,Brescia Trasporti S.p.A.,pt2,"Botticino, Carini fr. 82",45.538679,10.302064,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pt3,"Brescia, Canossi",45.587342,10.23538,bus,1,40,25
+mdb-3758,Brescia Trasporti S.p.A.,pt4,"Brescia, Garibaldi,Lato Nord",45.54184,10.211438,bus,2,104,51
+mdb-3758,Brescia Trasporti S.p.A.,pt5,"Botticino, IV Novembre",45.539984,10.303401,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pt6,"Castel Mella, Marconi 25",45.498239,10.144138,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,pt7,"Borgosatollo, Caduti Del Lavoro",45.477313,10.236367,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pt8,"Brescia, Ospedale,Metro",45.555742,10.233457,bus,6,144,77
+mdb-3758,Brescia Trasporti S.p.A.,pt9,"Brescia, Masaccio fr. 27",45.523469,10.252667,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pta,"Brescia, A.Diaz 41",45.530977,10.23265,bus,3,107,50
+mdb-3758,Brescia Trasporti S.p.A.,ptb,"Brescia, Milano 14",45.543041,10.20683,bus,2,104,51
+mdb-3758,Brescia Trasporti S.p.A.,ptc,"Brescia, Dalmazia fr. 57",45.53188,10.200339,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,ptd,"Borgosatollo, Santissima 144",45.469008,10.242077,bus,1,44,23
+mdb-3758,Brescia Trasporti S.p.A.,pte,"Brescia, Agazzi fr. 60",45.571525,10.240314,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,ptf,"Brescia, Schivardi 35",45.560308,10.236022,bus,1,55,27
+mdb-3758,Brescia Trasporti S.p.A.,ptg,"Brescia, Bornata fr. 46",45.52893,10.255473,bus,2,112,51
+mdb-3758,Brescia Trasporti S.p.A.,pth,"Brescia, Lunga 12,Breda",45.53833,10.192241,bus,1,37,19
+mdb-3758,Brescia Trasporti S.p.A.,pti,"Brescia, Badia 60",45.548191,10.173452,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,ptj,"Brescia, Valle Camonica 11/g",45.546752,10.178799,bus,2,99,47
+mdb-3758,Brescia Trasporti S.p.A.,ptk,"Rezzato, Giovanni XXIII",45.507733,10.305418,bus,1,31,18
+mdb-3758,Brescia Trasporti S.p.A.,ptl,"Brescia, Della Volta 201,Gnutti",45.503369,10.222275,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,ptm,"Brescia, Milano fr. 18/b",45.542972,10.206738,bus,2,101,48
+mdb-3758,Brescia Trasporti S.p.A.,ptn,"Brescia, Labirinto fr. 125",45.518066,10.189972,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pto,"Brescia, Scuole 12",45.561941,10.21508,bus,1,51,28
+mdb-3758,Brescia Trasporti S.p.A.,ptp,"Brescia, Parenzo,Scuole",45.524696,10.186892,bus,1,51,26
+mdb-3758,Brescia Trasporti S.p.A.,ptq,"Cellatica, Fantasina 74",45.570134,10.179788,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,ptr,"Brescia, Duca Degli Abruzzi",45.518719,10.228637,bus,2,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pts,"Brescia, Labirinto 320,Villaggio Sereno",45.512232,10.183525,bus,1,38,22
+mdb-3758,Brescia Trasporti S.p.A.,ptt,"Brescia, Panoramica 92",45.539113,10.239636,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,ptu,"Brescia, Tredicesima 5,Vill. Sereno",45.507477,10.190708,bus,1,34,23
+mdb-3758,Brescia Trasporti S.p.A.,ptv,"Brescia, Della Chiesa 90-92",45.561874,10.197827,bus,2,109,52
+mdb-3758,Brescia Trasporti S.p.A.,ptw,"Brescia, Corsica 129",45.530721,10.207778,bus,3,95,50
+mdb-3758,Brescia Trasporti S.p.A.,ptx,"Rezzato, Virle,Capolinea",45.514573,10.333024,bus,1,68,36
+mdb-3758,Brescia Trasporti S.p.A.,pty,"Brescia, Farfengo 17",45.554502,10.187818,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,ptz,"Brescia, A.Franchi 20",45.554783,10.207022,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pu,"Brescia, Badia 30",45.547338,10.17658,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pu0,"Concesio, Tripoli fr. 8",45.616978,10.194171,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pu1,"Brescia, Prima 79,Vill. Badia",45.549357,10.160963,bus,1,61,25
+mdb-3758,Brescia Trasporti S.p.A.,pu2,"Rezzato, Giovanni XXIII",45.5054,10.310365,bus,1,31,18
+mdb-3758,Brescia Trasporti S.p.A.,pu3,"Brescia, Europa 12",45.560794,10.234039,bus,2,89,49
+mdb-3758,Brescia Trasporti S.p.A.,pu4,"Brescia, Duca Degli Abruzzi 40",45.52091,10.229269,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,pu5,"Botticino, S. Gallo 5",45.556081,10.304862,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pu6,"Brescia, Triumplina 30",45.561318,10.228378,bus,3,38,22
+mdb-3758,Brescia Trasporti S.p.A.,pu7,"Botticino, Molini 10",45.533372,10.311879,bus,1,41,20
+mdb-3758,Brescia Trasporti S.p.A.,pu8,"Brescia, II 61,Vill. Sereno",45.507955,10.190575,bus,1,60,29
+mdb-3758,Brescia Trasporti S.p.A.,pu9,"Castel Mella, Dei Caduti 56",45.493119,10.15637,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,pua,"Brescia, S. Gottardo 1",45.541008,10.241237,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pub,"Brescia, Vivanti,Mompiano Metro",45.56755,10.235854,bus,1,24,0
+mdb-3758,Brescia Trasporti S.p.A.,puc,"Brescia, Milano fr. 52",45.544152,10.200303,bus,2,101,48
+mdb-3758,Brescia Trasporti S.p.A.,pud,"Brescia, Goldoni fr. 27",45.522717,10.290857,bus,2,72,28
+mdb-3758,Brescia Trasporti S.p.A.,pue,"Brescia, Colombo 5",45.553602,10.191422,bus,2,111,53
+mdb-3758,Brescia Trasporti S.p.A.,puf,"Brescia, Capriolo 52",45.542808,10.213411,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,pug,"Brescia, Capriolo 2",45.541702,10.218936,bus,1,16,0
+mdb-3758,Brescia Trasporti S.p.A.,puh,"Brescia, Crotte 2/e",45.556349,10.200719,bus,1,39,18
+mdb-3758,Brescia Trasporti S.p.A.,pui,"Desenzano d.Garda, Cavour/Brescia",45.467143,10.537692,bus,2,23,10
+mdb-3758,Brescia Trasporti S.p.A.,puj,"Desenzano d.Garda, Cassio 18",45.45945,10.588095,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,puk,"Desenzano d.Garda, Mezzocolle/Curtatone",45.46873,10.533135,bus,1,44,0
+mdb-3758,Brescia Trasporti S.p.A.,pul,"Desenzano d.Garda, Andreis",45.468854,10.525889,bus,2,11,1
+mdb-3758,Brescia Trasporti S.p.A.,pum,"Desenzano d.Garda, Ospedale",45.470694,10.520938,bus,2,11,1
+mdb-3758,Brescia Trasporti S.p.A.,pun,"Desenzano d.Garda, Mezzocolle fr. Trento",45.467125,10.531929,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,puo,"Desenzano d.Garda, Cavour 9",45.466562,10.537409,bus,3,49,10
+mdb-3758,Brescia Trasporti S.p.A.,pup,"Desenzano d.Garda, Vicina,Parcheggio",45.463429,10.531395,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,puq,"Desenzano d.Garda, G.Marconi/Garibaldi",45.469266,10.53411,bus,4,37,10
+mdb-3758,Brescia Trasporti S.p.A.,pur,"Desenzano d.Garda, Foscolo,Scuole",45.455996,10.56745,bus,1,4,0
+mdb-3758,Brescia Trasporti S.p.A.,pus,"Desenzano d.Garda, Allende 18,Piscina",45.460172,10.553665,bus,3,38,10
+mdb-3758,Brescia Trasporti S.p.A.,put,"Desenzano d.Garda, SS11/Colli Storici",45.46035,10.581827,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,puu,"Desenzano d.Garda, Ugo Foscolo,Scuola",45.456102,10.571792,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,puv,"Desenzano d.Garda, Masaccio,fr. Staz.",45.462646,10.537428,bus,3,79,19
+mdb-3758,Brescia Trasporti S.p.A.,puw,"Desenzano d.Garda, Rambotti",45.464237,10.547634,bus,3,38,10
+mdb-3758,Brescia Trasporti S.p.A.,pux,"Desenzano d.Garda, Anelli 4,Porto",45.469203,10.542071,bus,1,52,0
+mdb-3758,Brescia Trasporti S.p.A.,puy,"Desenzano d.Garda, Marconi",45.469484,10.529914,bus,3,25,1
+mdb-3758,Brescia Trasporti S.p.A.,puz,"Desenzano d.Garda, C.Battisti,Lato Lago",45.473766,10.539511,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pv,"Botticino, S. Gallo fr. 38",45.561531,10.307414,bus,1,7,0
+mdb-3758,Brescia Trasporti S.p.A.,pv0,"Desenzano d.Garda, Tommaso dal Molin",45.466268,10.548207,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pv1,"Desenzano d.Garda, Battisti/Balneare",45.477575,10.53839,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pv2,"Desenzano d.Garda, Rambotti/Pace",45.463527,10.549485,bus,3,38,10
+mdb-3758,Brescia Trasporti S.p.A.,pv3,"Desenzano d.Garda, Colli Storici,Morone",45.443603,10.596532,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pv4,"Desenzano d.Garda, Dugazze 85/San Zeno",45.455276,10.56154,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pv5,"Desenzano d.Garda, Ospedale",45.470706,10.521343,bus,2,11,1
+mdb-3758,Brescia Trasporti S.p.A.,pv6,"Desenzano d.Garda, Giotto,Piscine",45.459545,10.553066,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pv7,"Desenzano d.Garda, Ospedale H. House",45.469142,10.520476,bus,2,11,1
+mdb-3758,Brescia Trasporti S.p.A.,pv8,"Desenzano d.Garda, Colli Storici,Morone",45.444376,10.595379,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pv9,"Desenzano d.Garda, Unita Italia/Francia",45.438614,10.599952,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pva,"Desenzano d.Garda, Gramsci 37/Murachette",45.471537,10.533272,bus,2,26,0
+mdb-3758,Brescia Trasporti S.p.A.,pvb,"Desenzano d.Garda, Annibale Di Francia",45.457928,10.576496,bus,3,37,10
+mdb-3758,Brescia Trasporti S.p.A.,pvc,"Desenzano d.Garda, Marconi/Pasubio",45.467169,10.539776,bus,2,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pvd,"Desenzano d.Garda, Michelangelo/Celesti",45.463541,10.544158,bus,3,39,10
+mdb-3758,Brescia Trasporti S.p.A.,pve,"Desenzano d.Garda, El Alamein 4",45.458972,10.5315,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pvf,"Desenzano d.Garda, Unita dItalia 114",45.440655,10.5988,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pvg,"Desenzano d.Garda, G.Marconi,Distr.IP",45.467018,10.54131,bus,2,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pvh,"Desenzano d.Garda, C.Battisti,Lato Lago",45.471865,10.540608,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pvi,"Desenzano d.Garda, Gramsci,Casa Riposo",45.473372,10.535322,bus,2,26,0
+mdb-3758,Brescia Trasporti S.p.A.,pvj,"Desenzano d.Garda, Foscolo fr. Asilo",45.456048,10.5724,bus,3,39,10
+mdb-3758,Brescia Trasporti S.p.A.,pvk,"Desenzano d.Garda, Dugazze/G. Da Salo",45.458732,10.558717,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pvl,"Desenzano d.Garda, Cassio Bruto",45.459404,10.587876,bus,1,10,0
+mdb-3758,Brescia Trasporti S.p.A.,pvm,"Desenzano d.Garda, S. Zeno,Rivoltella",45.457836,10.565181,bus,2,27,10
+mdb-3758,Brescia Trasporti S.p.A.,pvn,"Desenzano d.Garda, Gramsci/S. Benedetto",45.473108,10.534915,bus,2,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pvo,"Desenzano d.Garda, G.Marconi/Mezzocolle",45.469327,10.533615,bus,3,11,10
+mdb-3758,Brescia Trasporti S.p.A.,pvp,"Desenzano d.Garda, Michelangelo,Scuola",45.461185,10.548604,bus,4,61,10
+mdb-3758,Brescia Trasporti S.p.A.,pvq,"Desenzano d.Garda, Michelangelo Dugazze",45.459639,10.56016,bus,2,27,10
+mdb-3758,Brescia Trasporti S.p.A.,pvr,"Desenzano d.Garda, C. Storici/D. Vite",45.450773,10.587767,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pvs,"Desenzano d.Garda, Colli Storici,Morone",45.453063,10.584605,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pvt,"Desenzano d.Garda, Ospedale,Desenzano",45.471736,10.519391,bus,2,22,2
+mdb-3758,Brescia Trasporti S.p.A.,pvu,"Desenzano d.Garda, Delle Mimose, 20",45.454297,10.531442,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pvv,"Desenzano d.Garda, Degli Oleandri",45.452866,10.534135,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pvw,"Desenzano d.Garda, Anelli,Porto",45.469275,10.542157,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pvx,"Desenzano d.Garda, Unita dItalia 72",45.438541,10.600323,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pvy,"Desenzano d.Garda, Cappelletti fr. 22",45.471921,10.540472,bus,1,26,0
+mdb-3758,Brescia Trasporti S.p.A.,pvz,"Desenzano d.Garda, C. Storici/D. Vite",45.450774,10.588072,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pw,"Brescia, Fontane 30",45.571637,10.242944,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,pw0,"Desenzano d.Garda, Colli Storici,Tassere",45.453275,10.584614,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pw1,"Desenzano d.Garda, Giotto/L. Da Vinci",45.462042,10.543816,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pw2,"Desenzano d.Garda, Michelangelo",45.462362,10.546465,bus,4,61,10
+mdb-3758,Brescia Trasporti S.p.A.,pw3,"Desenzano d.Garda, Dugazze/S. Zeno",45.455093,10.561772,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pw4,"Desenzano d.Garda, Grezze",45.455699,10.533255,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pw5,"Desenzano d.Garda, Masaccio,Stazione FS",45.462431,10.537714,bus,2,44,10
+mdb-3758,Brescia Trasporti S.p.A.,pw6,"Desenzano d.Garda, Michelangelo/Dugazze",45.459569,10.56011,bus,2,26,10
+mdb-3758,Brescia Trasporti S.p.A.,pw7,"Desenzano d.Garda, Dugazze 13/Tignalga",45.459045,10.559012,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pw8,"Desenzano d.Garda, Rambotti/Allende",45.462262,10.55284,bus,3,38,10
+mdb-3758,Brescia Trasporti S.p.A.,pw9,"Desenzano d.Garda, Battisti/IV Novembre",45.473873,10.539354,bus,1,26,0
+mdb-3758,Brescia Trasporti S.p.A.,pwa,"Desenzano d.Garda, Gramsci 13/Murachette",45.471678,10.533298,bus,2,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pwb,"Desenzano d.Garda, Zadei fr. 35",45.462098,10.540343,bus,2,27,10
+mdb-3758,Brescia Trasporti S.p.A.,pwc,"Desenzano d.Garda, Giovanni XXIII,Scuole",45.455927,10.567422,bus,3,30,10
+mdb-3758,Brescia Trasporti S.p.A.,pwd,"Desenzano d.Garda, A.M. Di Francia",45.457867,10.576368,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pwe,"Desenzano d.Garda, Michelangelo/Allende",45.460047,10.554559,bus,3,39,10
+mdb-3758,Brescia Trasporti S.p.A.,pwf,"Desenzano d.Garda, Vighenzi",45.477445,10.533328,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pwg,"Desenzano d.Garda, U.dItalia/Dei Mille",45.437225,10.603324,bus,2,24,8
+mdb-3758,Brescia Trasporti S.p.A.,pwh,"Desenzano d.Garda, SS11/Villa Brunati",45.46085,10.567357,bus,2,27,16
+mdb-3758,Brescia Trasporti S.p.A.,pwi,"Desenzano d.Garda, Marconi,ENEL",45.469701,10.530529,bus,2,11,1
+mdb-3758,Brescia Trasporti S.p.A.,pwj,"Desenzano d.Garda, Cimitero",45.475559,10.528356,bus,1,14,0
+mdb-3758,Brescia Trasporti S.p.A.,pwk,"Desenzano d.Garda, Mezzocolle,Valeggio",45.464561,10.530574,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pwl,"Desenzano d.Garda, U. dItalia/Solferino",45.440614,10.598719,bus,2,12,4
+mdb-3758,Brescia Trasporti S.p.A.,pwm,"Desenzano d.Garda, Sirmione 43",45.464619,10.547272,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pwn,"Desenzano d.Garda, Innocenta",45.450526,10.568062,bus,1,8,0
+mdb-3758,Brescia Trasporti S.p.A.,pwo,"Desenzano d.Garda, C.dei Lager",45.464297,10.527794,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pwp,"Desenzano d.Garda, Mattei",45.450442,10.568036,bus,1,8,0
+mdb-3758,Brescia Trasporti S.p.A.,pwq,"Desenzano d.Garda, S. Benedetto fr. 32",45.475358,10.533096,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pwr,"Desenzano d.Garda, Rambrotti 4",45.466315,10.545689,bus,3,38,10
+mdb-3758,Brescia Trasporti S.p.A.,pws,"Desenzano d.Garda, Andreis 74",45.468932,10.525873,bus,2,11,1
+mdb-3758,Brescia Trasporti S.p.A.,pwt,"Brescia, Sanpolino Metro",45.516705,10.266229,bus,3,119,46
+mdb-3758,Brescia Trasporti S.p.A.,pwu,"Brescia, Merisi,Lato Ovest",45.515319,10.262848,bus,2,79,46
+mdb-3758,Brescia Trasporti S.p.A.,pwv,"Brescia, Fiorentini 11",45.518893,10.265367,bus,1,37,22
+mdb-3758,Brescia Trasporti S.p.A.,pww,"Brescia, Sanpolino,Capolinea",45.51878,10.26822,bus,1,75,44
+mdb-3758,Brescia Trasporti S.p.A.,pwx,"Brescia, Fossa Bagni,Metrobus",45.545108,10.220686,bus,5,194,97
+mdb-3758,Brescia Trasporti S.p.A.,pwy,"Brescia, Magenta fr. 3",45.53637,10.222408,bus,2,68,28
+mdb-3758,Brescia Trasporti S.p.A.,pwz,"Brescia, Casazza Metro",45.575906,10.229976,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px,"Brescia, Castiglioni 21",45.548824,10.178874,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,px0,"Brescia, Ospedale,Metro",45.555699,10.233074,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px1,"Brescia, Marconi Metro",45.551758,10.224675,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px2,"Brescia, S. Faustino Metro",45.54486,10.220064,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px3,"Brescia, Vittoria Metro",45.538651,10.218332,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px4,"Brescia, Lamarmora Metro",45.52119,10.213324,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px5,"Brescia, Volta Metro",45.517755,10.225591,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px6,"Brescia, Parco Metro",45.516681,10.242316,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px7,"Brescia, Sanpolino Metro",45.516183,10.266434,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,px8,"Brescia, S. Eufemia",45.511689,10.27967,metro,1,336,320
+mdb-3758,Brescia Trasporti S.p.A.,px9,"Brescia, S. Polo Metro",45.517957,10.256913,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxa,"Brescia, Parco Metro",45.516941,10.242302,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxb,"Brescia, Volta Metro",45.517989,10.225596,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxc,"Brescia, Lamarmora Metro",45.521335,10.213407,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxd,"Brescia, S. Faustino Metro",45.544818,10.220224,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxe,"Brescia, Ospedale,Metro",45.555544,10.233208,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxf,"Brescia, Mompiano Metro",45.567623,10.2363,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxg,"Brescia, Casazza Metro",45.575942,10.230118,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxh,"Brescia, Prealpino Metro",45.580293,10.229175,metro,1,336,320
+mdb-3758,Brescia Trasporti S.p.A.,pxi,"Brescia, Mompiano Metro",45.567633,10.236124,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxj,"Brescia, Europa Metro",45.562968,10.234716,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxk,"Brescia, Stazione,Metro",45.532247,10.214297,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxl,"Brescia, Bresciadue Metro",45.526115,10.21212,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxm,"Brescia, Poliambulanza",45.516944,10.236916,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxn,"Brescia, S. Polo Metro",45.51775,10.256928,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxo,"Brescia, Sanpolino Metro",45.5164,10.266594,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxp,"Brescia, Poliambulanza Metro",45.517218,10.236922,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxq,"Brescia, Bresciadue Metro",45.52612,10.212327,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxr,"Brescia, Stazione,Metro",45.53218,10.214572,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxs,"Brescia, Vittoria Metro",45.53856,10.218514,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxt,"Brescia, Marconi Metro",45.551683,10.224891,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxu,"Brescia, Europa Metro",45.562958,10.234877,metro,1,168,160
+mdb-3758,Brescia Trasporti S.p.A.,pxv,"Brescia, Zima 4",45.531636,10.22437,bus,1,71,30
+mdb-3758,Brescia Trasporti S.p.A.,pxw,"Brescia, Diaz 6",45.530871,10.225728,bus,2,63,24
+mdb-3758,Brescia Trasporti S.p.A.,pxx,"Brescia, Diaz 20",45.530699,10.228833,bus,2,63,24
+mdb-3758,Brescia Trasporti S.p.A.,pxy,"Brescia, Fiorentini fr. 20",45.513606,10.262288,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pxz,"Brescia, Chiappa,SantEufemia,Metro",45.511505,10.280206,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,py,"Brescia, Cipro 17",45.524302,10.210728,bus,1,56,27
+mdb-3758,Brescia Trasporti S.p.A.,py0,"Brescia, Chiappa,SantEufemia,Metro",45.511647,10.279795,bus,1,87,27
+mdb-3758,Brescia Trasporti S.p.A.,py1,"Brescia, Sanpolino Metro",45.515899,10.266498,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,py2,"Brescia, Zappa fr. 22-40",45.512303,10.264146,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,py3,"Brescia, Zappa 42-60",45.512322,10.264603,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,py4,"Brescia, Fiorentini 20",45.513591,10.262051,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,py5,"Brescia, Triumplina,Metrobus Casazza",45.576261,10.230236,bus,1,75,41
+mdb-3758,Brescia Trasporti S.p.A.,py6,"Roncadelle, De Gasperi fr. 13",45.523204,10.146319,bus,2,43,20
+mdb-3758,Brescia Trasporti S.p.A.,py7,"Brescia, Verdi,Metrobus",45.538399,10.218356,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,py8,"Brescia, Porcellaga 17",45.538425,10.217702,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,py9,"Brescia, Verdi",45.538732,10.21843,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pya,"Desenzano d.Garda, Pratomaggiore,Poste",45.455719,10.565322,bus,1,8,0
+mdb-3758,Brescia Trasporti S.p.A.,pyb,"Brescia, Gambara,Stazione FS/Metro",45.532458,10.214256,bus,3,102,47
+mdb-3758,Brescia Trasporti S.p.A.,pyc,"Brescia, Vivanti,Mompiano",45.567278,10.236147,bus,1,103,53
+mdb-3758,Brescia Trasporti S.p.A.,pyd,"Brescia, Dello Stadio 8",45.568921,10.237428,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,pye,"Brescia, Triumplina,Prealpino Metro",45.580559,10.228969,bus,1,13,0
+mdb-3758,Brescia Trasporti S.p.A.,pyf,"Brescia, Fiorentini fr. 11",45.518569,10.264829,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pyg,"Brescia, Montebello 11/13",45.545144,10.210155,bus,1,15,0
+mdb-3758,Brescia Trasporti S.p.A.,pyh,"Brescia, C.da Del Carmine",45.543402,10.216303,bus,1,15,0
+mdb-3758,Brescia Trasporti S.p.A.,pyi,"Brescia, Camozzi 43-45",45.546516,10.209217,bus,1,15,0
+mdb-3758,Brescia Trasporti S.p.A.,pyj,"Nave, Necropoli R.",45.585898,10.254913,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pyk,"Bovezzo, Moie fr. 20",45.587073,10.249602,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pyl,"Bovezzo, Faini,FLOS",45.586423,10.246666,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,pym,"Nave, Necropoli R.",45.585873,10.254841,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,pyn,"Bovezzo, Moie 20",45.587,10.249697,bus,1,37,20
+mdb-3758,Brescia Trasporti S.p.A.,pyo,"Bovezzo, Faini",45.58602,10.246494,bus,1,38,21
+mdb-3758,Brescia Trasporti S.p.A.,pyp,"Roncadelle, Di Vittorio fr. 17",45.522691,10.144921,bus,2,43,20
+mdb-3758,Brescia Trasporti S.p.A.,pyq,"S. Z. Naviglio, Diaz",45.50111,10.221243,bus,1,32,16
+mdb-3758,Brescia Trasporti S.p.A.,pyr,"Brescia, Diaz,Mercedes",45.50136,10.221467,bus,1,33,16
+mdb-3758,Brescia Trasporti S.p.A.,pys,"Castel Mella, Lombardia",45.495818,10.146494,bus,1,33,17
+mdb-3758,Brescia Trasporti S.p.A.,pyt,"Collebeato, S. Francesco 9",45.585055,10.216894,bus,1,45,31
+mdb-3758,Brescia Trasporti S.p.A.,pyu,"Brescia, Garzetta 16-18",45.561937,10.239038,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,pyv,"Brescia, Nikolajewka,Scuola Virgilio",45.565519,10.243825,bus,1,52,27
+mdb-3758,Brescia Trasporti S.p.A.,pyw,"Brescia, Bernini,Capolinea",45.528772,10.257934,bus,1,9,0
+mdb-3758,Brescia Trasporti S.p.A.,pyx,"Brescia, Cristoforo Colombo,L. De Andre",45.556742,10.189064,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pyy,"Concesio, Pascoli",45.60525,10.218399,bus,2,31,13
+mdb-3758,Brescia Trasporti S.p.A.,pyz,"Nave, Giacomini,Nave,Scuole",45.588225,10.28099,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pz,"Rezzato, Prati fr. 93",45.511983,10.301073,bus,1,31,18
+mdb-3758,Brescia Trasporti S.p.A.,pz0,"Brescia, Della Volta,Volta Metro",45.518002,10.22505,bus,1,61,29
+mdb-3758,Brescia Trasporti S.p.A.,pz1,"Nave, Del Parco,Scuole Nave",45.58129,10.280059,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pz2,"Gussago, Paolo Richiedei",45.588927,10.153375,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pz3,"Gussago, Italia",45.58174,10.15784,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pz4,"Gussago, Alcide De Gasperi 12",45.585172,10.157411,bus,1,34,17
+mdb-3758,Brescia Trasporti S.p.A.,pz5,"Gussago, Alcide De Gasperi 26",45.584079,10.159251,bus,1,34,17
+mdb-3758,Brescia Trasporti S.p.A.,pz6,"Gussago, Richiedei fr. 67,Parco AIDO",45.586154,10.154849,bus,1,40,17
+mdb-3758,Brescia Trasporti S.p.A.,pz7,"Gussago, Trieste 14-16,Villa",45.582581,10.15383,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pz8,"Gussago, Trieste,Villa",45.582701,10.153992,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pz9,"Gussago, Italia",45.581869,10.157782,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pza,"Concesio, S. Gervasio/Mella",45.603778,10.214774,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pzb,"Concesio, Europa",45.61456,10.204674,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pzc,"Concesio, Europa 232",45.608227,10.209788,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pzd,"Concesio, Mazzini fr. 54",45.609529,10.201612,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pze,"Concesio, Europa 197",45.608169,10.209656,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pzf,"Concesio, Europa 62",45.591554,10.225568,bus,1,11,0
+mdb-3758,Brescia Trasporti S.p.A.,pzg,"Brescia, Del Castello,Castello",45.541608,10.224502,bus,1,34,34
+mdb-3758,Brescia Trasporti S.p.A.,pzh,"Brescia, S.Faustino/Del Castello",45.54472,10.220005,bus,1,17,17
+mdb-3758,Brescia Trasporti S.p.A.,pzi,"Brescia, Zambaldi fr. 48",45.527722,10.29259,bus,2,77,29
+mdb-3758,Brescia Trasporti S.p.A.,pzj,"Desenzano d.Garda, Venezia fr. 104",45.451725,10.570163,bus,1,8,0
+mdb-3758,Brescia Trasporti S.p.A.,pzk,"Desenzano d.Garda, Venezia 104",45.451571,10.569999,bus,1,8,0
+mdb-3758,Brescia Trasporti S.p.A.,pzl,"Desenzano d.Garda, Pratomaggiore 255",45.45356,10.565287,bus,1,8,0
+mdb-3758,Brescia Trasporti S.p.A.,pzm,"Desenzano d.Garda, Alfieri/Pratomaggiore",45.456001,10.565212,bus,1,12,0
+mdb-3758,Brescia Trasporti S.p.A.,pzn,"Desenzano d.Garda, M. Suello/A. Moro",45.459853,10.53081,bus,1,22,0
+mdb-3758,Brescia Trasporti S.p.A.,pzo,"Desenzano d.Garda, Montecorno/Bevilacqua",45.470579,10.528348,bus,1,14,0
+mdb-3758,Brescia Trasporti S.p.A.,pzp,"Desenzano d.Garda, Rimembranze 80",45.471731,10.531056,bus,1,14,0
+mdb-3758,Brescia Trasporti S.p.A.,pzq,"Desenzano d.Garda, Pratomaggiore fr. 255",45.453419,10.565273,bus,1,8,0
+mdb-3758,Brescia Trasporti S.p.A.,pzr,"Desenzano d.Garda, Agello 47",45.460322,10.582412,bus,1,10,0
+mdb-3758,Brescia Trasporti S.p.A.,pzs,"Brescia, Via Don Luigi Barberis,campo",45.513454,10.268028,bus,1,40,23
+mdb-3758,Brescia Trasporti S.p.A.,pzt,"Brescia, Via Don Luigi Barberis 3",45.513682,10.268536,bus,1,41,24
+mdb-3758,Brescia Trasporti S.p.A.,pzu,"Flero, Via Maestrini 44",45.470994,10.176363,bus,1,29,9
+mdb-3758,Brescia Trasporti S.p.A.,pzv,"Botticino, Valverde 122,Don Orione",45.540356,10.303777,bus,1,0,0
+mdb-3758,Brescia Trasporti S.p.A.,pzw,"Gussago, Italia 94",45.576769,10.156629,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pzx,"Gussago, Italia fr. 94",45.576769,10.156712,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pzy,"Gussago, Mandolossa 11",45.573777,10.15629,bus,1,6,0
+mdb-3758,Brescia Trasporti S.p.A.,pzz,"Gussago, Mandolossa fr. 11",45.573775,10.156241,bus,1,6,0

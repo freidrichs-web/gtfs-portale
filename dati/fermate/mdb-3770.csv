@@ -1,0 +1,963 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AB0109,Abruzzi (angolo Campeda),39.24055,9.10073,bus,7,431,195
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AB0110,Abruzzi (fronte Campeda),39.24058,9.10054,bus,8,399,196
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AB0894,Abruzzi (chiesa),39.23822,9.09976,bus,10,385,198
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0183,Diaz (Hotel),39.205,9.13419,bus,4,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0241,Diaz (angolo Siracusa),39.2053,9.13302,bus,4,84,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0274,Diaz (Hotel Mediterraneo),39.2077,9.12395,bus,4,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0275,Diaz (angolo Bottego),39.20811,9.12355,bus,4,84,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0278,Diaz (angolo Caboto),39.20618,9.12594,bus,4,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0279,Diaz (angolo Ancona),39.20658,9.1257,bus,4,84,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0282,Diaz (fronte Fiera),39.20565,9.12956,bus,4,84,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0283,Diaz (Fiera),39.20527,9.13119,bus,4,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0298,Diaz (fronte Amsicora),39.20473,9.13801,bus,4,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AD0917,Diaz (parcheggi Fiera),39.20567,9.12749,bus,4,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AF0613,Africa (fronte Manin),39.29435,8.99141,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AF1166,Africa (fronte Iglesias),39.29754,8.99892,bus,7,91,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AF1170,Africa (angolo Porto Torres),39.298,8.99537,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AF1176,Africa (angolo Iglesias),39.29741,8.99889,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AF1177,Africa (angolo Cipro),39.29775,8.9949,bus,7,91,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0583,Istituto Agrario,39.26637,9.06658,bus,1,0,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0720,Autonomia Regionale (prima fermata),39.24277,9.27519,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0721,Autonomia Regionale (angolo delle Camelie),39.23587,9.278,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0722,Autonomia Regionale (angolo Pittori Europei),39.23877,9.27662,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0723,Autonomia Regionale (angolo Palma Fiorita),39.23914,9.2766,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0724,Autonomia Regionale (quarta fermata),39.23261,9.27952,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0725,Autonomia Regionale (Cava),39.2329,9.27948,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0726,Autonomia Regionale (angolo Cixerri),39.22828,9.28154,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0727,Autonomia Regionale (civico 46),39.22861,9.28156,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0736,Autonomia Regionale (angolo Menta Fiorita),39.236,9.27804,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0770,Autonomia Regionale (fronte civico 30),39.22416,9.28347,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0771,Autonomia Regionale (civico 30),39.22418,9.28365,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0819,Argentina (scuola),39.26294,9.13431,bus,2,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0820,Argentina (angolo San Fulgenzio),39.26163,9.13171,bus,2,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG0852,Autonomia Regionale (settima fermata),39.24253,9.27538,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG1129,Segni (fronte Torre delle Stelle),39.256,9.12634,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG1130,Argiolas (angolo Biancamano),39.25237,9.12827,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG1154,Segni (fronte Putzolu),39.25832,9.12444,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG1155,Argiolas (angolo Principe di Napoli),39.24965,9.12857,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG2075,delle Agavi (civico 63B),39.25969,9.11734,bus,2,102,56
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AG2162,Segni (ang. via dei Fiori),39.26099,9.12111,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AH1133,Archimede (angolo Avogadro),39.23571,9.13075,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AH1145,Archimede (fronte Avogadro),39.2357,9.13089,bus,1,7,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AI1127,Agavi (fronte Pioppi),39.25808,9.12003,bus,2,102,56
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AL0017,Alghero (angolo Sonnino),39.21779,9.12206,bus,3,96,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AL0018,Alghero (angolo Satta),39.2177,9.122,bus,2,61,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AL0184,Alghero (Repubblica),39.21677,9.12405,bus,2,61,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AL0185,Alghero (angolo Dante),39.21675,9.12442,bus,3,96,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AM0112,Marongiu (fronte Cimitero San Michele),39.24332,9.10205,bus,2,127,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AM0170,d Armi (Ingegneria),39.22785,9.1104,bus,7,244,133
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AM0810,Marongiu (Cimitero San Michele),39.24373,9.10224,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AM2117,Ampere (angolo Sinnai),39.24932,9.13449,bus,11,308,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AN0451,Sant Antonio (angolo Fadda),39.24061,9.19494,bus,4,66,114
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AN0682,Sant Antonio (angolo San Francesco),39.25655,9.17375,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AN0700,Sant Antonio (angolo Liguria),39.24162,9.19794,bus,5,130,156
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AN0904,Andorra,39.22938,9.13541,bus,1,176,106
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AQ0313,Aquilone (fronte Ostro),39.20371,9.14464,bus,3,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AR0515,S Arrulloni (Campi Sportivi),39.23085,9.17931,bus,2,35,74
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AR0971,S Arrulloni (angolo Silesu),39.23314,9.18427,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AR0973,S Arrulloni (fronte Silesu),39.23325,9.18419,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AR0974,S Arrulloni (fronte campi sportivi),39.23107,9.17941,bus,2,35,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AR2041,Is Arenas (angolo Pizzetti),39.23273,9.17885,bus,2,71,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AS2163,Astri (ang. via delle Felci),39.26325,9.11879,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AU0355,Ausonia (angolo Lungo Saline),39.2045,9.16218,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AU1142,Binaghi (angolo Aresu),39.25425,9.10044,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AU2005,Italia (angolo Dalla Chiesa),39.23651,9.20968,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AU2007,Dalla Chiesa (fronte Austria),39.23502,9.21041,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AV0144,Sant Avendrace (fronte Montello),39.23257,9.09762,bus,7,235,129
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AV0145,Sant Avendrace (angolo Montello),39.23249,9.09779,bus,6,228,128
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AV0146,Sant Avendrace (angolo Tirso),39.2296,9.09886,bus,6,235,129
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AV0147,Sant Avendrace (angolo Flumendosa),39.22997,9.09887,bus,6,228,128
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AV0148,Sant Avendrace (angolo Coghinas),39.22738,9.09987,bus,6,235,129
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AV0149,Sant Avendrace (fronte Coghinas),39.22731,9.10006,bus,6,228,128
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AX2157,Alenixedda (civico 101),39.22596,9.12379,bus,2,38,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AZ0209,dell Abbazia (angolo Conversi),39.22128,9.13416,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AZ0210,dell Abbazia (fronte Conversi),39.22137,9.13399,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AZ0211,dell Abbazia  (angolo Francoforte),39.22291,9.13542,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AZ0212,dell Abbazia (angolo Stoccolma),39.22339,9.13558,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AZ2045,delle Azalee (civico 9),39.25982,9.14726,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AZ2046,delle Azalee (civico 79),39.26144,9.14906,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AZ2137,delle Azalee (fronte civico 79),39.26155,9.149,bus,6,279,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),AZ2138,delle Azalee (fronte civico 9),39.25987,9.1472,bus,6,279,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA0008,Bacaredda (angolo Benedetta),39.22764,9.11998,bus,2,226,125
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA0009,Bacaredda (fronte Benedetta),39.2272,9.11982,bus,5,232,125
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA0010,Bacaredda (San Giovanni),39.22606,9.12037,bus,5,232,125
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA0011,Bacaredda (Conservatorio),39.22527,9.12099,bus,2,226,125
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA0014,Bacaredda (Mercato Civico),39.22332,9.12173,bus,1,138,72
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA0015,Bacaredda (Agenzia delle Entrate),39.22191,9.12149,bus,1,138,72
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA0016,Bacaredda (fronte Gioberti),39.22063,9.12161,bus,3,138,72
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA0813,Bacaredda (angolo Garibaldi),39.21984,9.12189,bus,1,138,72
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BA1178,Baronia (angolo Edison),39.2952,9.00278,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BC0565,Bosco Cappuccio (San Michele),39.23765,9.09856,bus,1,0,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BD0846,San Benedetto (piscina),39.23142,9.19022,bus,4,136,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BD0847,San Benedetto (angolo Atene),39.23305,9.19394,bus,4,136,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BD0848,San Benedetto (angolo Bonn),39.23457,9.19701,bus,5,200,94
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BD0935,San Benedetto (scuole),39.2358,9.19906,bus,4,136,51
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BD0936,San Benedetto (angolo Dublino),39.23484,9.19725,bus,4,136,51
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BD0937,San Benedetto (angolo Pindemonte),39.23331,9.19415,bus,4,136,51
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BD0938,San Benedetto (angolo Parigi),39.23182,9.19077,bus,4,136,51
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BD2024,San Benedetto (angolo Fiume),39.23583,9.19947,bus,2,113,76
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE0195,San Benedetto (fronte Buon Pastore),39.22184,9.12586,bus,9,419,174
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE0207,San Benedetto (fronte Poste),39.22443,9.12865,bus,6,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE0208,San Benedetto (Poste),39.22451,9.12893,bus,5,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE0217,San Benedetto (Buon Pastore),39.22183,9.12611,bus,7,342,172
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE0678,Bellini (scuole),39.26193,9.1671,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE0679,Bellini (angolo San Martino),39.25983,9.16315,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE2047,delle Begonie (fronte Palestra),39.25924,9.15149,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE2135,delle Begonie (ingresso Parco),39.25765,9.15539,bus,6,279,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BE2136,delle Begonie (Palestra),39.25928,9.15154,bus,6,279,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BI0858,Is Guadazzonis (Ospedale),39.20955,9.13676,bus,1,128,72
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BI1131,Biasi (fronte ANAS),39.23292,9.12671,bus,1,7,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BI1192,Biasi (ANAS),39.23291,9.12643,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BL1115,Balilla (angolo Bragadin),39.24669,9.12409,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BL1122,Balilla (angolo Marmilla),39.24817,9.12161,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BM1152,Barracca Manna (fronte Saba),39.25573,9.1173,bus,2,102,56
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BM1153,Barracca Manna (angolo Ungaretti),39.25442,9.11846,bus,2,102,56
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BM1190,Bembo (fronte chiesa),39.23298,9.1308,bus,1,7,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BM1191,Bembo (chiesa),39.23292,9.13064,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BN0345,Berna (fronte scuola),39.22619,9.13488,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BO0266,Bonaria (Banco di Sardegna),39.21083,9.12008,bus,12,485,266
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BO0267,Bonaria (fronte Banco di Sardegna),39.21103,9.11955,bus,13,494,264
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BO0268,Bonaria (Banca CIS),39.21009,9.12244,bus,12,485,266
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BO0269,Bonaria (RAI),39.21024,9.12227,bus,13,494,264
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BO0276,Bonaria (Basilica),39.20804,9.12531,bus,2,94,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BO0277,Bonaria (fronte Basilica),39.20784,9.12532,bus,2,94,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BO2158,Bonaria (ex Cariplo),39.21158,9.11788,bus,13,490,262
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BO2159,Bonaria (fronte ex Cariplo),39.21156,9.11787,bus,12,481,264
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BR0466,Brigata Sassari (CTM Point),39.24247,9.18106,bus,14,734,256
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BR0503,Brigata Sassari (fronte ex Fornaci),39.24636,9.17692,bus,7,213,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BR0509,Brigata Sassari (Banca),39.24286,9.18017,bus,7,321,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BR0914,Brigata Sassari (angolo Lombardia),39.24372,9.17918,bus,7,212,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BR0916,Brigata Sassari (angolo Milano),39.24292,9.18038,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0074,Borgo Sant Elia (fronte Ferrara),39.1972,9.14362,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0215,San Bartolomeo (Parcheggi),39.20064,9.14224,bus,5,185,119
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0323,Borgo Sant Elia (angolo Callas),39.1948,9.14204,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0324,Borgo Sant Elia (angolo Ferrara),39.19707,9.14338,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0325,San Bartolomeo (caserma carabinieri),39.19725,9.1447,bus,5,185,119
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0326,San Bartolomeo (fronte piazza),39.19604,9.14576,bus,1,0,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0341,Borgo Sant Elia (fronte Livingstone),39.19318,9.14122,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0342,Borgo Sant Elia (fronte Callas),39.19476,9.14219,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BS0906,Borgo Sant Elia (angolo Livingstone),39.19289,9.1409,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BT0874,Basilicata (Magistero),39.22974,9.11346,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BT0875,Basilicata (scuole),39.22837,9.11541,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BU0065,Buoncammino (Polizia),39.22269,9.11591,bus,3,160,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BU0068,Buoncammino (Anfiteatro Romano),39.22438,9.11479,bus,3,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BU0069,Buoncammino (angolo Belvedere),39.22499,9.1145,bus,4,266,140
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BU0070,Buoncammino (fronte Carcere),39.22583,9.11279,bus,4,213,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BU2000,Italia (portici),39.23637,9.20808,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BU2001,Bulgaria (fronte Italia),39.23686,9.20825,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BU2025,Buoncammino (fronte quarto chiosco),39.22678,9.1122,bus,2,116,71
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),BV0672,Bonorva (angolo Calasetta),39.25481,9.17444,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA0082,Campania (angolo Mattei),39.23252,9.1138,bus,2,105,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA0083,Campania (fronte Mattei),39.23232,9.11394,bus,4,156,101
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA0085,Campania (angolo Capitanata),39.23359,9.11178,bus,4,156,101
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA1111,Cagliari (angolo Firenze),39.24454,9.18324,bus,2,64,94
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA1112,Cagliari (angolo Livorno),39.24682,9.18645,bus,2,64,94
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA1187,Caracalla (angolo San Giuliano),39.25831,9.1336,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA1188,Caracalla (angolo Capo d Orso),39.25453,9.13258,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA1198,Caracalla (fermata Metro),39.25241,9.13428,bus,13,402,165
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA2063,Castelli (civico 19),39.23298,9.10643,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA2064,Castelli (fronte civico 11),39.23263,9.10656,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA2070,Carbonia (civico 7),39.21441,9.1193,bus,1,63,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA607,Cagliari (fronte Principe di Piemonte),39.28847,9.00339,bus,1,39,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA609,Cagliari (angolo dei Mille),39.29086,8.99943,bus,1,39,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CA611,Cagliari (angolo Gorizia),39.29216,8.99593,bus,1,39,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CB0467,Cabras (cantina sociale),39.2526,9.13676,bus,13,341,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CB0479,Cabras (angolo Italia),39.25246,9.13657,bus,12,342,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CB0481,Cabras (angolo Monte Marganai),39.25038,9.14213,bus,11,308,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CB0547,Cabras (Crusaders),39.25021,9.14196,bus,11,309,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CB0654,Cabras (campi sportivi),39.25103,9.14474,bus,10,309,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CB0823,Cabras (fronte Polizia Municipale),39.25174,9.13955,bus,11,308,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CB1251,Cimabue (angolo Diaz),39.2477,9.18838,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CB1252,Cimabue (scuole),39.24548,9.19051,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CC0012,Cocco Ortu (fronte Mercato),39.22349,9.12232,bus,2,120,85
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CC0202,Cocco Ortu (angolo Foscolo),39.22336,9.12449,bus,2,120,85
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CD0084,Cadello (angolo dei Falletti),39.23441,9.1116,bus,8,192,101
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CD0089,Cadello (fronte parco),39.23582,9.11326,bus,5,138,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CD0090,Cadello (parco),39.23581,9.11343,bus,4,97,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CD0091,Cadello (fronte uffici Città Metropolitana),39.23793,9.11591,bus,5,138,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CD0092,Cadello (uffici Città Metropolitana),39.23848,9.11728,bus,4,97,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CD0566,Cadello (angolo Monsignor Botto),39.23895,9.11771,bus,5,138,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CE0863,Curie (angolo Corsica),39.20883,9.13639,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CF0042,Carlo Felice (Rinascente),39.215,9.11099,bus,4,158,94
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CF0043,Carlo Felice (Palazzo Civico),39.2155,9.11134,bus,5,255,154
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CG0905,Cettigne (angolo Costantinopoli),39.2268,9.13608,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CG2132,Cettigne (parcheggi),39.22684,9.13653,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CH0955,Chiaramonti,39.25706,9.18472,bus,1,32,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CH1101,Chiabrera (angolo Stampa),39.23248,9.12883,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CH1103,Chiabrera (angolo Rosa),39.23271,9.12876,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI0002,Ciusa (deposito CTM),39.23211,9.12157,bus,3,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI0003,Ciusa (angolo dei Donoratico),39.23181,9.12157,bus,3,187,107
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI0006,Ciusa (Uffici Città Metropolitana),39.23011,9.12025,bus,4,253,139
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI0007,Ciusa (scuola),39.22943,9.11993,bus,6,249,139
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI0233,Ciusa (fronte San Carlo),39.23335,9.12264,bus,3,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI0234,Ciusa (angolo San Carlo),39.23311,9.12266,bus,3,187,107
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI0235,Ciusa (angolo Biasi),39.23471,9.12382,bus,3,187,107
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI0236,Ciusa (fronte Biasi),39.23519,9.12383,bus,3,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI1253,Cimitero (angolo Marconi),39.24525,9.1932,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CI1254,Cimitero,39.24525,9.19303,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CL0216,Calamattia (angolo Santa Maria Chiara),39.23996,9.12079,bus,2,30,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CL0337,Calamosca (seconda fermata ),39.19397,9.14799,bus,1,0,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CL0338,Calamosca (Strada per il Faro),39.18974,9.15011,bus,1,0,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CL0339,Calamosca (fronte Strada Faro),39.18991,9.15006,bus,1,0,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CL0340,Calamosca,39.18688,9.15167,bus,1,0,132
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CL0370,Calamosca (prima fermata),39.19371,9.14803,bus,1,0,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0334,Cimitero (cimitero di Bonaria),39.2106,9.12326,bus,4,308,108
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0597,Carmine (angolo De Sanctis),39.2796,9.02137,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0598,Carmine (fronte distributore),39.2793,9.0218,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0599,Carmine (angolo Montale),39.28118,9.01767,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0600,Carmine (fronte Montale),39.28075,9.01834,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0601,Carmine (fronte Chiesa),39.2828,9.01371,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0602,Carmine (Chiesa),39.28263,9.01389,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0603,Carmine (angolo Manno),39.28452,9.00969,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0604,Carmine (pressi Hotel Grillo),39.28424,9.01004,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0605,Carmine (angolo Sardegna),39.28611,9.00681,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0606,Carmine (prima fermata),39.28614,9.00658,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM0878,Cao di San Marco (Cittadella della Musica),39.22623,9.12143,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM1174,Centro commerciale,39.23088,9.09263,bus,1,19,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CM2139,Centro Commerciale (direzione Matteotti),39.2309,9.09268,bus,1,19,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0188,dei Conversi (Padre Pio),39.21996,9.13099,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0189,dei Conversi  (fermata Metro),39.22018,9.13131,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0458,Colombo (angolo Foscolo),39.23484,9.18363,bus,7,136,84
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0459,Colombo (angolo Paganini),39.23457,9.18375,bus,7,137,84
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0460,Colombo (scuole),39.23825,9.18035,bus,8,179,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0461,Colombo (angolo Rossini),39.23741,9.18094,bus,8,201,126
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0462,Colombo (angolo Meucci),39.24053,9.17826,bus,8,193,84
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0463,Colombo (angolo Gramsci),39.24102,9.17762,bus,8,201,126
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0522,Colombo (angolo San Benedetto),39.23141,9.18867,bus,5,104,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0523,Colombo (angolo Salieri),39.23129,9.1885,bus,2,18,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0524,Colombo (Polizia Municipale),39.23354,9.18567,bus,5,104,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO0525,Colombo (fronte Polizia Municipale),39.23325,9.18586,bus,5,105,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO1141,Ciociaria (fronte Nebida),39.23829,9.10503,bus,5,147,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CO1999,Colombo,39.2306,9.18915,bus,1,0,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CP0139,Carpaccio (fronte Circoscrizione),39.25116,9.09828,bus,3,57,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CP0644,Costantinopoli (angolo Atene),39.22535,9.13579,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CP0883,Carpaccio (Circoscrizione),39.25103,9.098,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CP1139,Circonvallazione Pirri (angolo Timo),39.25322,9.11328,bus,1,10,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CP2035,Capula (angolo Belgrano),39.2314,9.12265,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CQ1140,Cinquini (parco San Michele),39.24207,9.11084,bus,3,188,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CQ1148,Cinquini (fronte da Paganello),39.24128,9.10791,bus,3,94,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CR0113,Cornalias (angolo Cinquini),39.24022,9.10784,bus,2,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CR0114,Cornalias (chiesa),39.24241,9.10555,bus,3,57,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CR0115,Cornalias (angolo Sulcis),39.2427,9.10562,bus,3,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CR0133,Cornalias (angolo Giotto),39.24878,9.10332,bus,6,232,127
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CR0803,Cornalias (acquedotto),39.24731,9.104,bus,5,180,125
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CR0804,Cornalias (angolo Perugino),39.24891,9.10354,bus,6,229,125
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CR0809,Cornalias (fronte acquedotto),39.24702,9.10389,bus,5,183,127
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CR0890,Cornalias (angolo Brianza),39.24022,9.10756,bus,5,151,106
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CS0136,Crespellani (angolo Cimabue),39.25763,9.10077,bus,3,57,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CS0137,Crespellani (angolo Masaccio),39.25553,9.09884,bus,3,57,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CS0885,Crespellani (polizia municipale),39.25639,9.09993,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CS0886,Crespellani (fronte Tintoretto),39.25743,9.10068,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CS2022,Crespellani (fronte oratorio),39.25502,9.09638,bus,3,57,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CS2023,Crespellani (oratorio),39.25495,9.09707,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CT0227,Castiglione (angolo Grandi),39.22914,9.12857,bus,2,127,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CT0228,Castiglione (angolo Sarpi),39.22903,9.12866,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CT0231,Castiglione (campi sportivi),39.23113,9.13104,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CT0232,Castiglione (angolo Serra),39.2313,9.13095,bus,2,127,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU0741,Cittadella Universitaria,39.26875,9.12296,bus,6,213,49
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU0900,Cugia (angolo Scano),39.21558,9.12972,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU0918,Cugia (Dettori),39.21585,9.1278,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU0919,Cugia (angolo Randaccio),39.21578,9.12959,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU2087,Cittadella Universitaria (Neuroscienze),39.26908,9.12256,bus,1,49,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU2088,Cittadella Universitaria (Fisica),39.2704,9.12142,bus,1,49,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU2089,Cittadella Universitaria,39.27141,9.12252,bus,1,49,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU2090,Cittadella Universitaria (Biblioteca),39.27143,9.12394,bus,1,49,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU2091,Cittadella Universitaria (Segreteria),39.26926,9.12585,bus,1,49,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),CU2100,Cittadella Universitaria,39.26877,9.12275,bus,5,164,49
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0196,Dante (Stazione metro),39.21692,9.12501,bus,5,217,83
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0197,Dante (angolo Farina),39.21839,9.12484,bus,7,257,115
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0206,Dante (angolo Todde),39.22532,9.12533,bus,6,266,157
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0270,Dante (fronte San Saturnino),39.21371,9.12402,bus,6,308,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0271,Dante (angolo San Lucifero),39.21378,9.12376,bus,7,316,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0272,Dante (Tribunale Minori),39.21537,9.12491,bus,6,308,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0273,Dante (angolo Deledda),39.21603,9.12476,bus,7,316,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0925,Danimarca (angolo Pitz e Serra),39.23977,9.20767,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA0984,Danimarca (angolo Bulgaria),39.23854,9.20681,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA1147,Dante (angolo Cino da Pistoia),39.22261,9.12522,bus,2,34,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA2104,Aie (Casa di Cura),39.31074,8.97554,bus,1,62,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DA2156,Dante (fronte via Pais),39.2245,9.12513,bus,2,38,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DC0248,Canneto (angolo Vesalio),39.23856,9.13035,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DC2141,Dolcetta (fronte civico 4),39.24089,9.09307,bus,3,109,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DD0766,Deliperi (fronte Beato Angelico),39.25051,9.10038,bus,4,200,159
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DD0806,Deliperi (fronte scuola),39.25182,9.10014,bus,3,180,125
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DD0807,Deliperi (scuola),39.25161,9.09993,bus,5,183,127
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DE0920,Dessy (fronte Comune),39.24066,9.18565,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DG1132,Duca di Genova (angolo Conte Verde),39.2489,9.12965,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DG2116,Duca di Genova (fronte civico 52),39.25068,9.13123,bus,11,369,165
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DM0500,Don Minzoni (angolo Nazionale),39.2507,9.17426,bus,8,212,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DM0501,Don Minzoni (angolo delle Serre),39.25063,9.17413,bus,7,213,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DM0502,Don Minzoni (scuole),39.24903,9.17508,bus,9,228,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DM0504,Brigata Sassari (ex Fornaci),39.24659,9.17683,bus,8,212,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DM0505,Don Minzoni (fronte Scuole),39.2489,9.17498,bus,7,213,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DM0743,Decio Mure (Istituto Alberghiero),39.26038,9.12739,bus,1,0,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DO0004,Donoratico (angolo Capula),39.23132,9.12189,bus,5,155,102
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DO0005,Donoratico (angolo Ciusa),39.23133,9.1215,bus,3,117,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DO0225,Donoratico (fronte parco),39.23005,9.12414,bus,3,117,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DO0226,Donoratico (parco),39.23026,9.1241,bus,4,158,102
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0288,della Pineta (angolo Milano),39.20771,9.13384,bus,3,197,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0289,della Pineta (angolo dei Passeri),39.2081,9.13363,bus,3,197,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0290,della Pineta (angolo dei Colombi),39.20944,9.13245,bus,3,197,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0291,della Pineta (fronte dei Colombi),39.2102,9.13192,bus,3,197,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0292,della Pineta (fronte Dexart),39.21122,9.13116,bus,3,197,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0293,della Pineta (angolo Dexart),39.21116,9.13135,bus,3,197,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0294,della Pineta (angolo Firenze),39.2067,9.13491,bus,5,291,187
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0295,della Pineta (angolo Venezia),39.20666,9.1352,bus,5,291,187
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0296,della Pineta (fronte Chiesa),39.20538,9.1367,bus,5,291,187
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0297,della Pineta (Chiesa),39.20528,9.1374,bus,5,291,187
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP0989,De Petris (fronte campo Rosas),39.23418,9.18771,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DP1102,De Petris (angolo Manara),39.23404,9.18758,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DQ1158,D Aquino (angolo Bacone),39.24818,9.11783,bus,1,24,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DQ1159,D Aquino (fronte carabinieri),39.24723,9.11769,bus,1,24,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DR2127,Delle Rondini (angolo Dei Cigni),39.20115,9.15128,bus,1,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DS0318,del Sole (fronte del Sestante),39.20011,9.14976,bus,1,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DS0336,del Sole,39.19862,9.1524,bus,1,212,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DS0959,delle Serre (fronte Siliqua),39.2509,9.17358,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DS0960,delle Serre (angolo Verdi),39.24897,9.1707,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DS2164,De Sica,39.2618,9.11573,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DT0884,Tiepolo (fronte piazza),39.25415,9.09564,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DT0896,Sini (angolo Gherardo delle Notti),39.25348,9.09466,bus,4,87,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0414,Leonardo da Vinci (fronte Hotel Califfo),39.22322,9.24874,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0415,Leonardo da Vinci (Hotel Califfo),39.2232,9.24842,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0416,Leonardo da Vinci (fronte Hotel Setar),39.22134,9.25356,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0417,Leonardo da Vinci (Hotel Setar),39.22115,9.25353,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0419,Leonardo da Vinci (fronte Rio Solanas),39.21961,9.27929,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0420,Leonardo da Vinci (angolo San Giovanni),39.22025,9.2686,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0421,Leonardo da Vinci (Su Meriagu),39.22006,9.26847,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0422,Leonardo da Vinci (fronte Taormina),39.21931,9.2732,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0423,Leonardo da Vinci (angolo Taormina),39.21912,9.27314,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0424,Leonardo da Vinci (fronte scuole),39.21927,9.28232,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0425,L. da Vinci (scuole),39.21909,9.28226,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0643,Leonardo da Vinci (angolo Buonarroti),39.2606,9.17548,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0728,Leonardo da Vinci  (angolo Anglona),39.22071,9.26368,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0729,Leonardo da Vinci (Località Sa Tiacca),39.22051,9.26364,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0754,Leonardo da Vinci (angolo Is Pardinas),39.22502,9.24604,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),DV0940,Leonardo da Vinci (angolo Rio Solanas),39.21981,9.27976,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0553,S Ecca S Arrideli (seconda fermata),39.24268,9.25248,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0712,Sa Funtanedda,39.24157,9.23603,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0713,S Ecca S Arrideli  (angolo Lungolago Simbirizzi),39.24172,9.23617,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0714,S Ecca S Arrideli (prima fermata),39.24249,9.24351,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0715,S Ecca s Arrideli (terza fermata),39.24279,9.25223,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0716,S Ecca S Arrideli (seconda fermata),39.24175,9.26087,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0717,S Ecca S Arrideli (terza fermata),39.24171,9.26123,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0718,S Ecca S Arrideli (angolo Van Dick),39.24339,9.26807,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0719,S Ecca S Arrideli (fronte Van Dick),39.24335,9.26772,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EC0853,S Ecca S Arrideli (quarta fermata),39.24256,9.2432,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0117,Elmas (seconda fermata),39.24541,9.08856,bus,3,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0124,Elmas (distributore),39.24295,9.09044,bus,3,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0125,Elmas (fronte del Fangario),39.24216,9.09083,bus,3,109,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0127,Elmas (terza fermata),39.24983,9.08496,bus,3,109,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0128,Elmas (quarta fermata),39.25005,9.08499,bus,3,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0129,Elmas (angolo dell Autonomia),39.25227,9.08249,bus,3,109,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0130,Elmas (fronte dell Autonomia),39.25248,9.0824,bus,3,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0361,Elmas (fronte Infante Alfonso),39.24503,9.08866,bus,3,109,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0362,Elmas (angolo dell Artigianato),39.24852,9.08619,bus,3,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0363,Elmas (angolo dell Industria),39.24786,9.08649,bus,3,109,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0577,Elmas (angolo delle Miniere),39.25796,9.073,bus,5,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0578,Elmas (centro commerciale),39.25779,9.0727,bus,5,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0581,Elmas (Istituto Agrario),39.26286,9.0626,bus,5,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0582,Cagliari (fronte Provveditorato Elmas),39.26283,9.06104,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0680,Lussu (angolo Romagnino),39.25932,9.16166,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0681,Lussu (angolo Zucca),39.25744,9.15983,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EL0691,Lussu (fronte Carabinieri),39.25496,9.15981,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EM0104,Emilia (angolo Mandrolisai),39.23829,9.10188,bus,6,255,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ET1124,Toti (fronte scuole),39.25146,9.12215,bus,2,102,56
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EU0913,Europa (parco),39.28924,9.0072,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EU1163,Europa (fronte parco),39.28906,9.00744,bus,7,91,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EU1164,Europa (Centro Giovani),39.29148,9.00767,bus,7,91,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),EU1179,Europa (scuole),39.29076,9.00735,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FA0314,Favonio (fronte chiesa),39.20235,9.14469,bus,1,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FA0320,Favonio (fronte Garbino),39.20042,9.14695,bus,1,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FA1109,Fadda (fronte Questura),39.24338,9.19266,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FA1114,Fadda (angolo Angioni),39.2433,9.19259,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FA2015,Sole (fronte giardini ex Vetreria),39.24691,9.13198,bus,12,430,187
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FA2128,Favonio (civico 69),39.19931,9.14842,bus,1,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FB0452,Bratelli Bandiera (fronte Baylle),39.2373,9.19371,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FB0453,Fratelli Bandiera (angolo Baylle),39.23711,9.19315,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FE0223,28 Febbraio (fronte Assessorato Regionale),39.22921,9.12627,bus,5,154,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FE0224,28 Febbraio (Assessorato Regionale),39.22937,9.12653,bus,6,194,102
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FG0214,San Fulgenzio (angolo Marconi),39.26173,9.13114,bus,4,132,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FG0737,San Fulgenzio (angolo Mure),39.26022,9.13294,bus,6,268,106
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI0443,Fiume (fronte canneto),39.2332,9.2148,bus,2,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI0445,Fiume (angolo Umbria),39.23643,9.19955,bus,5,144,18
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI0446,Fiume (angolo San Benedetto),39.23625,9.19966,bus,4,86,18
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI0447,Fiume (angolo San Salvatore),39.2373,9.19757,bus,4,87,18
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI0448,Fiume (angolo Fieramosca),39.23713,9.1976,bus,4,86,18
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI0449,Fiume (fronte parco),39.2337,9.21074,bus,2,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI0941,Fiume (canneto),39.23292,9.2155,bus,2,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI0942,Fiume (angolo Dalla Chiesa),39.23407,9.20966,bus,2,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI1120,Filzi (angolo Antonietti),39.24494,9.12385,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI2018,Fiume (angolo Novergia),39.23477,9.205,bus,2,107,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI2019,Fiume (fronte Norvegia),39.23459,9.20487,bus,2,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI2020,Fiume (angolo Borsellino),39.23544,9.20199,bus,2,107,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FI2021,Fiume (fronte Borsellino),39.23507,9.2026,bus,3,113,76
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FL0413,Flumini,39.2214,9.28624,bus,2,102,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FL0494,Flumini (Circonvallazione),39.21774,9.28888,bus,4,81,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FL0516,Flumini (cantoniera),39.21896,9.28759,bus,4,84,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FL0558,Autonomia Regionale (fronte Mulinu Coccu),39.21906,9.28589,bus,4,82,65
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FL0633,Autonomia Regionale (angolo Mulinu Coccu),39.21934,9.28589,bus,3,84,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FM0986,Fieramosca (parco),39.23625,9.19615,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FM0987,Fieramosca (angolo Trieste),39.23486,9.19347,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FN0123,del Fangario (angolo Elmas),39.24302,9.09401,bus,3,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FU0710,Sa Funtanedda (angolo Tibula),39.24026,9.2299,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),FU0711,Sa Funtanedda (angolo Carbia),39.24023,9.22951,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GA0496,Gallus (Torre),39.25359,9.17058,bus,8,212,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GA0497,Gallus (fronte Torre),39.25364,9.17022,bus,8,239,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GA2078,Gallura (Chiesa),39.25911,9.11072,bus,1,82,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GC0301,Cagna (angolo Curie),39.20699,9.13873,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GC0814,Giulio Cesare (angolo Clelia),39.26184,9.1402,bus,1,32,16
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GC0816,Giulio Cesare (angolo Sant Angelo),39.26305,9.13976,bus,3,168,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GC0826,Giulio Cesare (fronte cimitero),39.26495,9.13915,bus,1,32,16
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GC0829,Giulio Cesare (cimitero),39.26511,9.13923,bus,3,131,49
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GC0836,Giulio Cesare (angolo del Redentore),39.25863,9.14121,bus,1,32,16
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GC0861,Cagna (angolo Is Guadazzonis),39.21027,9.14072,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GC0862,Cagna (angolo Malpighi),39.20887,9.13954,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GD0676,Deledda (angolo Giovanni XXIII),39.2476,9.1572,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GH0732,Gherardo delle Notti (scuole),39.25274,9.09797,bus,5,87,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GH0833,Gherardo delle Notti (angolo De Martis),39.25299,9.09781,bus,3,82,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GH2016,Gherardo delle Notti (fronte Laconi),39.25329,9.09351,bus,1,0,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GH2017,Gherardo delle Notti (angolo Laconi),39.25335,9.09376,bus,2,29,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GI0249,Flavio Gioia (fronte Chiesa),39.23624,9.13291,bus,2,127,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GI0250,Flavio Gioia (Chiesa),39.23653,9.13293,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GI0251,Flavio Gioia (fronte portici),39.23412,9.13243,bus,3,134,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GI0252,Flavio Gioia (portici),39.2342,9.13266,bus,3,132,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GI0640,Flavio Gioia (fronte scuola),39.23759,9.13153,bus,2,253,178
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GN0080,Giorgino (villaggio pescatori),39.21226,9.09151,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GN0118,Angioni (giardini),39.24199,9.19409,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GN0395,Giorgino (Villaggio Pescatori),39.2121,9.09088,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GN0564,Giorgino (ex fabbrica),39.21127,9.08894,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GN0569,Giorgino (fronte ex fabbrica),39.21109,9.08881,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GN1108,Angioni (centro commerciale),39.24271,9.19534,bus,2,64,94
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GN2098,Giorgino (traversa Porto Canale),39.2083,9.08448,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GN2099,Giorgino (fronte traversa Porto Canale),39.20829,9.08466,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GO2077,Goceano (fronte supermertato),39.25994,9.11272,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GP0760,Peretti (uffici INPS),39.24998,9.11348,bus,5,107,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GP0761,Peretti (fronte uffici INPS),39.2498,9.11351,bus,5,108,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GP0762,Peretti (fronte ospedale Brotzu),39.25123,9.10881,bus,5,115,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GP0763,Peretti (ospedale Brotzu),39.25109,9.10875,bus,7,116,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GP0764,Peretti (uffici ASL),39.25181,9.10395,bus,8,192,124
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GP0765,Peretti (Hotel Quadrifoglio),39.25164,9.1041,bus,9,243,124
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0380,Saline (fronte AIAS),39.21626,9.17684,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0383,Golfo di Quartu (lido Finanza),39.22084,9.18768,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0384,Golfo di Quartu (fronte lido Carabinieri),39.21842,9.1822,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0385,Golfo di Quartu (La Bussola),39.22287,9.19316,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0386,Golfo di Quartu (fronte lido Vigili del fuoco),39.22064,9.18676,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0387,Golfo di Quartu (Lido Mediterraneo),39.22543,9.20099,bus,1,34,30
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0388,Golfo di Quartu (fronte Bussola),39.22287,9.19227,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0389,Golfo di Quartu (Torre),39.22733,9.2071,bus,1,34,30
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0392,Golfo di Quartu (fronte Torre),39.22733,9.20615,bus,1,34,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0394,Golfo di Quartu (fronte lido Mediterraneo),39.22538,9.20004,bus,1,34,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0397,Golfo di Quartu (Fortino),39.22816,9.21275,bus,1,34,30
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0398,Golfo di Quartu (fronte Fortino),39.22837,9.21174,bus,1,34,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0399,Golfo di Quartu (angolo Da Vinci),39.22945,9.21873,bus,1,34,30
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GQ0400,Golfo di Quartu (angolo Fiume),39.22945,9.21776,bus,1,34,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GS1125,Ginestre (angolo Toti),39.25268,9.12102,bus,2,102,56
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GS1126,Agavi (fronte dei Castagni),39.25561,9.12203,bus,2,102,56
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0140,Giotto (angolo Carpaccio),39.2506,9.09596,bus,3,57,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0141,Giotto (giardini),39.24952,9.10047,bus,3,57,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0658,San Gottardo (Chiesa),39.25932,9.14581,bus,6,279,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0659,San Gottardo (angolo Diocleziano),39.26102,9.14513,bus,6,279,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0661,San Gottardo (angolo Dorgali),39.26281,9.14346,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0662,San Gottardo (fronte Quinto Fabio Massimo),39.26056,9.14519,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0666,San Gottardo (angolo Cortis),39.26236,9.14407,bus,6,279,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0742,San Gottardo (Stazione Metro),39.26381,9.14153,bus,5,403,195
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0767,Giotto (angolo Cornalias),39.24943,9.10223,bus,7,220,162
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0805,Giotto (angolo Deliperi),39.24961,9.10173,bus,3,180,125
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0881,Giotto (fronte giardini),39.24964,9.0999,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0882,Giotto (angolo Carpaccio),39.25036,9.09637,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GT0947,San Gottardo (stazione Metro),39.26386,9.14133,bus,1,25,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GU0300,Giudicati,39.22839,9.12495,bus,1,82,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GV0454,Vico (fronte Rosselli),39.23625,9.19136,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GV0455,Vico (angolo Salvemini),39.23626,9.19109,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GV0456,Vico (scuole),39.23514,9.18793,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GV0457,Vico (angolo Iglesias),39.23534,9.18825,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GV0992,Vico (angolo Manara),39.23442,9.18567,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),GV0997,Vico (angolo Colombo),39.23441,9.18537,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),HB0520,Ospedale Brotzu,39.25026,9.10867,bus,2,253,178
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),HB2097,Ingresso Ospedale Brotzu,39.25006,9.10824,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ID0744,Indipendenza (Torre San Pancrazio),39.22122,9.11668,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IG0860,Is Guadazzonis (scuole),39.2104,9.13934,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IL1123,Marmilla (angolo Monsignor Virgilio),39.24964,9.12275,bus,2,102,56
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM0086,Is Mirrionis (angolo Falletti),39.2347,9.11039,bus,4,202,100
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM0087,Is Mirrionis (Chiesa),39.23504,9.10988,bus,8,306,168
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM0099,Is Mirrionis (Ospedale),39.23616,9.10771,bus,8,306,168
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM0100,Is Mirrionis (fronte Ospedale),39.23618,9.10805,bus,4,202,100
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM0101,Is Mirrionis (angolo Timavo),39.23702,9.10559,bus,8,306,168
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM0102,Is Mirrionis (angolo Fontana Raminosa),39.23712,9.10594,bus,4,202,100
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM0103,Is Mirrionis (angolo Montesanto),39.23778,9.10201,bus,7,265,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM0171,Is Mirrionis (Magistero),39.22926,9.11109,bus,5,95,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM2026,Is Mirrionis (fronte Magistero),39.22958,9.11091,bus,4,94,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IM2169,Is Mirrionis (fronte CUS Cagliari),39.23291,9.11108,bus,4,135,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IN1136,Brancaleone (Giua),39.24311,9.13968,bus,1,24,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IN1137,Pisano (casa di riposo),39.24239,9.14098,bus,1,24,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IP0356,Ippodromo (angolo Ausonia),39.20642,9.16512,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IR0077,Romagna (fronte parcheggi),39.22779,9.11858,bus,3,206,120
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IS0668,Istria (angolo Gorizia),39.2512,9.16349,bus,8,225,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IS0669,Istria (fronte Municipio),39.25346,9.16549,bus,8,225,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IT0552,Italia (Vetreria),39.24841,9.13126,bus,10,309,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IT0690,Italia (angolo D Acquisto),39.24671,9.12985,bus,10,309,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IT0815,Italia (angolo Sinnai),39.25016,9.13285,bus,1,1,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IT0824,Italia (portici),39.24682,9.12976,bus,12,372,165
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IT2030,Italia (angolo Dalla Chiesa),39.23635,9.21,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),IT2107,Italia (fronte Liguria),39.30886,8.96974,bus,1,62,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),JE0131,Jenner (fronte Oncologico),39.24573,9.11528,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),JE0559,Jenner (Oncologico),39.24558,9.11521,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),JE0560,Jenner (Ingresso Ospedale Brotzu),39.2489,9.11093,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),JE0842,Jenner (angolo Koch),39.2411,9.11769,bus,5,104,65
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),JE0869,Jenner (fronte Koch),39.24115,9.11782,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),JE0870,Jenner (fronte Casa Accoglienza),39.24363,9.11611,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),JE0872,Jenner (Casa Accoglienza),39.24313,9.1162,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),JE2079,Jenner (Uscita Ospedale Brotzu),39.24877,9.11088,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LA2069,Lanusei (fronte civico 51),39.21408,9.11887,bus,1,63,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LB0315,Libeccio (fronte Aquilone),39.20271,9.14699,bus,3,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LE0825,Legnano (angolo Santa Maria Chiara),39.24189,9.12322,bus,8,259,134
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LG0755,Alfonso Ligas,39.25188,9.11167,bus,1,0,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LI0078,Liguria (Pacinotti),39.22929,9.11772,bus,2,105,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LI0079,Liguria (fronte Pacinotti),39.22942,9.11738,bus,3,115,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LI0081,Liguria (angolo Istria),39.23069,9.11589,bus,3,115,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LI0738,Liguria (parco),39.2311,9.11565,bus,2,105,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LI2048,della Libertà (civico 97),39.25756,9.1554,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LI2050,della Libertà (civico 33),39.25475,9.1578,bus,6,279,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LI2106,Liguria (civico 10),39.30906,8.97345,bus,1,62,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LI2134,della Libertà (civico 20),39.25499,9.15757,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LL0327,Vergine di Lluc,39.19718,9.14692,bus,5,279,119
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LM0909,Lamarmora (fronte Cattedrale),39.21869,9.11608,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LM0910,Lamarmora (angolo Bastione Santa Caterina),39.21709,9.11597,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LO0653,San Lorenzo (angolo Tonara),39.25917,9.13646,bus,4,235,106
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0180,Poetto (angolo Pantelleria),39.19608,9.15206,bus,3,84,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0308,Poetto (ponte Vittorio),39.20258,9.14066,bus,9,374,251
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0310,Poetto (stadio Amsicora),39.2047,9.13861,bus,4,84,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0322,Poetto (fronte Campo Rossi),39.20102,9.14271,bus,3,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0328,Poetto (fronte Grecale),39.19937,9.14574,bus,3,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0329,Poetto (angolo Grecale),39.19957,9.14579,bus,6,269,181
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0330,Poetto (civico 38),39.19854,9.14764,bus,6,269,181
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0331,Poetto (angolo Vergine di Lluc),39.19787,9.14843,bus,3,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0332,Poetto (caserma Monfenera),39.19689,9.15014,bus,3,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0333,Poetto (fronte Monfenera),39.19718,9.15009,bus,3,84,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0335,Poetto (fronte dei Tritoni),39.19516,9.15324,bus,3,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0357,Poetto (angolo Tremiti),39.20652,9.16526,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0358,Poetto (Ippodromo),39.20972,9.16904,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0359,Poetto (angolo San Pietro),39.20795,9.16686,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0371,Poetto (angolo Tramontana),39.201,9.14317,bus,9,375,249
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0374,Poetto (fronte Ippodromo),39.20964,9.16908,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0375,Poetto (fronte vecchio Ospedale),39.21178,9.17162,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0376,Poetto (ex Ospedale Marino),39.21145,9.17133,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0377,Poetto (Idrovora - Ospedale Marino),39.2131,9.17284,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0378,Poetto (Idrovora - Parco Molentargius),39.213,9.17279,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0379,Saline (AIAS),39.21626,9.17777,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0381,Poetto (lido Polizia),39.21857,9.18313,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LP0948,Poetto (Lido Esercito),39.20807,9.16709,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LR2049,Liri (località Santa Luria),39.21134,9.30424,bus,1,52,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LS0348,Lungo Saline (angolo Gorgona),39.19722,9.15826,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LS0349,Lungo Saline (fronte Gorgona),39.19722,9.15815,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LS0350,Lungo Saline (angolo Montecristo),39.19887,9.15878,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LS0351,Lungo Saline (fronte Montecristo),39.19876,9.15864,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LS0352,Lungo Saline (angolo Ischia),39.20163,9.16017,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LS0353,Lungo Saline (fronte Ischia),39.2016,9.15994,bus,4,102,96
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LS0354,Lungo Saline (lato Chiesa),39.20477,9.16212,bus,4,101,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LS0972,Lungo Saline (angolo d Elba),39.19521,9.15767,bus,4,119,132
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LU0120,Lunigiana (Hotel Sardegna),39.24178,9.0987,bus,1,105,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LU2058,Lunigiana (lato civico 44),39.24165,9.09877,bus,4,150,74
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LV0071,La Vega (Clinica),39.22579,9.11736,bus,1,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LV0072,La Vega (angolo San Vincenzo),39.22477,9.11759,bus,1,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LV0961,Centro Commerciale Le Vele,39.24533,9.16678,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LY0033,La Plaia (fronte parcheggio),39.21491,9.10429,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LY0035,La Plaia (fronte mercato Ittico),39.21487,9.10208,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),LY0037,La Plaia (mercato ittico),39.21498,9.10108,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0218,Marconi (civico 71),39.23039,9.13375,bus,5,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0219,Marconi (fronte Tommaseo),39.22667,9.13061,bus,5,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0220,Marconi (Scuola Foscolo),39.22932,9.13246,bus,6,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0229,Marconi (Asse Mediano),39.23129,9.13442,bus,6,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0253,Marconi (fronte Quartiere Europeo),39.23376,9.13758,bus,5,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0254,Marconi (lato Vienna),39.23339,9.13689,bus,6,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0255,Marconi (Istituto ITS Mo.So.s.),39.23571,9.14026,bus,5,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0256,Marconi (fronte Istituto ITS Mo.So.s.),39.23576,9.14004,bus,6,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0464,Marconi (angolo Volta),39.24163,9.17917,bus,11,301,112
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0465,Marconi (Credito Italiano),39.24166,9.17884,bus,11,309,154
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0470,Marconi (angolo Angioy),39.2431,9.1867,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0478,Marconi (angolo Torricelli),39.24235,9.17214,bus,3,108,28
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0480,Marconi (fronte Torricelli),39.24247,9.17216,bus,3,108,28
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0482,Marconi (centro medico),39.23744,9.14289,bus,6,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0483,Marconi (fronte le Vele),39.24295,9.16761,bus,3,108,28
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0492,Manin (portici),39.25247,9.16669,bus,8,212,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0493,Manin (fronte Sauro),39.25101,9.16469,bus,8,212,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0519,Marconi (fronte Vigili del Fuoco),39.24107,9.14965,bus,4,108,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0521,Marconi (civico 175),39.23735,9.14305,bus,5,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0623,Marconi (angolo Tommaseo),39.22655,9.13031,bus,6,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0636,Marconi (Vigili del Fuoco),39.24115,9.14943,bus,6,216,80
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0911,Marconi (fronte Clinica),39.24201,9.17563,bus,3,108,28
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0912,Marconi (Le Vele),39.24323,9.16631,bus,3,108,28
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA0915,Marconi (clinica),39.24186,9.17593,bus,3,108,28
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA1265,Marconi (angolo Cavaro),39.24448,9.18989,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA2081,Don Matzeu (civico 3),39.23573,9.13392,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MA2082,Don Matzeu (campi sportivi),39.23582,9.13386,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MC0239,Santa Maria Chiara (angolo Cuoco),39.24101,9.1207,bus,6,123,61
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MC0240,Santa Maria Chiara (fronte Calamattia),39.24092,9.12035,bus,8,166,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MC0242,Santa Maria Chiara (scuole),39.24368,9.12366,bus,11,311,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MC0555,Santa Maria Chiara (angolo Balilla),39.24536,9.12674,bus,12,372,165
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MC1160,Santa Maria Chiara (angolo Fabio Filzi),39.24463,9.12425,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MD0966,Mandas (angolo Marrubiu),39.25655,9.18367,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME0156,De Magistris (Teatro Massimo),39.22297,9.10562,bus,5,94,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME0157,Merello (chiesa),39.22239,9.10689,bus,7,158,99
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME0164,Merello (angolo Oslavia),39.22337,9.10857,bus,5,94,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME0165,Merello (angolo Vittorio Veneto),39.22523,9.11025,bus,5,94,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME0166,Merello (angolo San Giovanni Bosco),39.22356,9.10919,bus,7,158,99
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME0167,Merello (fronte Vittorio Veneto),39.22574,9.11045,bus,7,158,99
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME0168,Merello (fronte Ingegneria),39.22769,9.11026,bus,9,308,168
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME0476,Merello (angolo Sant Antonio),39.23967,9.19342,bus,5,119,50
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ME1151,della Menta (angolo Mereu),39.25513,9.11631,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MG0488,I Maggio (Salesiani),39.24631,9.15837,bus,3,108,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MG0489,I Maggio (fronte Deledda),39.24603,9.15823,bus,2,108,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MG0490,I Maggio (fronte liceo),39.24727,9.15967,bus,4,108,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MG0491,I Maggio (Liceo),39.24736,9.16,bus,3,121,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MH0877,Marche (angolo Piceno),39.22731,9.11916,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MI0280,Milano (angolo Genova),39.208,9.12839,bus,2,94,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MI0281,Milano (angolo Perugia),39.20811,9.12813,bus,2,94,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MI0284,Milano (angolo Messina),39.20764,9.13096,bus,2,94,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MI0285,Milano (angolo Grosseto),39.20786,9.13079,bus,2,94,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MI0286,Milano (angolo Arezzo),39.20719,9.13327,bus,2,94,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MI0287,Milano (fronte Arezzo),39.20733,9.13293,bus,2,94,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MM0044,Mameli (angolo Carlo Felice),39.21672,9.11234,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MM0045,Mameli (angolo Sassari),39.21775,9.11053,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MM0163,Mameli (angolo Caprera),39.21898,9.10798,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MO0246,Menotti (angolo Morelli),39.24242,9.1307,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MO0981,Mori (angolo Negri),39.23896,9.1875,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MO2027,Monaco (angolo Dalla Chiesa),39.2355,9.20842,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MP0088,Piovella (de Esquivel),39.23625,9.11268,bus,3,94,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MP0094,Piovella (fronte Sella),39.23856,9.11279,bus,3,94,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MP0095,Piovella (fronte chiesa),39.24036,9.11225,bus,3,94,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0401,Margine Rosso (angolo Scirocco),39.22991,9.2235,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0402,Margine Rosso (angolo Melibodes),39.2301,9.22345,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0403,Margine Rosso (fronte Molaria),39.22886,9.2264,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0404,Margine Rosso (angolo Othoca),39.2293,9.2255,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0405,Margine Rosso (fronte Neapolis),39.22834,9.22889,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0406,Margine Rosso (angolo Sussalai),39.22854,9.22834,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0407,Margine Rosso (quarta fermata),39.22713,9.23338,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0408,Margine Rosso (angolo Antas),39.22702,9.23436,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0409,Margine Rosso (fronte Marco Polo),39.22661,9.23848,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0410,Margine Rosso (angolo Marco Polo),39.22667,9.23894,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0411,Margine Rosso (angolo Pianosa),39.2259,9.24338,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0412,L. da Vinci (angolo Asparago),39.22607,9.24335,bus,3,50,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR0740,San Martino (cimitero Pirri),39.2436,9.13221,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MR2131,Margine Rosso (angolo Cipro),39.22486,9.24601,bus,3,49,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0172,Is Maglias (angolo Asiago),39.23386,9.10187,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0173,Is Maglias (Ingegneria),39.2282,9.10891,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0174,Is Maglias (angolo dei Punici),39.22838,9.10865,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0177,Is Maglias (fronte Montegrappa),39.23311,9.10267,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0178,Is Maglias (angolo Monte Grappa),39.23252,9.1031,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0179,Is Maglias (angolo Doberdò),39.23414,9.10175,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0181,Is Maglias (angolo Trincea delle Frasche),39.23569,9.10016,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0182,Is Maglias (angolo Pasubio),39.23528,9.10041,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0768,Is Maglias (Azuni),39.23175,9.10432,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS0769,Is Maglias (fronte Azuni),39.23147,9.10463,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS2037,Is Maglias (Ingegneria Elettronica),39.22993,9.10744,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MS2038,Is Maglias (nuovi edifici),39.23076,9.10585,bus,4,150,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MT0648,Motorizzazione Civile,39.26081,9.09201,bus,1,20,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MU0970,Musica (Parco Molentargius),39.23184,9.17744,bus,2,35,74
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MU0975,Musica (Stradivari - Parco Molentargius),39.23209,9.17743,bus,1,14,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MU1261,Musica (angolo Rossini),39.23454,9.17522,bus,1,14,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MZ0670,Mazzini (poliambulatorio),39.25393,9.17186,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MZ2130,Mazzini (fronte civico 3),39.21562,9.11612,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),MZ2155,Manzoni (civico 20),39.22176,9.12314,bus,2,38,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NA0619,Nazionale (angolo Italia),39.3079,8.96914,bus,4,62,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NA0620,Nazionale (fronte Italia),39.30721,8.97001,bus,3,66,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NA0621,Nazionale (angolo Stazione),39.30911,8.96727,bus,4,62,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NA0622,Nazionale (angolo Stazione),39.3091,8.96709,bus,3,66,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NA0625,Nazionale (chiesa),39.30983,8.9633,bus,4,62,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NG1107,Nigra (fronte polisportiva),39.24197,9.19599,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NO0701,4 Novembre (angolo Amsicora),39.23946,9.19137,bus,5,157,195
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NO0849,IV Novembre (fronte Fiume),39.23931,9.19255,bus,4,205,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NP0706,Paganini (fronte Fogazzaro),39.23438,9.18128,bus,1,14,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NP0707,Paganini (angolo Fogazzaro),39.23433,9.18073,bus,1,14,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NS0158,Sauro (uffici comunali),39.22229,9.10335,bus,7,220,153
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NZ0956,Nazionale (del Crocifisso),39.25538,9.1814,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NZ0957,Nazionale (fronte municipio),39.25424,9.17997,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NZ0958,Nazionale (angolo Selargius),39.25269,9.17728,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NZ0962,Nazionale (angolo Ballero),39.25122,9.17451,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NZ0963,Nazionale (angolo Quartu),39.25253,9.17719,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NZ0964,Nazionale (biblioteca),39.25367,9.17932,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NZ0965,Nazionale (vico VI Nazionale),39.25512,9.18131,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),NZ1138,Pisano (fronte Marconi),39.24232,9.13982,bus,1,24,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),OE0245,Poerio (angolo Melis),39.24073,9.12861,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),OR2076,delle Ortensie (civico 27),39.25822,9.11565,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),OS0060,Ospedale (clinica Macciotta),39.22164,9.11306,bus,3,126,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),OS0061,Ospedale (ospedale),39.22177,9.11297,bus,2,97,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PA0205,Pascoli (angolo Petrarca),39.2238,9.12644,bus,6,300,189
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PA0817,Palau (angolo Giulio Cesare),39.26175,9.13856,bus,2,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PA2083,Parigi (civico 29),39.23625,9.13698,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PA2084,Parigi (fronte civico 29),39.23627,9.13697,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PA2085,Parigi (Polizia Municipale),39.2383,9.13587,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PA2086,Pascal (fronte civico 1),39.23848,9.13682,bus,1,6,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PB1183,Porto Botte (fermta Metro),39.25275,9.13488,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PB1184,Porto Botte (angolo Scevola),39.25502,9.13308,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PB1185,Porto Botte (angolo Aritzo),39.25787,9.1338,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PC0119,Abruzzi (cimitero San Michele),39.24239,9.10115,bus,2,220,134
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PC0657,Giorgino (Guardia di Finanza),39.21061,9.08056,bus,2,46,66
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PC1272,della Pace (vico della Pace),39.24831,9.17749,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PC2055,Porto Canale,39.21725,9.08274,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PC2129,Porto Canale fronte GdF,39.21069,9.08064,bus,2,23,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PC2170,Porto Canale (altezza agenzie marittime),39.21281,9.08238,bus,7,118,97
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PE0190,Pergolesi (angolo Donizetti),39.22138,9.12937,bus,3,194,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PE0191,Pergolesi (angolo Cimarosa),39.22106,9.12956,bus,3,194,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PE0192,Pergolesi (angolo Rossini),39.22241,9.12801,bus,3,194,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PE0193,Pergolesi (angolo San Benedetto),39.22249,9.12769,bus,3,194,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PF0134,Piero della Francesca (angolo Peretti),39.25072,9.10311,bus,5,86,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PF0135,Piero della Francesca (angolo Monte Bianco),39.25641,9.10216,bus,3,57,38
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PF0626,Piero della Francesca (fronte Centro Commerciale),39.25299,9.10252,bus,1,110,74
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PF0845,Piero della Francesca (angolo Aresu),39.25444,9.10238,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PF0887,Piero della Francesca (fronte Monte Bianco),39.25667,9.10198,bus,1,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PF2072,Piero della Francesca (civico 4),39.2504,9.10293,bus,1,49,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PG0221,Giovanni XXIII (Chiesa),39.22721,9.12637,bus,7,274,157
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PG0222,Giovanni XXIII (fronte Alberti),39.22737,9.12662,bus,7,292,157
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PG0699,Portogallo (angolo Sant Antonio),39.24236,9.20151,bus,5,130,156
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PG0851,Portogallo (angolo Pitz e Serra),39.24088,9.20254,bus,5,130,156
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PI0075,Piemonte (fronte Chiesa),39.22752,9.11693,bus,1,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PI0703,Piemonte (fronte Ciusa),39.23993,9.19885,bus,5,123,113
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PI2080,Luigi Pirandello (fronte civico 3),39.25095,9.11856,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PJ0982,Piemonte (angolo Iolanda),39.23951,9.19702,bus,5,123,113
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PL0198,Paoli (angolo Tola),39.2201,9.12344,bus,5,164,121
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PL0199,Paoli (angolo Settembrini),39.22023,9.12341,bus,3,127,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PL0988,Perda Longa (fronte scuole),39.23423,9.19133,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PL0999,Perda Longa (scuole),39.23413,9.19111,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PL1157,Anassagora (fronte centro commerciale),39.24844,9.11949,bus,1,24,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PL1161,Platone (Ierfop),39.24782,9.12055,bus,1,24,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PM0029,Matteotti (fronte Stazione FS),39.21553,9.10929,bus,3,276,144
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PM0030,Matteotti (fronte stazione Arst),39.21535,9.10928,bus,5,435,166
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PM0832,Matteotti (fronte stazione FS),39.2155,9.10935,bus,4,194,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PM1200,Roma (Stazione FS),39.21581,9.10904,bus,5,210,79
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PM2108,Sassari (fronte parcheggio stazione),39.21502,9.10863,bus,1,99,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PO0159,Pola (angolo Mameli),39.22048,9.10544,bus,8,221,153
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PO0979,Eligio Porcu (angolo Cavour),39.24155,9.18329,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PR0062,Porcell (angolo dei Genovesi),39.22083,9.11569,bus,3,126,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PR0660,Praga (angolo Atene),39.25206,9.15763,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PR0977,Parini (civ.81),39.23622,9.17727,bus,1,14,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PR0978,Parini (angolo Cilea),39.23755,9.1796,bus,1,14,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PS0257,Pessina (fronte Tribunale),39.21584,9.12626,bus,3,155,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PS0258,Pessina (fronte Gianturco),39.21549,9.12704,bus,1,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PS0263,Pessina (fronte Taramelli),39.21335,9.12923,bus,1,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PS0264,Pessina  (angolo Taramelli),39.21344,9.12932,bus,1,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PS0834,del Pino Solitario (fronte Garofani),39.2719,9.05254,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PS0835,del Pino Solitario (angolo Polveriera),39.26888,9.04824,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PS0867,Pessina (Palazzo di Giustizia),39.21623,9.12591,bus,2,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PS2142,del Pino Solitario (Ufficio Postale),39.27062,9.05015,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PT0203,Petrarca (angolo Cavalcanti),39.22326,9.12575,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PT0204,Petrarca (angolo Dante),39.22339,9.12589,bus,6,352,242
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PT1144,Pitagora,39.23514,9.13133,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PU0122,Puglia (parcheggi),39.24295,9.09804,bus,2,115,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PU2060,Puglia (civico 1),39.24314,9.09999,bus,3,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0428,Flumini (angolo San Teodoro),39.21843,9.29811,bus,2,84,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0429,Provinciale Villasimius (angolo lago di Alserio),39.21571,9.30127,bus,2,81,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0430,Provinciale Villasimius (angolo dei Papaveri),39.21221,9.30499,bus,2,84,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0431,Provinciale Villasimius (angolo Liri),39.21163,9.3055,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0432,Provinciale Villasimius (fronte del Transatlantico,39.21002,9.30886,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0433,Provinciale Villasimius (angolo del Transatlantico,39.20979,9.30912,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0434,Provinciale Villasimius (fronte del Galeone),39.20853,9.31192,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0435,Provinciale Villasimius (angolo del Galeone),39.20801,9.31235,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0436,Provinciale Villasimius (Camping),39.20555,9.31909,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0437,Provinciale Villasimius (fronte Camping),39.20541,9.31916,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0438,Provinciale Villasimius (angolo dei Pioppi),39.19937,9.32649,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0439,Provinciale Villasimius (Is Mortorius),39.19907,9.32729,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0472,Provinciale Villasimius (fronte Lago di Alserio),39.21561,9.30157,bus,2,84,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0475,Provinciale Villasimius (angolo Lago di Varese),39.21712,9.29956,bus,2,81,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV0772,Fiorelli (Istituto Biologia),39.2028,9.14053,bus,1,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV1134,Pisano (centro commerciale),39.24815,9.13676,bus,3,94,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PV1181,Pisano (parco Terramaiani),39.24425,9.13829,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PY0047,Yenne (angolo Vittorio Emanuele),39.21712,9.11302,bus,3,161,97
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PY0056,Yenne (fronte Azuni),39.21799,9.11361,bus,3,155,91
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0697,Pitz e Serra (angolo Irlanda),39.24057,9.20742,bus,4,130,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0704,Pitz e Serra (angolo Cecoslovacchia),39.24039,9.20186,bus,5,123,113
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0705,Pitz e Serra (angolo Danimarca),39.24028,9.20797,bus,3,66,61
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0708,Pitz e Serra (Liceo),39.24068,9.21264,bus,3,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0709,Pitz e Serra,39.24053,9.21326,bus,1,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0752,Pitz e Serra (fronte Nostra Signora del Buon Cammi,39.23973,9.22499,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0753,Pitz e Serra (Nostra Signora del Buon Cammino),39.2398,9.22515,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0993,Pitz e Serra (angolo Viniola),39.24034,9.2196,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ0996,Pitz e Serra (fronte Viniola),39.24053,9.21914,bus,2,32,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ1259,Pizzetti (fronte spiazzo),39.23215,9.17998,bus,2,57,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),PZ2145,Pitz e Serra - Liceo Quartu Sant Elena,39.24054,9.21385,bus,2,0,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),QR0032,Quirra (mercato civico),39.23907,9.10775,bus,2,53,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),QR0098,Quirra (fronte mercato),39.23901,9.10681,bus,5,151,106
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),QU1271,Quartu (fronte Chiesa),39.25125,9.17758,bus,1,16,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RE0538,Redentore (Giardinetti),39.2581,9.1383,bus,4,235,106
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RE0821,Redentore (angolo Giulio Cesare),39.25527,9.14073,bus,5,267,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RE0837,Repubblica (angolo Stazione),39.3074,8.96355,bus,4,62,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RE1016,Del Redentore (civico 56C),39.25396,9.14263,bus,5,267,122
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RE2014,della Resistenza (mercato),39.24583,9.13093,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RE2171,della Resistenza (palestra),39.2505,9.15941,bus,1,0,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RG0857,Raffa Garzia,39.20992,9.1336,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RG0864,Raffa Garzia,39.20992,9.13411,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RL0053,Regina Elena (fronte Bastione),39.21627,9.11704,bus,3,183,117
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RL0063,Regina Elena (Unione Sarda),39.21982,9.11785,bus,2,154,88
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RL0064,Regina Elena (fronte Unione Sarda),39.22008,9.11795,bus,2,154,88
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RL0066,Regina Elena (Terrapieno),39.22217,9.11815,bus,2,154,88
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RL0067,Regina Elena (Giardini Pubblici),39.2227,9.11798,bus,2,154,88
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RL0749,Regina Elena (Bastione),39.21614,9.11687,bus,2,154,88
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM0024,Roma (Molo Sanità),39.21436,9.11158,bus,17,664,372
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM0026,Roma (fronte Molo Dogana),39.21319,9.11378,bus,21,729,431
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM0039,Roma (fronte civ.147),39.21521,9.11006,bus,5,94,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM0040,Roma (fronte Stazione FS),39.21629,9.10847,bus,12,323,192
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM0675,Roma (cimitero),39.25949,9.1723,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM0734,Roma (Molo Dogana),39.21295,9.11407,bus,18,696,404
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM0739,Roma (fronte Molo Sanità),39.21445,9.11157,bus,10,321,246
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM2040,Rio Sa Murta (angolo Tevere),39.29411,9.00543,bus,7,91,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RM2109,Roma (ingresso secondario Stazione FS),39.21623,9.10837,bus,3,94,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RN0076,Romagna (parcheggi),39.22786,9.11846,bus,1,85,50
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RO0498,Gallus (angolo vico Gallus),39.25266,9.17202,bus,8,212,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RO0844,Rosselli (parco comunale),39.25195,9.17281,bus,7,213,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RS0364,Risorgimento (angolo Mentana),39.24316,9.13458,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RS0510,Rossini (angolo Cilea),39.23663,9.18027,bus,2,78,74
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RS0688,Risorgimento (angolo Berchet),39.2433,9.13407,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RS0689,Risorgimento (angolo Italia),39.24557,9.12986,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RS0812,Risorgimento (fronte Berchet ),39.24353,9.13333,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RS1118,Risorgimento (angolo Carbonari),39.24282,9.13622,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RS1257,Rossini (angolo Mascagni),39.23554,9.17793,bus,1,14,32
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RT0746,Regina Margherita (Hotel),39.2137,9.11621,bus,2,120,82
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RT0748,Regina Margherita (ex Manifattura Tabacchi),39.2133,9.11613,bus,1,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RT2071,Regina Margherita (civico 3),39.2144,9.11734,bus,1,63,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RV0237,Riva Villasanta (angolo Calamattia),39.23803,9.12497,bus,3,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RV0238,Riva Villasanta (angolo dei Grilli),39.23772,9.12508,bus,3,162,69
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RV0243,Riva Villasanta (fronte Bellavista),39.23989,9.12561,bus,3,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RV0244,Riva Villasanta (angolo Randaccio),39.24074,9.12597,bus,10,309,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),RV0556,Riva Villasanta (angolo Villasanta),39.24319,9.12753,bus,10,309,143
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SA0057,Santa Margherita (angolo Azuni),39.21843,9.11356,bus,2,97,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SA0058,Santa Margherita (parcheggi),39.22045,9.11369,bus,3,126,62
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SA0595,Sulcitana Assemini (angolo delle Margherite),39.27764,9.026,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SA0596,Sulcitana Assemini (prima fermata),39.27749,9.02627,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SA0730,Sulcitana Assemini (fronte Mogoro),39.27555,9.03061,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SA0731,Sulcitana Assemini (angolo Sitzia),39.27557,9.03083,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SA1143,Matteotti (terza banchina),39.21533,9.10908,bus,1,46,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SA2115,Matteotti (terza banchina),39.21539,9.10911,bus,5,81,59
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SC0186,Scano (fronte clinica),39.21786,9.13033,bus,2,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SC0187,Scano (clinica),39.21773,9.13052,bus,2,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SC0259,Scano (angolo Cugia),39.21531,9.13018,bus,2,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SC0260,Scano (chiesa),39.21601,9.13046,bus,2,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SC0261,Scano (angolo Marini),39.21346,9.1301,bus,2,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SC0262,Scano (angolo Gazzano),39.2133,9.13037,bus,2,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SD0615,Cagliari (prima fermata),39.29865,8.98351,bus,4,62,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SD0616,Cagliari (seconda fermata),39.29831,8.98386,bus,3,66,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SD0617,Nazionale (angolo Veneto),39.3049,8.97377,bus,4,0,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SD0618,Nazionale (fronte Toscana),39.30543,8.97278,bus,3,66,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SD0639,Cagliari (seconda fermata Assemini Decimo),39.3017,8.97881,bus,4,62,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SD0839,Cagliari (prima fermata Decimo Assemini),39.30183,8.97836,bus,3,66,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0022,XX Settembre (ex Corte dei Conti),39.21251,9.11784,bus,7,302,193
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0023,XX Settembre (angolo Lanusei),39.21317,9.11864,bus,8,297,193
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0469,Sant Elena (chiesa),39.24243,9.18331,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0584,Sulcitana Elmas (angolo Sestu),39.26653,9.05282,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0586,Sulcitana Elmas (Suella),39.26705,9.05073,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0587,Sulcitana Elmas (prima fermata),39.26866,9.04715,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0588,Sulcitana Elmas (angolo del Mare),39.26849,9.04734,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0589,Sulcitana Elmas (angolo Marsala),39.2702,9.04349,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0590,Sulcitana Elmas (fronte Talamone),39.26994,9.04389,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0591,Sulcitana Elmas (fronte Carloforte),39.27124,9.04112,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0592,Sulcitana Elmas (Discount),39.27153,9.04023,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0593,Sulcitana Elmas (angolo degli Sportivi),39.27443,9.03353,bus,7,130,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SE0594,Sulcitana Elmas (fronte degli Sportivi),39.2745,9.03319,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SF1186,San Fulgezio (angolo Argentina),39.26187,9.13114,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SF1256,San Francesco (angolo Fadda),39.24379,9.193,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SF2133,San Fulgenzio (campi sportivi),39.26012,9.13316,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SG0059,San Giorgio (parcheggi),39.22065,9.11304,bus,2,97,33
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SG0818,San Gavino (angolo Crasso),39.26217,9.13655,bus,2,136,73
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SG1018,San Giovanni (civico 83),39.21852,9.11848,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SG1019,San Giovanni (civico 209),39.22065,9.11911,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SG1020,San Giovanni (civico 361),39.22368,9.11996,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SG1022,San Giacomo (civico 130),39.21945,9.1194,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SG1023,San Giacomo (civico 48),39.21811,9.11911,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SI0316,Scirocco (angolo Ghibli),39.20133,9.14798,bus,3,106,68
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SI0477,Sicilia (angolo Arborea),39.24498,9.18887,bus,1,0,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SI2061,Sant Ignazio da Laconi (angolo Tigellio),39.22131,9.10982,bus,1,63,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SI2065,Sant Ignazio da Laconi (civico 74),39.22299,9.11044,bus,1,126,70
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SL0614,Gobetti,39.29385,8.99015,bus,7,203,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SM0106,San Michele (angolo Redipuglia),39.23746,9.10045,bus,10,378,197
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SM0108,San Michele (Chiesa),39.23758,9.10033,bus,3,164,67
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SM0142,San Michele (civico 60),39.23607,9.09838,bus,6,235,129
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SM0143,San Michele (angolo Col di Lana),39.235,9.09765,bus,6,228,128
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SN0683,San Nicolò (scuole),39.25828,9.17487,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SO0019,Sonnino (angolo Alghero),39.21743,9.12134,bus,8,363,228
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SO0020,Sonnino (angolo Abba),39.2172,9.12105,bus,9,359,227
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SO0021,Sonnino (Gramsci),39.21556,9.12023,bus,9,360,228
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SO0811,Sonnino (Archivio di Stato),39.21401,9.11984,bus,7,302,193
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SP0036,S. Paolo (fronte case FS),39.21726,9.09952,bus,1,23,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SP1169,S. Paolo (fronte Mincio),39.2237,9.09861,bus,1,42,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SP2056,San Paolo (direzione San Simone),39.21738,9.09965,bus,1,19,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SR1021,San Rocco,39.22269,9.12151,bus,4,167,101
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SR1165,Sarcidano (angolo Marmilla),39.29561,9.0032,bus,7,91,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SS0677,Don Orione (chiesa),39.26091,9.16866,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SS0750,Statale 554 (cavalcavia pedonale),39.23534,9.21671,bus,1,34,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SS0751,Statale 554 (angolo Anastasia),39.23595,9.21619,bus,1,34,30
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SS0946,San Salvatore (angolo vico San Salvatore),39.25824,9.17004,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ST0213,Stoccolma (angolo Budapest),39.22512,9.13432,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ST0627,Stazione (capolinea 9),39.30506,8.9658,bus,4,62,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ST0628,Stendardi (fronte palestra),39.25129,9.12055,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ST2073,Stamira (fronte Ufficio Postale),39.24885,9.11958,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ST2074,Stamira (civico 41),39.24904,9.11926,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SU1024,Sulis (civico 71),39.21679,9.11805,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0343,Schiavazzi (fronte Lazzareto),39.19138,9.13981,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0344,Schiavazzi (Lazzaretto),39.19136,9.13967,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0346,Schiavazzi (fronte scuola),39.19603,9.13619,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0347,Schiavazzi (Silesu),39.1959,9.13578,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0541,Schiavazzi (Pigafetta),39.19345,9.13956,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0638,Schiavazzi (parco giochi),39.19637,9.13675,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0642,Schiavazzi (scuola),39.19641,9.13994,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0645,Schiavazzi (fronte scuola),39.19633,9.13988,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0646,Schiavazzi (fronte Pigafetta),39.19339,9.13934,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0901,Parcheggi Stadio,39.19972,9.13843,bus,1,182,106
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0902,Schiavazzi (fronte Demuro),39.19648,9.13848,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV0907,Schiavazzi (Demuro),39.19666,9.13871,bus,3,91,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),SV2068,San Vincenzo (civico 45),39.22658,9.11553,bus,1,63,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TA0991,Tasso (angolo Petrarca),39.23526,9.1791,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TA2039,Taloro (angolo Tevere),39.29346,9.00536,bus,6,139,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TB0879,Torbeno (T Hotel),39.22788,9.12281,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TC1104,Torricelli (angolo Flavio Gioia),39.23706,9.13052,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TC1105,Torricelli (angolo Asfodelo),39.23686,9.13019,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TG2066,Tigellio (civico 8),39.22057,9.10771,bus,1,63,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TI0873,Trentino (fronte Molise),39.23093,9.11427,bus,1,41,34
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TN0152,Trento (uffici regionali),39.22481,9.10248,bus,2,126,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TN0153,Trento (angolo Zara),39.22459,9.10299,bus,2,127,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TN0155,Trento (teatro Massimo),39.22239,9.10582,bus,2,127,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TO0876,Toscana (angolo La Vega),39.22669,9.11669,bus,2,132,87
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TR0311,Tramontana (campo Rossi),39.20367,9.14337,bus,3,212,136
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TR2161,del Tritone,39.1961,9.33212,bus,1,64,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0041,Trieste (civico 3),39.21738,9.10826,bus,12,323,192
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0150,Trieste (angolo San Paolo),39.22459,9.10108,bus,4,109,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0151,Trieste (fronte San Paolo),39.22511,9.10103,bus,4,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0160,Trieste (Assessorato RAS),39.22044,9.10346,bus,4,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0161,Trieste (fronte Assessorato RAS),39.21934,9.1049,bus,9,203,104
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0162,Trieste (civico 57),39.21888,9.10579,bus,12,323,192
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0506,Trieste (Poste),39.25362,9.16203,bus,5,104,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0507,Trieste (fronte Poste),39.25354,9.16253,bus,5,105,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0526,Trieste (angolo Bezzecca),39.25423,9.16553,bus,5,104,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0527,Trieste (Comune),39.25409,9.16538,bus,5,105,52
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0528,Trieste (fronte Tirana),39.25323,9.15554,bus,5,73,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0529,Trieste (angolo Tirana),39.25311,9.15587,bus,9,341,158
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0530,Trieste (angolo Monte Arci),39.25291,9.1509,bus,5,73,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0531,Trieste (angolo Galilei),39.25276,9.15054,bus,9,341,158
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0634,Trieste (fronte CTM),39.22234,9.10211,bus,4,109,40
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS0635,Trieste (CTM),39.22256,9.10218,bus,4,101,39
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS1149,Tamburino Sardo (angolo Pirandello),39.25083,9.11816,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TS1150,Tamburino Sardo (angolo Montale),39.25221,9.11554,bus,1,61,22
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TZ0200,Tiziano (Mercato Civico),39.2227,9.12197,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),TZ0201,Tiziano (angolo Alfieri),39.2224,9.12383,bus,1,88,53
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),UN0758,Università (porta dei Leoni),39.21641,9.11591,bus,1,29,29
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),UT2111,Umberto Ticca (fronte civico 8),39.25833,9.09014,bus,1,29,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),UT2112,Umberto Ticca (lato Hotel),39.25847,9.09369,bus,1,30,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),UV0830,Policlinico Universitario,39.2723,9.12627,bus,6,426,98
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),UV2059,Policlinico Universitario,39.27106,9.12738,bus,6,213,49
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VB0733,Brotzu (angolo della Francesca),39.25191,9.1015,bus,4,157,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VB0990,Brotzu (angolo Binaghi),39.25213,9.10131,bus,6,192,124
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VD0855,Vidal (angolo Solmi),39.21495,9.13156,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VD0856,Vidal (angolo Besta),39.21283,9.13262,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VD0865,Vidal (fronte Besta),39.21475,9.13202,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VD0866,Vidal (parco),39.21307,9.13274,bus,1,64,36
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VE2067,Vittorio Emanuele II (civico 441),39.22137,9.10668,bus,1,63,35
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VE2105,Veneto (Parchetto),39.30523,8.97437,bus,1,62,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VR0513,Verdi (fronte Pascoli),39.23524,9.17992,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VR0517,Verdi (angolo Bellini),39.23616,9.18062,bus,1,57,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VR0998,Verdi (angolo Leoncavallo),39.23399,9.17892,bus,1,64,42
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VS0247,Vesalio (angolo Turr),39.23951,9.13224,bus,4,159,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VS0365,Vesalio (cittadella finanziaria),39.24183,9.13622,bus,4,159,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VS0366,Vesalio (angolo Giovine Italia),39.2404,9.13429,bus,4,159,89
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VS0684,Vesalio (scuole),39.23866,9.13152,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VS0685,Vesalio (fermata Metro),39.2415,9.13617,bus,2,33,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VS2176,Utzeri,39.19285,9.13863,bus,3,83,64
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),VV0945,Vittorio Veneto (angolo Mazzini),39.25399,9.17135,bus,1,13,0
+mdb-3770,Consorzio Trasporti e Mobilità (CTM Cagliari),ZU0532,Zuddas (angolo vico Zuddas),39.25247,9.14588,bus,4,267,122

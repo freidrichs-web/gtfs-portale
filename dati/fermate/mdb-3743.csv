@@ -1,0 +1,1259 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11000,Challand St.victor Dir. Verres,45.688374,7.705565,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11001,Chataignere Dir. Verres,45.698044,7.715063,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11002,Champcorcher Dir. Hone,45.615021,7.728896,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11003,Psm Condomini Diana 1,45.591816,7.799752,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11004,P.s.m. Zona Industriale,45.594353,7.789787,bus,1,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11005,Montjovet Ffss,45.705051,7.667134,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11006,Plan De Brun Dir. Perloz,45.605164,7.803707,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11008,Perloz Municipio Dir. Psm,45.613323,7.808334,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11009,Antagnod Sud Dir. Corbet,45.810803,7.687239,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11010,Antagnod Piazza Tonin Dir. Corbet,45.812489,7.689196,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11011,Bivio Barmasc Dir. Corbet,45.816616,7.690518,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11012,Clapey Dir. Pramotton,45.599464,7.765419,bus,2,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11013,Vert Bivio Centrale Dir. Pramotton,45.594219,7.773992,bus,2,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11014,Bisous Dir. Corbet,45.82159,7.698009,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11015,Pontboset Inf. Dir. Champorcher,45.605911,7.689976,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11016,Bivio Ronc Dir. Perloz,45.602112,7.801351,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11017,Bivio Rosier Dir. Hone,45.624882,7.631898,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11018,Donnas Borgo Dir. Aosta,45.602562,7.764091,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11019,Core Inf.,45.662754,7.857992,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11020,Champdepraz Campo Sport. Dir. Psm,45.681644,7.671338,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11021,P.s.m. Cascine,45.595524,7.790846,bus,1,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11022,Donnas Borgo Dir. Psm,45.602741,7.765274,bus,2,19,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11023,Plan Praz Dir. Psm,45.67347,7.856688,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11024,Champoluc Chiesa Dir. Verres,45.831528,7.725841,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11025,Champoluc Funivia,45.837257,7.731309,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11026,Champoluc Route Ramey,45.834148,7.727615,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11027,Bivio Barmasc Dir. Champoluc,45.816532,7.69058,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11028,Lignod Centro Dir. Champoluc,45.806118,7.68461,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11029,P.s.m. Scuole Medie Dir. Centro,45.60051,7.79441,bus,4,23,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11030,Bivio Ronc Dir. Psm,45.602142,7.801142,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11031,Bivio Santuario Dir. Perloz,45.612308,7.807425,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11032,Bivio Santuario Dir. Psm,45.612377,7.807344,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11034,P.s.m. Piazza I Maggio Dir. Donnas,45.600617,7.796295,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11035,P.s.m. Piazza I Maggio Dir. Carema,45.600552,7.796208,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11036,Bivio Ivery Dir. Psm,45.598995,7.803881,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11039,Champoluc Bivio Churen,45.833771,7.724742,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11040,Magneaz Dir. Corbet,45.825958,7.706685,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11041,Trochey Dir. Verres,45.806179,7.69403,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11042,Verres Carabinieri Dir. Psm,45.670353,7.685761,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11043,Arnad Bivio Echallod Dir. Psm,45.64053,7.718571,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11044,P.s.m. Poste Dir. Centro,45.597069,7.799077,bus,3,23,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11045,Bivio Pioly Dir. Hone,45.612568,7.680292,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11046,Salleret Inf. Dir. Champorcher,45.621166,7.65537,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11047,Mellier Dir. Hone,45.62262,7.636891,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11048,Bivio Rosier Dir. Champorcher,45.624908,7.631864,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11049,Champorcher Castello Dir. Champorcher,45.624016,7.621547,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11050,Gaby Centro Dir. Psm,45.712902,7.881524,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11051,Gaby Desor Dir. Psm,45.716042,7.880365,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11052,Pont Trenta Dir. Psm,45.728386,7.862465,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11053,Trino Dir. Psm,45.738815,7.851275,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11054,Weissmatten Dir. Psm,45.762859,7.835674,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11055,Tschemenoal Dir. Psm,45.794556,7.822189,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11056,Pallenc Dir. Corbet,45.828552,7.712091,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11057,Palouettaz Dir. Corbet,45.827228,7.709241,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11058,Plan Praz Dir. Staffal,45.673023,7.856862,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11059,Gressoney Sj Carabinieri Dir. Staffal,45.777138,7.826961,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11060,Valdobbia Dir. Staffal,45.772728,7.829081,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11061,Bosmatto Dir. Staffal,45.758778,7.838374,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11062,Mettien Dir. Staffal,45.756664,7.841005,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11063,Salleret Inf. Dir. Hone,45.621082,7.655523,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11064,Champorcher Castello Dir. Hone,45.623985,7.62166,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11065,Cornu Dir. Verres,45.803154,7.692655,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11066,Pont Trenta Dir. Staffal,45.728119,7.862771,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11067,Trino Dir. Staffal,45.738724,7.851432,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11068,Pilaz Dir. St.jacques,45.817143,7.701661,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11069,Pilaz Dir. Verres,45.8172,7.701555,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11070,Sporthaus Dir. Staffal,45.767101,7.834774,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11071,Hotel Monte Cervino Dir. St.jacques,45.850147,7.734379,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11072,Arnad Municipio Dir. Psm,45.644577,7.720791,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11073,Arnad Municipio Dir. Aosta,45.644669,7.720762,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11074,Bivio Ivery Dir. Staffal,45.599144,7.804244,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11075,Petit Coq Dir. Verres,45.844955,7.734306,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11076,Champagnol Dir. Verres,45.848484,7.734506,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11077,Hotel Monte Cervino Dir. Verres,45.850395,7.734194,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11078,Psm Bivio Ffss 1,45.594303,7.798647,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11079,Montjovet Campo Sportivo Dir. Psm,45.705509,7.674715,bus,2,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11080,Brusson Bocciodromo Dir. Verres,45.75629,7.734216,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11081,Verres Poste Dir. Psm,45.667198,7.689601,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11082,Periasc Sup. Dir. Verres,45.812653,7.696483,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11083,Champoluc Tennis Dir. Verres,45.827465,7.716873,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11084,Champoluc Sud Dir. Verres,45.829189,7.720691,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11085,Corbet Dir. Verres,45.798698,7.694111,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11086,Fohre Dir. Psm,45.841511,7.8157,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11087,Edelboden Sup. Dir. Psm,45.830311,7.823058,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11088,Gover Dir. Psm,45.838066,7.817108,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11089,Breko Dir. Psm,45.81927,7.824257,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11090,Perletoa Sud Dir. Psm,45.799667,7.822958,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11091,Dresal Dir. Psm,45.787151,7.822043,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11092,Gressoney St-Jean Dir. Psm,45.779724,7.825479,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11093,Gaby Cimitero Dir. Psm,45.709793,7.881047,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11094,Gattinery Dir. Psm,45.72403,7.873187,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11095,Voury Dir. Psm,45.701511,7.872365,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11096,Ponte Versa Dir. Psm,45.642895,7.856092,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11097,Remondin Dir. Psm,45.621754,7.822256,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11098,Champdepraz Le Sale Dir. Psm,45.688828,7.662941,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11099,Tilly Dir. Verres,45.706284,7.732744,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11100,Hone Via Aosta Dir. Champorcher,45.613667,7.739937,bus,2,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11101,Hone Bar Mulino Dir. Champorcher,45.611466,7.739346,bus,2,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11102,Gourbelu Dir. Champorcher,45.611466,7.716644,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11103,P.s.m. Cimitero Dir. Centro,45.598316,7.793932,bus,2,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11104,Case Glesaz Dir. Perloz,45.602222,7.799742,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11105,Plan De Brun Sup. Dir. Marine,45.604748,7.801615,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11106,Plan De Brun Dir. Psm,45.605125,7.803768,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11107,Chamioux Dir. Psm,45.621021,7.812,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11108,Perloz Chiesa Dir. Psm,45.614544,7.808525,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11109,Plan De Brun Sup. Dir. P.s.m.,45.604576,7.801756,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11110,Case Glesaz Dir. Psm,45.602417,7.79966,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11111,Castello Baraing Dir. Psm,45.600842,7.798392,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11113,P.s.m. Cimitero Dir. Ss26,45.598247,7.793848,bus,2,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11114,Psm Prati Nuovi 2,45.589294,7.799164,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11115,P.s.m. Prati Nuovi,45.589314,7.798748,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11116,Carema Centro,45.58543,7.805778,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11117,P.s.m. Via S. Erasmo Dir. Aosta,45.590282,7.800465,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11118,P.s.m. Piazza Iv Nov. Circ. Dir. Carema,45.599377,7.799109,bus,2,19,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11119,Hone Via Aosta Dir. Ss26,45.613766,7.740035,bus,2,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11120,P.s.m. Condomini Diana Dir. Aosta,45.592007,7.799753,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11121,Bard Centrale Enel Dir. Psm,45.604256,7.746149,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11122,Hone Bar Mulino Dir. Ss26,45.611362,7.739205,bus,2,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11123,Donnas Rondevacca Dir. Psm,45.602566,7.777352,bus,3,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11124,Champdepraz Viering Dir. Psm,45.692894,7.66509,bus,2,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11125,Verres Inps Dir. Aosta,45.671772,7.683664,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11126,Issogne Ponte Dir. Verres,45.657467,7.69249,bus,1,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11127,Issogne Ponte Dir. Issogne,45.657536,7.692406,bus,1,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11128,Arnad Barme Dir. Aosta,45.651505,7.70999,bus,2,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11129,Arnad Lo Doil Dir. Psm,45.642189,7.723701,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11130,Arnad Lo Doil Dir. Aosta,45.642204,7.723827,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11131,Arnad Cimitero Dir. Psm,45.642269,7.718203,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11134,Montjovet Meran,45.706738,7.668477,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11135,Edelboden Inf. Dir. Staffal,45.827686,7.825509,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11136,Breko Dir. Staffal,45.819642,7.82434,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11137,Noversch Dir Staffal,45.810898,7.823821,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11138,Noversch Dir Psm,45.81089,7.82367,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11139,Biela Dir. Psm,45.808365,7.823004,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11140,Gsj Campo Sportivo Dir. Psm,45.769497,7.832752,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11141,Weissmatten Dir. Staffal,45.762741,7.835782,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11142,Pont Trenta Sup. Dir. Staffal,45.730366,7.85681,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11143,Pont Trenta Sup. Dir. Psm,45.730225,7.856792,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11144,Pont Trenta Centro Dir. Staffal,45.726452,7.86545,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11145,Gaby Desor Dir. Staffal,45.716179,7.880452,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11146,Gaby Microcomunita Dir. Staffal,45.714306,7.881231,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11147,Serta Dir. Staffal,45.704571,7.876689,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11148,Voury Dir. Staffal,45.701454,7.872534,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11149,Zuino Dir. Staffal,45.697643,7.863806,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11150,Zuino Dir. Psm,45.697708,7.863712,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11151,Periasc Inf. Dir. St.jacques,45.810314,7.695592,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11152,Gsj Campo Sportivo Dir. Staffal,45.769379,7.833118,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11153,Frachey Dir. St.jacques,45.853561,7.733242,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11154,Tschemenoal Dir. Staffal,45.79467,7.822255,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11155,Edelboden Sup. Dir. Staffal,45.830669,7.823032,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11156,Champdepraz Fabbrica Dir. Aosta,45.685516,7.663459,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11157,Montjovet Ponte Dir. Champdepraz,45.704475,7.673557,bus,1,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11158,Bisous Dir. Champoluc,45.821457,7.697866,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11159,Champlan Dir. Corbet,45.830708,7.719119,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11160,Champoluc Parking Dir. St.jacques,45.83931,7.732507,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11161,Champagnol Dir. St.jacques,45.846138,7.734483,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11162,Petit Coq Dir. St.jacques,45.843918,7.734355,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11163,P.s.m. Bivio Ffss,45.594357,7.7987,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11164,Bivio Mandrou Dir. Champoluc,45.822357,7.694552,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11165,Champsil Dir. Staffal,45.74445,7.848958,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11167,Niana Dir. Psm,45.651726,7.859925,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11168,Fontainemore Dir. Psm,45.647182,7.859623,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11170,Verres Scuole Medie Dir. Psm,45.665005,7.691627,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11171,Le They Dir. Staffal,45.635395,7.84746,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11172,Mellier Dir. Champorcher,45.622807,7.636545,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11173,Pontboset Sup. Dir. Champorcher,45.608452,7.68587,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11174,Salleret Sup. Dir. Hone,45.621536,7.654399,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11175,Champorcher Pineta Dir. Hone,45.621201,7.609433,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11176,Savin Dir. Hone,45.619007,7.666888,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11177,Le They Dir. Psm,45.635216,7.847151,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11178,Lillianes Dir. Psm,45.632618,7.844484,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11179,Bella Italia Dir. Psm,45.629929,7.839222,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11180,Arcesaz Dir. St.jacques,45.738953,7.746432,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11181,Brusson Bocciodromo Dir. St.jacques,45.75655,7.734414,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11182,Brusson Laghetto Dir. St.jacques,45.760883,7.721759,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11183,Bivio Tollegna Dir. St.jacques,45.728218,7.744993,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11184,Torrettaz Dir. St.jacques,45.725532,7.744438,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11185,Challand St.anselme Dir. St.jacques,45.715912,7.736857,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11186,Seggiovia Pian Pera Dir. Champoluc,45.820515,7.693095,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11187,Donnas Carabinieri Dir. Aosta,45.602108,7.783607,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11188,Bella Italia Dir. Staffal,45.629841,7.839251,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11189,Donnas Usl Dir. Aosta,45.602978,7.772932,bus,2,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11190,Salleret Sup. Dir. Champorcher,45.621624,7.654366,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11191,P.s.m. Poste Dir. Stazione Ffss,45.596824,7.798955,bus,3,23,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11192,Priod Dir. Hone,45.613285,7.73095,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11194,P.s.m. Via Naz. Per Donnas Dir. Centro,45.601433,7.790451,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11195,Vert Fontana Dir. Pramotton,45.595745,7.772372,bus,2,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11196,Perloz Chiesa Dir. Marine,45.614536,7.808602,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11197,Vert Centro Dir. Pramotton,45.595238,7.773194,bus,2,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11198,Vert Bivio Centrale Dir. Donnas,45.594082,7.774117,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11199,Challand St.victor Dir. St.jacques,45.688397,7.705658,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11201,Vert Fontana Dir. Donnas,45.595821,7.772295,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11202,Priod Dir. Champorcher,45.613205,7.731088,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11204,Gourbelu Dir. Hone,45.611294,7.716612,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11205,Lignod Sud Dir. Champoluc,45.804955,7.684791,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11206,Verres Scuole Medie Dir. Aosta,45.66507,7.691807,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11207,P.s.m. Piazza Iv Nov. Circ. Dir. Donnas,45.599411,7.799182,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11208,Verres Usl Dir. Psm,45.663899,7.691532,bus,2,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11209,Verres Usl Dir. Aosta,45.663876,7.69166,bus,2,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11210,P.s.m. Via Naz. Per Donnas Dir. Donnas,45.601528,7.790461,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11212,Champdepraz Berger Dir. Psm,45.683777,7.667999,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11214,Castello Baraing Dir. Perloz,45.600624,7.798554,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11216,Remondin Dir. Staffal,45.621605,7.822257,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11217,Targnod Dir. Verres,45.685184,7.705886,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11219,Perloz Municipio Dir. Perloz,45.613251,7.808398,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11220,Bivio Lago Villa Dir. Verres,45.694733,7.708762,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11221,Chamioux Dir. Perloz,45.621033,7.812218,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11222,Chataignere Dir. St.jacques,45.697933,7.714964,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11223,Antagnod Sud Dir. Champoluc,45.811008,7.687459,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11224,Lillianes Dir. Staffal,45.632667,7.844733,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11228,Montjovet Campo Sportivo Dir. Aosta,45.706993,7.674813,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11240,Niana Dir. Staffal,45.65197,7.860136,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11241,Bivio Tollegna Dir. Verres,45.72821,7.744835,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11242,Antagnod Piazza Tonin Dir. Champoluc,45.812492,7.689296,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11243,Clapey Dir. Donnas,45.599483,7.765542,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11244,Ponteil Dir. St.jacques,45.75082,7.740649,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11245,Vert Centro Dir. Clapey,45.595177,7.773467,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11246,Magneaz Dir. Champoluc,45.826233,7.707006,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11247,Cornu Dir. St.jacques,45.803364,7.692867,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11248,Trochey Dir. St.jacques,45.806095,7.69406,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11249,Champoluc Tennis Dir. St.jacques,45.827351,7.716942,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11250,Champoluc Chiesa Dir. St.jacques,45.831505,7.726072,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11251,Champlan Dir. Champoluc,45.830627,7.719186,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11252,Pallenc Dir. Champoluc,45.828701,7.712651,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11253,Palouettaz Dir. Champoluc,45.82729,7.709472,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11254,Ponteil Dir. Verres,45.750984,7.740297,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11255,Targnod Dir. St.jacques,45.685158,7.706037,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11257,Mont Nery Dir. Staffal,45.68261,7.856779,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11258,Extrapieraz Inf. Dir. Verres,45.779503,7.698558,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11259,Verres Carabinieri Dir. Aosta,45.670078,7.686348,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11260,Verres Centro Dir. SS 26,45.668869,7.690024,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11261,Extrapieraz Inf. Dir. St.jacques,45.77943,7.698643,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11262,Extrapieraz Sup. Dir. Verres,45.78165,7.7008,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11263,Arnad Bivio Echallod Dir. Aosta,45.640194,7.718802,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11264,Bivio Pioly Dir. Champorcher,45.612328,7.681074,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11265,La Place Dir. Champorcher,45.620766,7.660663,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11268,Bard Centrale Enel Dir. Aosta,45.604561,7.746232,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11269,Bivio Mandrou Dir. Corbet,45.822456,7.694481,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11270,Verres Poste Dir. Aosta,45.667259,7.689662,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11271,Lignod Centro Dir. Corbet,45.806873,7.684638,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11272,Extrapieraz Sup. Dir. St.jacques,45.781204,7.700423,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11273,Corbet Camping Dir. Antagnod,45.796307,7.686215,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11274,Periasc Sup. Dir. St.jacques,45.812603,7.696455,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11275,Champoluc Sud Dir. St.jacques,45.829166,7.720921,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11276,Corbet Dir. St.jacques,45.798706,7.694429,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11277,Tschaval,45.856846,7.813666,bus,1,42,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11278,Fohre Dir. Staffal,45.841309,7.815748,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11279,Selbsteg Dir. Staffal,45.846477,7.816867,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11280,Gover Dir. Staffal,45.83818,7.817155,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11281,Perletoa Sud Dir. Staffal,45.799614,7.822993,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11282,Biela Dir. Staffal,45.808323,7.823158,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11283,Dresal Dir. Staffal,45.787319,7.822165,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11284,Gattinery Dir. Staffal,45.724197,7.872229,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11285,Ponte Versa Dir. Staffal,45.642723,7.856119,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11286,Fontainemore Dir. Staffal,45.647148,7.859756,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11287,Tour D'hereraz Dir. Staffal,45.616653,7.816855,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11288,Edelboden Inf. Dir. Psm,45.82769,7.825321,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11289,Gressoney Sj Carabinieri Dir. Psm,45.776611,7.826888,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11290,Bivio Lago Villa Dir. St.jacques,45.695393,7.709189,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11291,Valdobbia Dir. Psm,45.772812,7.828836,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11292,Bosmatto Dir. Psm,45.758717,7.838318,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11293,Tilly Dir. St.jacques,45.706413,7.733027,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11294,Champsil Dir. Psm,45.744453,7.848886,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11295,Pont Trenta Centro Dir. Psm,45.726421,7.865352,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11296,Gaby Microcomunita Dir. Psm,45.714302,7.881143,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11297,Serta Dir. Psm,45.704525,7.876466,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11298,Champcorcher Dir. Champorcher,45.61478,7.728373,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11299,Arnad Cimitero Dir. Aosta,45.642277,7.718624,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11300,Verres Inps Dir. Psm,45.671692,7.683503,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11301,Arnad Barme Dir. Psm,45.651459,7.709927,bus,2,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11302,Brusson Laghetto Dir. Verres,45.760811,7.721724,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11303,Torrettaz Dir. Verres,45.725464,7.744368,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11304,Corliod Dir. Verres,45.702667,7.727517,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11305,Frachey Dir. Verres,45.853084,7.733379,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11306,Corbet Camping Dir. Corbet,45.796017,7.686496,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11307,Periasc Inf. Dir. Verres,45.810181,7.695378,bus,2,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11308,Seggiovia Pian Pera Dir. Corbet,45.819862,7.692889,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11309,P.s.m. Via Torgnon Dir. Psm,45.601753,7.787186,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11310,Psm Bar Sport 1,45.589973,7.800491,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11312,Arcesaz Dir. Verres,45.739341,7.74661,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11316,Biel,45.850948,7.814307,bus,1,42,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11318,Bivio Curien,45.743339,7.74736,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11321,Brusson Centro,45.758238,7.731979,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11326,Brusson Laghetto Scuole Medie,45.7606,7.722246,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11329,Carema Sud,45.583498,7.807729,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11332,Challand St.anselme Dir. Verres,45.716285,7.736867,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11333,Champdepraz Fabbrica Dir. Psm,45.68534,7.663598,bus,2,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11334,Champdepraz Poste,45.686199,7.661489,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11336,Champoluc Parking Dir. Verres,45.839195,7.731949,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11337,Champorcher Pouse Dir. Champorcher,45.620865,7.640121,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11338,Champorcher Pouse Dir. Hone,45.620907,7.640096,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11339,Champsil Steina,45.749398,7.843812,bus,1,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11340,Charvaz Dir. Champorcher,45.612966,7.723738,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11341,Charvaz Dir. Hone,45.612995,7.724061,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11342,Lignod Sud Dir. Corbet,45.804902,7.684727,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11343,Core Sup. Dir. Staffal,45.66642,7.858551,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11344,Core Sup. Dir. Psm,45.666422,7.858487,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11345,Corliod Dir. St.jacques,45.702754,7.727927,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11346,Clapey Ponte Pedonale,45.601791,7.764517,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11347,Echallod,45.63858,7.712159,bus,1,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11351,Gaby Centro Dir. Staffal,45.713073,7.881709,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11352,Gaby Cimitero Dir. Staffal,45.709597,7.881145,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11354,Gressoney St-Jean Dir. Staffal,45.779479,7.825826,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11357,Hone Piazza Municipio,45.612097,7.735529,bus,3,53,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11359,Champorcher Pineta Dir. Chardonney,45.621206,7.609173,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11366,La Maddalena Dir. Staffal,45.596623,7.800944,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11367,La Maddalena Dir. Psm,45.596713,7.800939,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11368,La Place Dir. Hone,45.620677,7.660928,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11369,Marine,45.623291,7.812415,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11371,Mettien Dir. Psm,45.756529,7.840931,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11372,Perloz Microcomunita,45.604048,7.80199,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11373,Mont Nery Dir. Psm,45.682958,7.856163,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11376,Montjovet Bourg,45.71797,7.670417,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11384,Donnas Outrefer,45.60004,7.757491,bus,2,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11387,Issogne Piazza Castello,45.654398,7.686527,bus,2,39,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11388,Bivio Planaz,45.658639,7.858499,bus,1,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11389,Pontboset Inf. Dir. Hone,45.605835,7.689906,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11390,Pontboset Sup. Dir. Hone,45.607808,7.68644,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11391,Portal Dir. Corbet,45.832352,7.723639,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11392,Portal Dir. Champoluc,45.832377,7.723791,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11393,Pramotton,45.590806,7.779826,bus,2,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11394,Proasch Dir. Staffal,45.692739,7.858403,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11395,Proasch Dir. Psm,45.692785,7.858292,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11396,P.s.m. I Maggio Dir. Perloz,45.600769,7.796296,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11397,P.s.m. I Maggio Prov. Perloz,45.600815,7.796267,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11399,Ronc Grangia Dir. Staffal,45.605376,7.807861,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11400,Ronc Grangia Dir. Psm,45.605397,7.807719,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11401,Savin Dir. Champorcher,45.619039,7.666948,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11402,Selbsteg Dir. Psm,45.846778,7.816091,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11403,Sporthaus Dir. Psm,45.766859,7.834825,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11404,Staffal Capolinea,45.859789,7.81222,bus,1,42,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11405,Stigliano Dir. Staffal,45.594805,7.803394,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11406,Stigliano Dir. Psm,45.595328,7.803429,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11407,Saint Jacques,45.862358,7.730643,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11409,Tour D'hereraz Dir. Psm,45.616967,7.817202,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11410,Trambesere Dir. Champorcher,45.616384,7.675093,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11411,Trambesere Dir. Hone,45.616376,7.674879,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11412,Verres Centro Dir. St.jacques,45.668744,7.690086,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11413,Verres Cimitero,45.657519,7.695588,bus,1,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11414,Verres Ffss,45.659801,7.690499,bus,3,25,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11415,Verres Ffss Pensilina,45.66041,7.690675,bus,2,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11416,Vollon Dir. St.jacques,45.767202,7.712376,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11417,Vollon Dir. Verres,45.767145,7.712275,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11420,Champoluc Bivio Churen 2,45.833682,7.724725,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11422,Verres Piscina,45.665624,7.691476,bus,5,109,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11424,Chatillon Don Bosco,45.74755,7.612487,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11427,Fraz. Chardonney,45.621578,7.60656,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11428,Issime Centro,45.686806,7.853861,bus,1,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11430,Area Ferrando,45.733791,7.30583,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11431,Champdepraz Viering Dir. Aosta,45.69273,7.665243,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11439,Brusson Medie,45.75999,7.7308,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11443,Gressoney La Trinite Dir. Staffal,45.82537,7.82341,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11444,Gressoney La Trinite Dir. Psm,45.82537,7.82341,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11445,Brusson Faucille Dir. St.jacques,45.755368,7.736718,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11446,Brusson Faucille Dir. Verres,45.754977,7.736835,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11450,Donnas Usl Dir. Psm,45.60284,7.773762,bus,3,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11451,Donnas Rondevacca Dir. Aosta,45.602681,7.777012,bus,2,19,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11452,Donnas Carabinieri Dir. Psm,45.601938,7.784615,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11453,Pissines Dir. Psm,45.623268,7.826379,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11454,Pissines Dir. Staffal,45.623268,7.826379,bus,1,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11455,Arnad Prouve,45.636292,7.726343,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11463,Regione Amerique,45.741442,7.373769,bus,4,55,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11464,Regione Amerique,45.74155,7.37365,bus,3,53,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11465,Bivio Villair ( Cimitero ),45.742727,7.386822,bus,3,34,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11466,Bivio Villair ( Self ),45.7415,7.388459,bus,3,37,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11467,Bivio Villair Dir. Psm,45.7415,7.388417,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11468,Bivio Villair Dir. Aosta,45.7417,7.388767,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11469,Quart Teppe Dir. Psm,45.74045,7.39645,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11470,Quart Teppe Dir. Aosta,45.74047,7.3966,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11471,Amerique (B),45.741357,7.376737,bus,2,33,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11473,Quart S.s. 26 Dir. Psm,45.74037,7.41185,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11474,Quart S.s. 26 Dir. Aosta,45.74077,7.41215,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11477,St-Marcel Bivio Dir. Psm,45.739235,7.440658,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11478,St-Marcel Bivio Dir. Aosta,45.739346,7.440331,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11479,Nus Bivio FS Dir. Psm,45.73942,7.47065,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11480,Nus Bivio FS Dir. Aosta,45.73897,7.4688,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11481,Nus Loc. Rovarey Dir. Psm,45.74548,7.49138,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11482,Nus Loc. Rovarey Dir. Aosta,45.74562,7.4913,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11483,Champagne Dir. Psm,45.7424,7.522917,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11484,Champagne Dir. Aosta,45.74242,7.523016,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11485,Chambave Dir. Psm,45.74355,7.5453,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11486,Chambave Dir. Aosta,45.7437,7.545367,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11489,Ss26 Casello 78 Dir. Psm,45.74547,7.567867,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11490,Ss26 Casello 78 Dir. Aosta,45.74557,7.567616,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11491,Ss26 Breil Dir. Psm,45.74645,7.592017,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11492,Ss26 Breil Dir. Aosta,45.74577,7.589033,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11493,Chameran Bivio Dir. Psm,45.7486,7.60525,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11494,Chameran Bivio Dir. Aosta,45.74883,7.605283,bus,1,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11495,Chatillon Autostazione,45.74997,7.616567,bus,5,46,31
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11496,Chatillon Carabinieri Dir. Psm,45.751718,7.62861,bus,3,24,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11497,Chatillon Carabinieri Dir. Aosta,45.751767,7.628508,bus,2,22,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11498,Chatillon Panorama Dir. Psm,45.75307,7.635667,bus,3,24,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11499,Chatillon Panorama Dir. Aosta,45.75307,7.6358,bus,2,22,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11500,Casino Dir. Psm,45.75185,7.642667,bus,3,24,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11501,Casino Dir. Aosta,45.75187,7.642467,bus,2,22,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11502,Saint-Vincent Autostazione,45.75182,7.646017,bus,3,46,20
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11503,Saint-Vincent Funicolare Dir. Psm,45.75072,7.65045,bus,3,24,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11504,Saint-Vincent Funicolare Dir. Aosta,45.75062,7.650417,bus,2,22,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11505,Ponte Romano Dir. Psm,45.7475,7.652916,bus,3,24,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11506,Ponte Romano Dir. Aosta,45.747074,7.653532,bus,1,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11507,Saint-Vincent Fera Dir. Psm,45.74133,7.6556,bus,2,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11508,Saint-Vincent Fera Dir. Aosta,45.7412,7.656083,bus,1,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11509,Champerioux Dir. Psm,45.731452,7.666153,bus,2,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11510,Champerioux Dir. Aosta,45.73097,7.666217,bus,1,21,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11511,Verres Torille Dir. Psm,45.67635,7.67937,bus,3,42,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11512,Verres Torille Dir. Aosta,45.67645,7.67925,bus,2,39,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11513,Montjovet - Napoleon,45.71472,7.670667,bus,3,81,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11515,Cillian Capolinea,45.74073,7.66245,bus,1,0,20
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11516,Montjovet Bivio Ponte Dir. Psm,45.70451,7.67415,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11517,Montjovet Bivio Ponte Dir. Aosta,45.70467,7.67453,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11519,Montjovet Montquert Dir. Psm,45.69906,7.66879,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11520,Montjovet Montquert Dir. Aosta,45.69911,7.66905,bus,2,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11521,Montjovet Plout Dir. Psm,45.69262,7.67087,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11522,Montjovet Plout Dir. Aosta,45.69227,7.6709,bus,2,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11523,Champdepraz Vigna Garda Dir. Psm,45.68327,7.67397,bus,2,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11524,Champdepraz Vigna Garda Dir. Aosta,45.68307,7.67405,bus,2,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11527,Verres Autostazione,45.66752,7.68807,bus,5,108,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11528,Verres Meridian,45.66482,7.68848,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11529,Verres Piscina Dir. Psm,45.66557,7.6916,bus,2,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11533,Arnad Peso Pubblico Dir. Psm,45.64832,7.71492,bus,4,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11534,Arnad Peso Pubblico Dir. Aosta,45.64827,7.71492,bus,3,42,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11535,Arnad Bivio Paese Dir. Psm,45.64457,7.71797,bus,3,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11536,Arnad Bivio Paese Dir. Aosta,45.64442,7.71791,bus,2,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11538,Bard Dir. Psm,45.61207,7.74465,bus,4,41,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11539,Bard Dir. Aosta,45.6122,7.74457,bus,4,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11540,Donnas Stazione FS Dir. Psm,45.6032,7.76982,bus,5,43,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11541,Donnas Stazione FS Dir. Aosta,45.60322,7.7686,bus,3,38,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11542,Donnas Crestella Dir. Psm,45.60232,7.78055,bus,5,42,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11543,Donnas Crestella Dir. Aosta,45.60225,7.78192,bus,5,40,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11544,Psm Circonvallazione Dir. Psm,45.600501,7.788277,bus,2,39,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11545,Psm Circonvallazione Dir. Aosta,45.60022,7.788489,bus,2,37,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11546,P.s.m. Casello A – 5 Dir. Carema,45.597922,7.78964,bus,3,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11547,P.s.m. Casello A – 5 Dir. Aosta,45.60017,7.78847,bus,2,37,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11548,P.s.m. Piazza Iv Novembre,45.59955,7.79905,bus,5,71,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11549,P.s.m. Case Illsa Dir. Stazione Ffss,45.59335,7.79745,bus,4,42,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11550,P.s.m. Case Illsa Dir. Centro,45.59307,7.7973,bus,3,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11551,P.s.m. Stazione Ffss,45.58982,7.79572,bus,6,89,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11553,Via Circonvallazione (Angolo C.viola),45.596948,7.791396,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11554,P.s.m. Scuole Medie Dir. Ss26,45.60012,7.79402,bus,5,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11555,P.s.m. Confine Carema Dir. Carema,45.587814,7.801791,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11556,P.s.m. Confine Carema Dir. Psm,45.587837,7.801936,bus,1,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11586,Piazza Manzetti,45.734478,7.322239,bus,7,276,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11587,Piazza Manzetti,45.734596,7.321879,bus,3,131,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11588,Piazza Manzetti,45.73471,7.322428,bus,9,241,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11589,Aosta Autostazione,45.73512,7.32402,bus,9,96,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11590,Arsin,45.749401,7.32736,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11591,Arsin,45.749401,7.327239,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11593,Beauregard,45.742453,7.340637,bus,2,47,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11594,Bivio Brenlo,45.7331,7.288899,bus,2,56,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11595,Bivio Brenlo,45.733001,7.289179,bus,3,62,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11596,Bivio Busseyaz,45.743198,7.329338,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11597,Bivio Busseyaz,45.743301,7.328969,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11598,Casermette,45.733175,7.29091,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11599,C. Battaglione Via Chavanne,45.734081,7.307358,bus,6,115,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11600,Corso Battaglione Ccs Cogne,45.734815,7.31176,bus,8,115,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11601,Corso Battaglione Questura,45.733531,7.304122,bus,8,125,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11602,Corso Ivrea Ponte Di Pietra,45.739292,7.330446,bus,2,40,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11603,Corso Ivrea S. Rocco,45.739232,7.335171,bus,2,67,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11604,Corso Ivrea S. Rocco,45.739209,7.333827,bus,2,40,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11605,Corso Ivrea Banca,45.739167,7.330861,bus,2,67,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11606,Corso Lanceri Angolo Via Binel,45.730701,7.309519,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11607,Corso Lanceri Angolo Via Garèn,45.7304,7.309198,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11608,Corso Lanceri Ang. Via Voison,45.731399,7.313179,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11609,Corso Lanceri Ang. Via Voison,45.731201,7.31357,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11610,Corso Padre Lorenzo,45.740099,7.319719,bus,4,90,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11611,Corso Padre Lorenzo 2,45.739872,7.31964,bus,4,90,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11612,Cache,45.761199,7.324359,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11613,Cache,45.760898,7.324039,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11614,Via Piccolo San Bernardo Cimitero,45.731498,7.292839,bus,3,41,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11615,Via Piccolo San Bernardo Cimitero,45.7313,7.29288,bus,2,41,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11616,Cimitero Di Aosta,45.731558,7.293881,bus,1,54,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11617,Duvet,45.737758,7.286158,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11619,Movisod,45.747699,7.327649,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11620,Movisod,45.748199,7.32742,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11621,Avenue Conseil De Commis,45.7359,7.32136,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11622,Via Festaz Piazza Plouves,45.736598,7.323708,bus,1,54,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11623,Via Festaz Piazza Plouves,45.736698,7.323589,bus,1,54,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11624,Via Torino Scuole,45.737666,7.327096,bus,1,54,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11625,Via Torino Scuole,45.7378,7.327429,bus,1,54,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11626,Neyves,45.757499,7.325159,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11627,Neyves,45.7574,7.325099,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11628,Ossan,45.760997,7.31507,bus,4,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11630,Ossan Civico 143,45.762714,7.314199,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11631,P. Arco D''Augusto Banca Vda,45.739101,7.328389,bus,5,133,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11632,Via Garibaldi - Valair,45.738399,7.327918,bus,5,106,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11633,Piazza Chanoux,45.737886,7.321066,bus,4,90,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11634,Piazza Chanoux,45.737866,7.320937,bus,4,90,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11635,Area Megalitica,45.735099,7.296678,bus,2,56,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11636,Area Megalitica,45.735,7.29674,bus,4,86,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11638,Papet,45.752799,7.326478,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11639,Papet,45.752998,7.326388,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11640,Pleod A,45.740099,7.295619,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11643,Pleod B,45.738601,7.291398,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11644,Pleod Piazza,45.738818,7.29044,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11645,Pont Davisod,45.734825,7.284252,bus,2,51,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11646,Porossan La Chapelle,45.754001,7.326679,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11647,Porossan La Chapelle,45.754199,7.32657,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11648,Reg. Bioula A,45.7378,7.294469,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11650,Reg. Bioula B,45.738601,7.295539,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11652,Reg. Cossan A,45.740082,7.297401,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11654,Reg. Cossan Bivio Coutumier,45.740791,7.300139,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11655,Roppoz B,45.744098,7.32872,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11656,Roppoz B 2,45.744075,7.328641,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11657,S.s. 26 Via Berthet Dir. Psm,45.73982,7.3455,bus,5,112,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11658,S.s. 26 Via Berthet Dir. Aosta,45.740012,7.344725,bus,3,56,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11659,Saraillon Benzinaio,45.747699,7.317799,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11660,Saraillon Benzinaio,45.747798,7.317618,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11661,Signayes,45.756297,7.317038,bus,4,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11662,Signayes,45.754501,7.31721,bus,4,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11663,Signayes Chiesa,45.7574,7.316459,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11664,Signayes Chiesa,45.757098,7.31651,bus,4,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11666,Croix Noir 2,45.738001,7.346646,bus,2,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11667,Via Berthet Palestra Nuova,45.737342,7.34383,bus,1,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11668,Via Berthet Palestra,45.7378,7.341599,bus,2,79,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11669,Rue De La Croix Noire (Agricenter),45.737998,7.351419,bus,1,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11670,Rue De La Croix Noire (Agricenter),45.738098,7.351388,bus,2,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11671,Via Brean,45.734893,7.30194,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11672,Via Caduti Del Lavoro,45.73587,7.329967,bus,5,86,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11673,Aosta Via Caduti Del Lavoro Dir. Aosta,45.735925,7.329941,bus,4,110,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11674,Via Caduti Del Lavoro Buthier,45.736801,7.33299,bus,2,59,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11675,Via Caduti Del Lavoro Buthier 2,45.73694,7.333185,bus,2,85,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11676,Via Capitano Chamonin,45.736718,7.306097,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11677,Via Carducci,45.7332,7.31757,bus,6,133,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11678,Via Carducci,45.732846,7.316299,bus,7,168,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11679,Via Carrel,45.735307,7.326414,bus,5,130,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11680,Via Carrel 2,45.735367,7.326382,bus,5,129,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11681,Via Chambery I.t.g.,45.732876,7.305777,bus,7,116,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11682,Via Chambéry Ovest,45.732735,7.303575,bus,5,103,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11683,Via Chambéry Ex Sede Rai,45.73384,7.312368,bus,10,129,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11684,Via Chamole,45.732498,7.314036,bus,5,82,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11685,Via Chamole 2,45.732299,7.31436,bus,5,82,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11686,Aosta Via Clavalite Dir. Psm,45.73886,7.335767,bus,5,112,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11687,Aosta Via Clavalite Dir. Aosta,45.73855,7.335217,bus,3,56,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11688,Via Delle Betulle A,45.7467,7.317379,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11690,Via Delle Betulle C,45.741838,7.309335,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11692,Via Delle Betulle B,45.743801,7.312729,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11694,Via Delle Betulle D,45.740761,7.307797,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11696,Via Delle Betulle E Civ 43-45,45.740001,7.305199,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11698,Via Delle Betulle F (Geranium),45.7388,7.30067,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11700,Via Duca Degli Abruzzi A,45.74254,7.337849,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11701,Via Duca Degli Abruzzi A,45.742698,7.337859,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11702,Via Duca Degli Abruzzi B,45.743707,7.342107,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11703,Via Duca Degli Abruzzi B,45.743898,7.342327,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11704,Via Festaz St-Benin,45.735642,7.319731,bus,4,102,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11705,Via Festaz St-Benin,45.735698,7.320128,bus,2,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11706,Via Festaz Torre Del Lebbroso,45.734322,7.314709,bus,4,102,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11707,Via Festaz Torre Del Lebbroso 2,45.734764,7.316569,bus,2,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11708,Via Gilles Des Chevrères,45.7332,7.290779,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11709,Via Gilles De Chevreres,45.7331,7.291016,bus,3,62,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11710,Via Garibaldi,45.736801,7.328828,bus,4,125,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11711,Via Garibaldi,45.7364,7.328849,bus,4,98,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11712,Via Grand Eyvia A,45.731201,7.30549,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11713,Via Grand Eyvia A,45.730998,7.305529,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11714,Via Grand Eyvia B,45.730899,7.30347,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11715,Via Grand Eyvia B,45.730701,7.303639,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11716,Via Grand Eyvia C,45.732601,7.3027,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11717,Via Grand Eyvia C,45.732498,7.302489,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11718,Via Lexert,45.736318,7.308015,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11719,Via Monte Grivola,45.735968,7.303941,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11720,Via Montmayeur,45.732939,7.292431,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11721,Via Montmayeur 2,45.732864,7.292535,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11722,Via Paravera Gros Cidac,45.732678,7.317109,bus,4,70,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11723,Via Paravera Gros Cidac,45.732565,7.316318,bus,4,70,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11724,Via I Maggio,45.732376,7.321567,bus,3,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11725,Via I Maggio,45.732834,7.321511,bus,3,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11726,Via Parigi,45.733699,7.29214,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11727,Via Pasquettaz,45.740796,7.329008,bus,3,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11728,Via Pasquettaz,45.740898,7.328959,bus,3,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11729,Via P.s. Bernardo Mont Fleury,45.732498,7.29746,bus,3,85,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11730,Via P.s. Bernardo Mont Fleury,45.732398,7.297599,bus,2,85,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11731,Via St. Martin Cas. Battisti,45.738636,7.308729,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11732,Via St. Martin Cas. Battisti,45.738498,7.308689,bus,2,51,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11733,Via St.martin Sc. Cerlogne,45.735099,7.298699,bus,3,68,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11734,Via St.martin Sc. Cerlogne,45.735,7.299479,bus,4,74,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11735,Via St. Martin Angolo Via Adamello,45.739198,7.312019,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11736,Via St. Martin Angolo Via Solarolo,45.739101,7.31219,bus,2,51,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11737,Via Sinaia,45.732472,7.295402,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11738,Via Sinaia,45.7322,7.294798,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11739,Via Vaccari,45.74097,7.334631,bus,2,47,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11740,Via Vaccari 2,45.740872,7.334787,bus,1,46,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11742,Via Valli Valdostane,45.739982,7.339855,bus,1,25,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11743,Via Xxvi Febbraio,45.7406,7.316929,bus,2,56,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11744,Via Xxvi Febbraio,45.740299,7.31641,bus,3,81,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11745,Centro Commerciale Naturale Conte Crotti,45.733961,7.30199,bus,3,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11746,Centro Commerciale Naturale Conte Crotti,45.733846,7.301878,bus,2,17,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11747,Viale Europa,45.733299,7.297218,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11748,Viale Europa,45.733398,7.297288,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11749,Via Federico Chabod Parcheggio,45.741798,7.32379,bus,2,34,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11750,Via Federico Chabod Parcheggio,45.741946,7.324003,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11751,Via Federico Chabod Ipr,45.741199,7.319799,bus,2,34,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11752,Via Federico Chabod Ipr,45.741353,7.319898,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11753,Viale Gran San Bernardo,45.744701,7.319709,bus,2,17,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11754,Viale Gran San Bernardo,45.7448,7.320118,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11755,Viale Gran San Bernardo Ang. Viale Cappuccini,45.7439,7.31715,bus,2,17,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11756,Viale Gran San Bernardo Ang. Viale Cappuccini,45.743801,7.316819,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11757,Viale Gran San Bernardo Angolo Via Delle Betulle,45.747123,7.317705,bus,4,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11758,Viale Gran San Bernardo Angolo Via Delle Betulle,45.746938,7.318834,bus,4,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11759,Viale Ginevra Ospedale,45.7406,7.314568,bus,5,49,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11760,Viale Ginevra Ospedale,45.740415,7.314797,bus,5,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11761,Viale Dei Partigiani,45.734798,7.31335,bus,3,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11762,Fournier,45.699699,7.2403,bus,2,39,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11763,Fournier,45.699798,7.239798,bus,2,37,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11764,Bivio Bruchet,45.72599,7.412649,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11765,Bivio Fassoulaz,45.726631,7.415666,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11766,Bivio Petit Banc,45.734286,7.40295,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11767,Bivio Petit Banc,45.734373,7.402918,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11768,Bivio Quart,45.737989,7.417046,bus,2,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11769,Bivio Quart,45.737978,7.417242,bus,2,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11770,Brissogne Municipio,45.727227,7.402609,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11771,Brissogne Municipio,45.727317,7.40263,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11772,Carceri,45.734042,7.395367,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11773,Carceri,45.7341,7.395337,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11774,Cascina Volget,45.7336,7.397453,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11775,Cascina Volget,45.733614,7.398665,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11776,Grand Brissogne Capolinea,45.725817,7.392116,bus,1,7,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11777,Neyran Capolinea,45.73203,7.414573,bus,2,56,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11778,Neyran Scuola,45.72945,7.41223,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11779,Pallu,45.732106,7.384334,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11780,Pallu,45.732162,7.384232,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11781,Passerin,45.736595,7.407617,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11782,Passerin,45.736698,7.407649,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11783,Ampaillan A,45.724998,7.315129,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11784,Ampaillan A,45.725101,7.315489,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11785,Ampaillan B,45.726799,7.31847,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11786,Ampaillan B,45.7266,7.31851,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11787,Bivio Felinaz,45.7275,7.34168,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11788,Bivio Felinaz,45.7276,7.341819,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11789,Charvensod Capoluogo,45.720388,7.324033,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11790,Clerod,45.726898,7.31005,bus,2,33,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11791,Clerod,45.726699,7.310109,bus,2,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11792,Chevrot Scuole,45.723241,7.306137,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11793,Plan Felinaz Centro,45.727115,7.331041,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11794,Plan Felinaz Centro,45.727204,7.331054,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11795,Plan Felinaz Est,45.7271,7.335219,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11796,Plan Felinaz Est,45.727198,7.335347,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11797,Plan Felinaz Ovest,45.7276,7.32625,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11798,Plan Felinaz Ovest,45.727699,7.3262,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11799,Pont Suaz,45.7275,7.31428,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11800,Pont Suaz,45.727298,7.313768,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11801,Pont Suaz Bivio Pila,45.728801,7.32207,bus,3,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11802,Pont Suaz Bivio Pila,45.728999,7.321879,bus,3,47,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11803,Pont Suaz Scuole,45.728698,7.3228,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11804,Pont Suaz Scuole,45.728599,7.322879,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11805,Variney Papagrand,45.767745,7.311456,bus,4,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11806,Variney Papagrand,45.767799,7.3116,bus,4,22,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11807,Chez Roncoz,45.770999,7.310619,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11808,Chez Roncoz,45.771099,7.310569,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11809,Chez Roncoz - Cap,45.772867,7.311057,bus,2,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11810,Borgnalle A,45.740686,7.341835,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11811,Borgnalle A,45.740853,7.342151,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11812,Borgnalle B,45.741461,7.344447,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11813,Borgnalle B,45.741903,7.346286,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11814,Benaz,45.722599,7.29602,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11815,Benaz,45.7224,7.29608,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11816,Gorret,45.7205,7.28556,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11817,Gorret,45.720494,7.285903,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11818,La Combaz,45.7196,7.282139,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11819,La Combaz,45.7196,7.282518,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11820,Gressan Municipio,45.721401,7.289169,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11821,Le Cure De Chevrot,45.7233,7.297959,bus,2,33,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11822,Le Cure De Chevrot,45.7233,7.298789,bus,2,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11823,La Pallu,45.725759,7.305254,bus,2,32,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11824,La Pallu,45.725668,7.305275,bus,2,30,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11825,Taxel,45.72195,7.293407,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11826,Taxel,45.721707,7.291969,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11828,Torrent,45.719001,7.28026,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11829,Chandiou,45.716701,7.27436,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11830,Chandiou,45.716899,7.274869,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11831,Rotin,45.714811,7.270769,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11832,Rotin,45.714623,7.270463,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11833,Bivio Chateau,45.728199,7.37156,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11834,Bivio Chateau,45.728298,7.37151,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11835,Bivio Chenaux,45.728599,7.346907,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11836,Bivio Chenaux,45.728665,7.346564,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11837,Bivio Eliporto,45.728504,7.35025,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11838,Bivio Eliporto,45.728593,7.350195,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11839,Bivio Moulin,45.7299,7.36708,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11840,Bivio Moulin,45.729825,7.367065,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11841,Bivio Petit Pollein,45.73062,7.381227,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11842,Bivio Petit Pollein,45.730752,7.381476,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11843,Grand Pollein,45.730482,7.377251,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11844,Grand Pollein,45.730499,7.37716,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11845,Magazzino Docks,45.7373,7.36451,bus,2,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11846,Magazzino Docks,45.7374,7.36457,bus,2,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11847,Les Corbeilles,45.736429,7.36914,bus,2,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11848,Les Corbeilles2,45.736324,7.368986,bus,1,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11849,Torre Della Comunicazione,45.736074,7.376363,bus,1,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11850,Pollein Drejer,45.728486,7.354462,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11851,Pollein Drejer,45.728578,7.354455,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11852,Dipartimento Trasporti,45.736594,7.374791,bus,1,25,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11853,Pollein Les Iles,45.732168,7.358887,bus,1,48,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11854,Pollein Les Iles,45.733001,7.35922,bus,2,48,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11855,Pollein Municipio,45.728298,7.356689,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11856,Pollein Municipio,45.728298,7.3569,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11857,Tharencan,45.729267,7.361932,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11858,Tharencan,45.729598,7.362668,bus,1,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11859,Villair Scuole Svap,45.745048,7.391136,bus,2,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11860,Bivio Massinod,45.776298,7.313799,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11861,Bivio Massinod,45.776401,7.313689,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11862,Cinelandia,45.740597,7.366173,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11863,Closellinaz A,45.764983,7.322,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11864,Closellinaz B,45.7686,7.32171,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11865,Closellinaz B,45.768798,7.321539,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11866,Closellinaz C,45.771301,7.319508,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11867,Closellinaz C 2,45.771268,7.319347,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11868,Roisan Capoluogo,45.783,7.31158,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11869,Roisan Capoluogo,45.782976,7.311495,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11870,Ladret,45.786499,7.31087,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11871,Ladret,45.786499,7.310689,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11872,Champvillair Dessous,45.7803,7.31256,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11873,Champvillair Dessous,45.7802,7.312438,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11876,Aeroporto ( Semaforo ),45.740721,7.364307,bus,2,33,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11877,Bret,45.745838,7.358891,bus,3,35,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11878,Bret,45.745899,7.358789,bus,3,35,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11879,Bret Capolinea,45.746918,7.357656,bus,1,92,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11880,Fraz. Chabloz,45.749146,7.353148,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11881,Fraz. Chabloz,45.749198,7.35333,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11882,Loups,45.746092,7.343901,bus,2,9,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11883,Rouye,45.751604,7.349886,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11884,Rouye 2,45.75094,7.349775,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11885,Gerardin V.f.,45.743346,7.349978,bus,2,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11886,Gerardin V.f.,45.7434,7.34985,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11887,Grand Charriere,45.7419,7.354329,bus,2,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11888,Grand Charriere,45.741798,7.354429,bus,2,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11889,Loc. Grand Chemin Dir. Psm,45.739768,7.352958,bus,6,113,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11890,Loc. Grand Chemin Dir. Aosta,45.7399,7.352567,bus,5,85,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11891,Poste,45.741298,7.35816,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11892,Meysattaz,45.74512,7.355264,bus,3,35,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11893,Meysattaz,45.745097,7.3554,bus,3,35,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11894,Municipio St-Christophe,45.748199,7.358399,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11895,Municipio St-Christophe,45.7481,7.358458,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11896,Asses. Agricoltura,45.742548,7.356731,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11897,Nicolin Capolinea,45.74665,7.36148,bus,2,30,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11898,Lemeryaz,45.750932,7.361237,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11899,Pallein,45.751128,7.354471,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11901,Senin,45.753387,7.341999,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11902,Sorreley,45.754477,7.357719,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11905,Thouvex A,45.753569,7.347025,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11907,Thouvex B 2,45.753767,7.354575,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11908,Piazzale Chabloz,45.749132,7.353482,bus,2,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11910,Toules,45.751447,7.34525,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11911,Angelin,45.726298,7.27218,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11912,Angelin,45.726298,7.272099,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11915,Arensod,45.722099,7.264719,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11916,Arensod,45.722,7.264739,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11917,Arensod Ss26-Andata,45.722445,7.268512,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11918,Arensod Ss26 2,45.722499,7.26877,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11919,Arensod Baravod,45.723598,7.267939,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11920,Arensod Baravod,45.723596,7.268039,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11921,Beuve Alta,45.730899,7.27398,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11922,Beuve Alta,45.73093,7.273959,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11923,Bellair,45.71776,7.251224,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11924,Bivio Cimitero Chesallet,45.727401,7.2764,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11925,Bivio Cimitero Chesallet,45.7275,7.276579,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11926,Clinica Saint Pierre,45.717899,7.240946,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11927,Bivio La Remise,45.725399,7.273499,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11928,Bivio La Remise,45.725299,7.27355,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11929,Bivio Moulin Sarre,45.723033,7.258517,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11930,Bivio Moulin Sarre,45.722999,7.25858,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11931,Bivio Rovine,45.722099,7.256288,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11932,Bivio Rovine,45.722049,7.256229,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11934,Champlan Sarre,45.731399,7.275599,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11935,Champlan Sarre,45.731407,7.275455,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11936,Clou,45.732459,7.281728,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11937,Clou Ru De Doire,45.731399,7.280499,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11938,Clou Ru De Doire,45.7313,7.280509,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11939,Grand Cre,45.720298,7.256229,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11940,Grand Cre-Ritorno,45.720401,7.25633,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11941,La Grenade,45.728698,7.281908,bus,3,41,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11942,La Grenade,45.7289,7.282639,bus,2,41,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11943,La Remise,45.724601,7.275278,bus,3,41,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11944,La Remise,45.724699,7.27575,bus,2,41,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11945,Montan,45.73205,7.283884,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11946,Montan Capolinea,45.731775,7.283628,bus,2,101,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11947,Montan Bivio Chevrere,45.732543,7.286205,bus,2,56,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11948,Oveillan Capolinea,45.733084,7.274685,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11949,Pleod,45.727798,7.267468,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11950,Pleod,45.727699,7.267449,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11951,Rigolet,45.729301,7.271688,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11952,Rigolet,45.7294,7.271688,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11953,Ronc Parrocchia,45.728199,7.273478,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11954,Ronc Parrocchia,45.728298,7.273369,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11955,S. Helene-Andata,45.716047,7.259548,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11956,S. Helene,45.715099,7.25852,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11957,Saint Maurice,45.717998,7.261789,bus,3,41,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11958,Saint Maurice,45.717601,7.261679,bus,2,41,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11959,Tissoret Biblioteca,45.720097,7.25481,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11960,Tissoret Biblioteca,45.720118,7.25471,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11961,Tissoret Municipio,45.717601,7.257689,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11962,Tissoret Municipio,45.717699,7.257623,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11965,Saraillon Bivio Arpuilles,45.75076,7.318641,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",11966,Saraillon Bivio Arpuilles,45.750786,7.318456,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12004,Piazza Batt. Cervino,45.739299,7.341248,bus,1,25,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12005,Villair Svincoli,45.742598,7.380488,bus,2,33,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12007,Beuve Bassa,45.730499,7.27543,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12008,Beuve Bassa,45.730577,7.275377,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12009,Betende,45.730998,7.27013,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12010,Betende,45.730888,7.270096,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12011,Fochat,45.719784,7.251573,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12012,Fochat,45.719702,7.251648,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12013,Fareur,45.72507,7.271484,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12014,Fareur,45.725101,7.27156,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12015,Bivio Petit Cre,45.720001,7.260019,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12016,Bivio Petit Cre,45.720001,7.260109,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12017,Via S. Martin Ang Viale Conte Crotti,45.735298,7.30057,bus,2,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12019,Duvet A,45.735931,7.286169,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12020,Via Saint Martin Sayonara,45.7378,7.306139,bus,3,53,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12021,Via Saint Martin Sayonara,45.737899,7.306168,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12022,Pacou,45.734476,7.415936,bus,2,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12023,Pacou,45.7345,7.41582,bus,2,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12024,Strada Per Montan,45.732898,7.286069,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12025,Pompiod,45.709803,7.259768,bus,1,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12026,Pompiod,45.709668,7.259838,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12028,Chateau D''Entreves,45.749599,7.34873,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12029,Fraz. Coutateppaz,45.746445,7.353586,bus,2,47,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12030,Frazione Cretaz,45.743698,7.34565,bus,2,47,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12031,Frazione Cretaz,45.743801,7.34556,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12032,Vigili Del Fuoco,45.740823,7.34759,bus,2,29,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12033,Vigili Del Fuoco,45.740898,7.347448,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12034,Via S.martin Ang. Via Delle Regioni,45.736207,7.303117,bus,1,45,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12035,Via S.martin Ang.monte Grivola,45.7364,7.303719,bus,2,18,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12036,Via Roma Consolata,45.7429,7.319519,bus,1,25,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12045,Variney Bivio,45.764801,7.312009,bus,3,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12047,Variney Scuole,45.7721,7.311,bus,3,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12048,Variney Scuole,45.77207,7.3111,bus,4,24,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12090,Bivio Roven,45.78488,7.305059,bus,3,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12091,Bivio Moulin,45.788412,7.305008,bus,4,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12092,Bivio Doues,45.791472,7.306494,bus,4,25,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12093,Chaviller,45.796001,7.308409,bus,3,19,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12094,Chaviller,45.796199,7.3088,bus,3,20,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12095,Bivio Roisan,45.800498,7.310569,bus,2,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12096,Bivio Roisan,45.8008,7.310459,bus,2,7,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12097,Les Fabriques,45.819297,7.321004,bus,2,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12098,Les Fabriques,45.820301,7.32163,bus,2,7,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12099,Chez Les Chuc,45.821675,7.322087,bus,2,7,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12100,Valpelline Capoluogo,45.824265,7.324848,bus,2,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12101,Valpelline Municipio,45.826268,7.329373,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12102,Les Ansermin,45.826567,7.333293,bus,2,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12103,Les Ansermin,45.826698,7.333,bus,2,9,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12104,Les Lievres Amoureux,45.827432,7.337898,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12105,Les Lievres Amoureux,45.827508,7.337906,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12106,Chosod,45.827519,7.341,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12107,Chosod,45.8274,7.341009,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12108,Thoules Dessus,45.832199,7.35298,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12109,Thoules Dessus,45.832099,7.353168,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12110,Les Preles,45.840987,7.373531,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12111,Les Preles,45.839565,7.373228,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12112,Pied De Ville,45.845001,7.379899,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12113,Pied De Ville,45.844799,7.379799,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12114,Voisinal,45.8456,7.37927,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12115,Voisinal,45.845798,7.379089,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12116,Vernosse,45.847,7.38213,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12117,Vernosse,45.847099,7.38181,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12118,Veynes,45.848098,7.377389,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12119,Veynes,45.848098,7.37711,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12120,Bouyoz,45.849699,7.379858,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12121,Bouyoz,45.8498,7.379778,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12122,Oyace Municipio,45.850101,7.382348,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12123,Oyace Municipio,45.850399,7.382278,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12124,Les Sergnaux,45.852001,7.383529,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12125,Les Sergnaux,45.852198,7.383449,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12126,Close',45.8553,7.387139,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12127,Close',45.855201,7.38734,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12128,Places,45.859597,7.389841,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12129,Places,45.8595,7.389669,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12130,Balmes,45.8623,7.391869,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12131,Balmes,45.8624,7.391739,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12132,Lexert,45.863292,7.395028,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12133,Lexert,45.863366,7.394954,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12134,Dzovennoz,45.8665,7.401606,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12135,Dzovennoz,45.866619,7.40188,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12136,Moulin Bionaz,45.868999,7.409038,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12137,Moulin Bionaz,45.868801,7.408939,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12138,Bionaz Capoluogo,45.873329,7.422211,bus,1,11,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12139,Cheillon,45.828374,7.328844,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12140,Ollomont Capoluogo,45.849469,7.310098,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12141,Ollomont Capoluogo,45.849293,7.310176,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12148,Bivio Vevey-Clapey,45.845748,7.314239,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12149,Chez Collet,45.841999,7.31578,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12150,Chez Collet,45.841879,7.315715,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12151,Frissoniere,45.832115,7.324159,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12152,Frissoniere,45.831798,7.32419,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12179,Pontey Tsesanouva,45.73673,7.586767,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12180,Pontey Banchet,45.73925,7.585667,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12182,Pontey Bivio Chiesa,45.73877,7.589267,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12193,Olleyes,45.745755,7.371216,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12194,Olleyes,45.745679,7.371168,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12197,Quart La Balma,45.749025,7.384003,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12198,Vianoz Cappella,45.749831,7.3882,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12199,Vianoz Cappella,45.749922,7.388186,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12201,Villair Chiesa,45.7443,7.38815,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12202,Villair Auditorium,45.74578,7.39058,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12205,Villair Elementari,45.747501,7.390328,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12207,Bivio Povil,45.74779,7.402299,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12231,Villefranche Est,45.739583,7.423917,bus,4,86,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12232,Villefranche Est,45.739632,7.424788,bus,3,53,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12233,Villefranche Est,45.740016,7.426502,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12234,La Plantaz,45.7402,7.430368,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12236,Chetoz,45.744098,7.428549,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12237,Seran,45.745899,7.416829,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12238,Bivio Vivaio,45.74622,7.37442,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12301,Chatillon FS,45.74377,7.6198,bus,3,0,31
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12302,I.p.r.a.,45.746,7.616517,bus,3,0,21
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12303,I.p.r.a.,45.74602,7.616467,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12304,Zona Industriale,45.74482,7.617367,bus,3,0,21
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12305,Zona Industriale,45.7448,7.617367,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12308,Chatillon Casello Aut. Dir. Psm,45.75012,7.621716,bus,3,24,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12309,Chatillon Casello Aut. Dir. Aosta,45.75006,7.6209,bus,2,22,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12310,Cillian Inferiore,45.74385,7.659017,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12311,Cillian Inferiore,45.74365,7.659517,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12312,Cillian Centro,45.742596,7.660816,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12313,Cillian Centro,45.74257,7.66092,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12314,Chameran,45.74962,7.606667,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12316,Sez De Val,45.7606,7.606966,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12318,Champlong Antey,45.76807,7.601666,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12320,Covalou,45.77725,7.591866,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12322,Bivio Lies,45.79885,7.590416,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12324,Antey Moulin,45.8012,7.59,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12326,Antey Poste,45.80317,7.5888,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12328,Antey Apt,45.80551,7.58795,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12330,Bivio Torgnon,45.80882,7.587367,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12334,Poutaz,45.81882,7.58855,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12338,Fiernaz,45.8241,7.592617,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12340,Buisson,45.8317,7.599867,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12342,Bioley Bivio,45.85633,7.608,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12344,Bioley Alta,45.85921,7.608683,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12346,Moulin Valtournenche,45.8658,7.6118,bus,2,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12348,Maen,45.86857,7.614367,bus,2,0,15
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12350,Valtournenche Farmacia,45.87527,7.622366,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12352,Valtournenche Cap,45.87775,7.6233,bus,2,0,30
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12354,Loz Valtournenche,45.890343,7.626696,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12357,Micro Valtournenche,45.88137,7.623967,bus,2,0,30
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12359,Cime Bianche,45.8855,7.624933,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12361,Losanche Bivio,45.88717,7.6273,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12363,Gouffre Des Busserailles,45.90125,7.617367,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12365,Singlin,45.89405,7.6246,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12369,Perreres,45.90657,7.616416,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12371,Lago Blu,45.92257,7.617317,bus,2,0,29
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12372,Lago Blu,45.92272,7.617417,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12373,Cervinia Carabinieri,45.92695,7.62115,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12374,Cervinia Carabinieri,45.92697,7.621117,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12375,Breuil-Cervinia Terminal Bus,45.933379,7.62866,bus,2,0,48
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12376,Bivio Cielo Alto,45.92558,7.62045,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12380,Carosello,45.92028,7.616833,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12381,Carosello,45.92027,7.616717,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12382,Cristallo,45.92912,7.627634,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12384,Club Med,45.9292,7.6283,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12385,Club Med,45.9292,7.628284,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12386,Euro Hotel,45.92933,7.632683,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12387,Euro Hotel,45.9294,7.6326,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12388,Schuss,45.93052,7.634967,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12389,Schuss,45.93053,7.634883,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12390,2 Torri,45.9306,7.636617,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12394,Funivie Bivio,45.93352,7.63135,bus,1,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12397,Valtournenche - Piazza Carrel,45.87494,7.6227,bus,1,0,20
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12400,Cime Bianche Funivia,45.888,7.624417,bus,1,0,20
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12408,St. Pierre Scuole,45.70853,7.22087,bus,1,62,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12410,Priorato,45.708696,7.234904,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12412,Cofruits,45.707566,7.224165,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12468,Junod,45.69677,7.18765,bus,2,0,4
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12470,Ville Dessous,45.6955,7.185467,bus,2,0,4
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12472,Ville Dessus,45.69357,7.17965,bus,2,0,4
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12474,Norat,45.69302,7.181867,bus,2,0,4
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12476,Introd Plan,45.69053,7.18647,bus,2,0,4
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12478,Delliod,45.68577,7.186417,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12479,Delliod,45.6859,7.186417,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12480,Tache Introd,45.67238,7.17355,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12482,Sarral,45.66307,7.160467,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12484,Rhemes-St-Georges,45.65092,7.153316,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12486,Frassiney,45.63845,7.147767,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12488,Proussaz,45.62902,7.144617,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12490,Melignon,45.60465,7.136917,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12492,Carre',45.58681,7.1296,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12494,Chanavey,45.57936,7.1233,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12496,Rhemes-Notre-Dame,45.56956,7.118,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12497,Bivio Valgrisenche,45.70223,7.153633,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12499,Rochefort,45.70008,7.15045,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12501,La Ravoire,45.69643,7.147767,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12503,Chamin,45.6805,7.109867,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12505,Bivio Planaval,45.66805,7.077967,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12507,Fraz. Planaval,45.67228,7.079867,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12509,Bivio Revers,45.66262,7.07575,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12511,Prariond,45.65127,7.071116,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12513,Cere,45.64785,7.069217,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12515,La Bethaz,45.64485,7.068467,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12517,Bivio Darbelley,45.63768,7.065583,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12519,Bivio Gerbelle,45.63432,7.064767,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12521,Valgrisenche Cap,45.6316,7.0648,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12546,Buic 1,45.71867,6.959084,bus,1,0,4
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12548,Buic 2,45.71707,6.957917,bus,1,0,4
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12563,Golette,45.71327,6.942867,bus,1,0,4
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12576,La Thuile - Cap,45.719392,6.947262,bus,1,0,14
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12577,Revers,45.73001,6.9582,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12579,La Balme,45.735141,6.959653,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12581,Elevaz,45.74147,6.964016,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12583,Plan Du Bois,45.755541,6.981201,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12585,Pre-Saint-Didier - Centro,45.76406,6.986183,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12587,Pre-Saint-Didier - Bivio FS,45.7632,6.98965,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12600,St-Pierre - Bivio Stazione FS,45.709291,7.232129,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12603,St-Pierre - Hotel Chateau,45.709007,7.227011,bus,1,31,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12604,Villeneuve - La Crete,45.70605,7.212717,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12609,Villeneuve - Entrata Est Capoluogo,45.70307,7.209617,bus,4,0,23
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12611,Villeneuve - Scuole,45.6986,7.196016,bus,3,0,6
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12614,Mecosse,45.70517,7.17955,bus,2,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12616,Arvier Stazione FS,45.70352,7.167467,bus,2,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12618,Leverogne Hotel Col Du Mont,45.70047,7.1589,bus,2,0,19
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12620,Leverogne Barrel,45.70295,7.15435,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12622,Avise S.s. 26,45.70567,7.133083,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12624,Runaz,45.70621,7.1276,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12628,Derby,45.72957,7.0867,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12630,La Salle Villair,45.73333,7.07455,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12632,La Salle Ponte,45.74497,7.0614,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12633,La Salle Ponte,45.744833,7.061271,bus,1,0,6
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12634,La Ruine,45.751553,7.048928,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12635,La Ruine,45.751538,7.048663,bus,1,0,6
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12636,Morgex S.s. 26,45.758055,7.036164,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12637,Morgex S.s. 26,45.757662,7.036472,bus,2,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12638,Pre-Saint-Didier - FS,45.76383,6.992,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12639,Pre'-Saint-Didier - S.s. 26,45.76311,6.989517,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12640,Pre'-Saint-Didier - S.s. 26,45.76434,6.98718,bus,2,0,16
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12641,Palleusieux,45.76947,6.985917,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12642,Palleusieux,45.76942,6.985816,bus,2,0,16
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12647,Funivie Plan Checrouit - Ss26,45.78517,6.97,bus,1,0,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12648,Courmayeur Pmb,45.79133,6.970467,bus,3,0,33
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12649,Funivia Skyway,45.815294,6.955228,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12685,Buillet,45.6831,7.1922,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12687,Chevreres,45.66115,7.20295,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12689,Molere,45.64515,7.201433,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12691,Fenille,45.63463,7.199533,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12693,Bois De Clin,45.62292,7.199883,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12695,Rovenaud,45.60995,7.200567,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12697,Degioz,45.59092,7.2097,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12699,Bien,45.57532,7.2122,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12701,Eaux Rousses,45.56712,7.208567,bus,1,0,2
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12709,Pedonale Per Lillaz,45.60762,7.35896,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12710,Bivio Moline Cogne,45.607711,7.366957,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12711,Champlong,45.59858,7.381531,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12712,Champlong,45.598598,7.382268,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12713,Lillaz Piazzale,45.595428,7.39055,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12714,Palestra Cogne,45.6114,7.354148,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12715,Bivio Rue Laydetre,45.603801,7.354499,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12716,Bivio Rue Laydetre,45.603599,7.354517,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12717,Camping Bouva,45.591098,7.34634,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12718,Camping Bouva,45.5909,7.346499,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12719,Valnontey Capolinea,45.587629,7.341153,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12720,Microcomunita' Cogne,45.608798,7.36101,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12721,Microcomunita' Cogne,45.6086,7.360788,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12722,Villaggio Cogne,45.611571,7.363569,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12723,Villaggio Cogne,45.611565,7.363327,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12724,Montroz,45.6128,7.362589,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12725,Montroz,45.612598,7.362499,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12726,Montroz Condomini,45.613201,7.36523,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12727,Montroz Condomini,45.613098,7.365399,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12728,Gimillan Capolinea,45.615797,7.359448,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12729,Epinel Campo Sportivo,45.629268,7.322296,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12730,Ferriere,45.704299,7.24414,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12731,Ferriere,45.704299,7.244367,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12732,Aymavilles Municipio,45.7019,7.24138,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12733,Aymavilles Municipio,45.701801,7.241469,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12734,Venoir,45.699835,7.243636,bus,2,39,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12735,Venoir,45.699699,7.24307,bus,2,37,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12736,Bettex Castello,45.701279,7.248527,bus,2,66,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12737,Bettex Castello,45.7012,7.248217,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12738,Bettex B,45.6972,7.245109,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12739,Bettex B,45.696998,7.24522,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12740,La Poyaz,45.693401,7.236169,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12741,La Poyaz,45.692999,7.23564,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12742,Bivio Pont D'ael,45.6874,7.22972,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12743,Bivio Pont D'ael,45.687301,7.229829,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12744,Bivio Ozein,45.682701,7.227029,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12745,Bivio Ozein,45.682645,7.227184,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12746,Vieyes,45.649398,7.254037,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12747,Vieyes,45.649509,7.254069,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12748,Sylvenoire,45.644599,7.27194,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12749,Sylvenoire,45.644796,7.272029,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12750,Epinel,45.628577,7.32529,bus,2,15,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12751,Cretaz,45.615898,7.34178,bus,2,15,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12752,Cretaz,45.6161,7.341949,bus,2,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12753,Hotel Vallee,45.611598,7.34797,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12754,Hotel Vallee,45.611801,7.34803,bus,1,10,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12755,Cimitero Cogne,45.6105,7.350609,bus,2,15,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12756,Cimitero Cogne,45.610599,7.35091,bus,3,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12758,Revettaz,45.609425,7.356825,bus,3,47,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12759,Boutilleres,45.608001,7.36111,bus,2,16,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12760,Edelweiss,45.60897,7.354058,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12761,Cretaz Ponte Andata,45.612555,7.346005,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12762,Cretaz Ponte,45.612626,7.346084,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12763,Piazzale Hotel Madonnina,45.604156,7.355163,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12764,Piazzale Hotel Madonnina,45.60409,7.355252,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12765,Hotel Bellevue,45.606464,7.35557,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12766,Hotel Bellevue,45.606548,7.355741,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12767,Funivie Montzuc,45.605278,7.356707,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12821,Gressan Municipio,45.721239,7.289681,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12822,Gressan Municipio,45.721204,7.289798,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12823,La Tour,45.714199,7.283209,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12824,La Tour,45.714,7.283529,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12825,Clapey Gressan,45.7136,7.292129,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12826,Clapey Gressan,45.7135,7.292279,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12827,Palathiau,45.71538,7.305196,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12828,Leysettaz,45.710355,7.311357,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12829,Leysettaz,45.710132,7.311937,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12830,Perrial,45.71226,7.304409,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12831,Bivio Cret,45.709941,7.302206,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12832,Champlan Dessous,45.710573,7.307095,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12833,Champlan Dessus,45.707783,7.306433,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12834,Champlan Dessus,45.707798,7.306275,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12835,Camping Le Soleil,45.705003,7.308851,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12836,Tivet,45.701629,7.303319,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12837,Gerdaz,45.701999,7.307529,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12838,Gerdaz,45.701499,7.307148,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12839,Les Fleurs,45.700761,7.308793,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12840,Cerise Gressan,45.6986,7.30623,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12841,Cerise Gressan,45.698325,7.306053,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12842,Charemoz,45.694,7.303629,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12843,Charemoz,45.694198,7.303629,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12844,Rosselin,45.694598,7.307919,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12845,Rosselin,45.694698,7.307949,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12846,Ciel Bleu,45.68941,7.306168,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12847,Ciel Bleu,45.689701,7.306168,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12848,Pila Parking,45.686746,7.310765,bus,2,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12849,Pila Nord Parking,45.68132,7.310439,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12850,Hotel Etoile De Neige,45.690557,7.308865,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12851,Hotel Des Alpes,45.6888,7.30836,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12852,Hotel Des Alpes,45.688899,7.30843,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12914,S.r. 29 Km. 1.9,45.797599,7.303589,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12915,S.r. 29 Km. 1.9,45.797298,7.30344,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12916,Champsavinal A,45.799774,7.2978,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12917,Champsavinal A 2,45.799854,7.297662,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12918,Chanet,45.797901,7.300389,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12919,Chanet,45.797698,7.30038,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12920,Champsavinal B,45.801399,7.298367,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12921,Champsavinal B,45.801496,7.298319,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12922,Doues Capoluogo,45.81862,7.305468,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12923,La Chenal,45.81604,7.30243,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12924,Bivio Lusey,45.818697,7.300489,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12925,Bivio Lusey,45.81867,7.300673,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12926,Coudrey,45.8218,7.300209,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12927,Coudrey,45.821701,7.300349,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12928,Cerise Doues,45.825599,7.301459,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12929,Cerise Doues,45.8255,7.301449,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12930,La Perrouaz,45.827336,7.305081,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",12931,Chatellair,45.829112,7.309297,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13004,La Salle Centro,45.7465,7.06935,bus,1,0,6
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13006,La Salle FS,45.74488,7.061833,bus,1,0,6
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13007,La Salle Municipio,45.74697,7.071217,bus,1,0,6
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13010,Verrand Grolle Cap,45.7798,6.975167,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13011,Farmacia Verrand,45.78297,6.97385,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13013,Funivie Plan Checrouit,45.78535,6.97225,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13015,Mont Frety,45.7875,6.972717,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13017,Courmayeur Pmb,45.791,6.97,bus,2,0,51
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13020,Municipio Courmayeur,45.79315,6.971317,bus,2,0,25
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13022,Larzey,45.79875,6.968817,bus,2,0,25
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13024,La Saxe,45.80057,6.967667,bus,2,0,25
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13026,La Saxe Pontal,45.8031,6.967117,bus,2,0,25
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13028,La Saxe Z.i.,45.80547,6.96495,bus,2,0,25
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13030,Entreves Chalet Chanton,45.81342,6.963117,bus,2,0,25
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13032,Carte Verdi,45.81758,6.96442,bus,2,0,25
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13034,La Palud Dente Del Gigante,45.8192,6.966067,bus,1,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13037,Mayen,45.82455,6.973367,bus,1,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13039,Planpincieux La Clotze,45.8289,6.982717,bus,1,0,11
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13066,Campo Sportivo,45.80975,6.964,bus,2,0,25
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13072,Val Veny Funivie,45.81407,6.95735,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13073,Entreves Ss26 Dir,45.812052,6.960789,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13090,Les Forges,45.79232,6.966116,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13091,Meuble Ottoz,45.79032,6.965617,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13092,Meuble Ottoz,45.79052,6.9657,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13093,Hotel Des Glaciers,45.78876,6.965167,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13094,Hotel Des Glaciers,45.78876,6.9652,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13095,Dolonne Cap,45.78777,6.9642,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13096,Mercato,45.79345,6.966217,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13098,Palaghiaccio,45.79507,6.966267,bus,1,0,13
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13103,La Saxe Biv. Villair,45.79576,6.972116,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13104,La Saxe Biv. Villair,45.79582,6.972,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13105,Villair Inf.,45.79457,6.974117,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13106,Villair Inf.,45.7947,6.974117,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13107,Villair Bron,45.79712,6.975616,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13108,Villair Bron,45.79702,6.975567,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13109,Villair Lavat.,45.79767,6.977016,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13110,Villair Lavat.,45.79785,6.976617,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13111,Plan Gorret Inferiore,45.79455,6.975867,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13112,Plan Gorret Inferiore,45.7947,6.975867,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13113,Plan Gorret,45.79285,6.9762,bus,1,0,12
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13119,Quart S.s. 26,45.740398,7.411806,bus,2,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13120,Quart S.s. 26,45.740797,7.412159,bus,2,32,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13122,Quart Teppe,45.740501,7.396379,bus,2,36,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13125,Ponte Romano (Cillian),45.747424,7.653213,bus,1,0,10
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13134,Via Vaccari Parking,45.740883,7.334937,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13137,Chateau D''Entreves (Bis),45.749032,7.347547,bus,1,1,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13138,Frazione Cretaz,45.744873,7.347709,bus,1,46,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13139,Bivio Ollomont,45.827492,7.337611,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13140,Morion Capolinea,45.854058,7.305077,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13141,Aymavilles,45.701395,7.24117,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13142,Ciel Bleu Parking,45.687179,7.306787,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13143,Bivio Javiod,45.816187,7.304907,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13148,Quart Massuc,45.748259,7.406081,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13149,Lisardey,45.609864,7.357342,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13150,Saint Pierre Asilo Centoz,45.710076,7.230604,bus,2,31,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13151,Saint Pierre Castello,45.709235,7.226356,bus,2,31,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13153,Petit Hotel,45.61,7.351727,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13155,Saint-Pierre Bivio Priorato,45.708999,7.235099,bus,2,31,17
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13156,Gressan Municipio,45.721342,7.289188,bus,1,27,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13158,Chateau D'entreves 2 (Bis),45.749032,7.347547,bus,1,2,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13159,Chez Les Chuc Salita,45.821766,7.322256,bus,2,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13161,Toules A,45.75245,7.349588,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13162,Nex Salita,45.8179,7.303049,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13163,Nex Discesa,45.817833,7.303485,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13164,Piazzale Sogno,45.738634,7.354625,bus,1,54,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13165,Perquis,45.87169,7.418419,bus,1,7,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13167,La Servaz - Valtournenche,45.871864,7.624392,bus,2,0,15
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13178,Perletoa Nord Dir. Psm,45.80254,7.82355,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13179,Perletoa Nord Dir. Staffal,45.80205,7.82374,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13180,Champoluc Campo Sportivo,45.837028,7.727059,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13181,Corbet Residence Maisonpoluc Dir. Antagnod,45.79762,7.69282,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13182,Corbet Residence Maisonpoluc Dir. Verres,45.79748,7.69231,bus,1,0,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13200,Place De La Croix Noire,45.737708,7.349695,bus,1,54,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13205,Via Piccolo San Bernardo Est,45.733003,7.300903,bus,2,85,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13206,Via Piccolo San Bernardo Est,45.732972,7.301029,bus,2,85,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13207,Barrier Dessous,45.70649,7.310594,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13208,Barrier Dessous,45.706244,7.309697,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13211,Fraz. Coutateppaz,45.74658,7.35381,bus,2,47,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13212,Les Rey,45.867929,7.405386,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13213,Les Rey Moulin,45.868406,7.406456,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13214,Lexert B,45.865034,7.39882,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13215,Lexert B,45.864869,7.398625,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13216,Epinel,45.628653,7.325524,bus,2,15,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13217,Bivio Roven,45.784854,7.30515,bus,3,13,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13218,Aymavilles,45.700951,7.240568,bus,1,28,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13219,Bivio Moulin,45.789022,7.305211,bus,4,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13220,Bivio Doues,45.791467,7.306559,bus,4,26,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13221,Valpelline Capoluogo,45.824216,7.324727,bus,2,9,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13222,Valpelline Municipio,45.826313,7.329141,bus,2,9,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13223,Bivio Javiod,45.816219,7.304955,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13224,Doues Capoluogo,45.818557,7.305466,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13225,La Chenal,45.815914,7.302388,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13226,La Perrouaz,45.827366,7.304561,bus,1,6,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13227,Bivio Ollomont,45.827424,7.337657,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13228,Cheillon,45.828432,7.328891,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13229,Bivio Vevey-Clapey,45.845715,7.314289,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13233,Les Fleurs,45.700766,7.309024,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13234,Tivet,45.701517,7.303251,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13235,Camping Le Soleil,45.704959,7.308924,bus,2,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13236,Champlan Dessous,45.71058,7.306874,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13237,Bivio Cret,45.709992,7.302494,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13238,Perrial,45.712224,7.304491,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13239,Palathiau,45.715325,7.305228,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13240,Villair Croce,45.74944,7.39298,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13241,Villair Croce,45.749409,7.393158,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13242,Quart La Balma,45.749029,7.38392,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13243,Bivio Vivaio,45.746372,7.374233,bus,1,5,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13244,Bivio Moline Cogne,45.607746,7.3673,bus,1,8,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13246,Beauregard,45.742504,7.340703,bus,2,47,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13248,Loups,45.746082,7.343838,bus,2,9,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13249,Closellinaz A,45.765087,7.321245,bus,1,12,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13250,Neyran Capolinea,45.732133,7.414461,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13251,Bivio Fassoulaz,45.726693,7.415633,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13252,Bivio Bruchet,45.726063,7.412635,bus,1,3,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13253,Neyran Scuole,45.729444,7.412294,bus,1,4,0
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13254,Postalina,45.876345,7.624335,bus,1,0,20
+mdb-3743,"SIT Vallée (SVAP, Arriva Italia, VITA)",13270,Bellair,45.717734,7.251205,bus,1,11,0

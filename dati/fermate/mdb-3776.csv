@@ -1,0 +1,729 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3776,ATAF S.p.A. (Foggia),p1,Via di Salpi 1,41.465833,15.563,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),p10,V.le Colombo-Fr. Immacolata,41.455167,15.555667,bus,6,68,26
+mdb-3776,ATAF S.p.A. (Foggia),p11,V.le Colombo-Ang. V.michelang.,41.455,15.557333,bus,7,72,30
+mdb-3776,ATAF S.p.A. (Foggia),p12,V.le Colombo (V Michelangelo),41.455,15.557833,bus,6,68,26
+mdb-3776,ATAF S.p.A. (Foggia),p13,V.le Colombo-Fr. Sc. Bovio,41.454167,15.5605,bus,4,56,0
+mdb-3776,ATAF S.p.A. (Foggia),p14,V.le Colombo-Sc. Bovio,41.454333,15.560167,bus,4,56,0
+mdb-3776,ATAF S.p.A. (Foggia),p15,V.le Aviatori-Ang. V.le Ofanto,41.454,15.544167,bus,7,59,30
+mdb-3776,ATAF S.p.A. (Foggia),p16,V.le Aviatori (Ang. V. Ofanto),41.453833,15.544167,bus,3,41,0
+mdb-3776,ATAF S.p.A. (Foggia),p17,V.le degli Aviatori 3,41.451167,15.544333,bus,7,59,30
+mdb-3776,ATAF S.p.A. (Foggia),p18,V.le Aviatori-Ang. Via Natola,41.451,15.544167,bus,3,41,0
+mdb-3776,ATAF S.p.A. (Foggia),p19,V.le Europa-Pineta,41.448833,15.558333,bus,6,68,26
+mdb-3776,ATAF S.p.A. (Foggia),p1a,V.le Europa 2,41.449167,15.558167,bus,5,84,0
+mdb-3776,ATAF S.p.A. (Foggia),p1b,Via S. Severo - Its Cineporto,41.485167,15.525333,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),p1c,V.le Europa-Ang. V.le Spagna,41.447333,15.559833,bus,5,84,0
+mdb-3776,ATAF S.p.A. (Foggia),p1d,V.le Europa 5,41.446833,15.560167,bus,4,41,26
+mdb-3776,ATAF S.p.A. (Foggia),p1e,V.le Europa 6,41.444667,15.562833,bus,5,84,0
+mdb-3776,ATAF S.p.A. (Foggia),p1f,V.le Europa 7,41.444333,15.5625,bus,4,41,26
+mdb-3776,ATAF S.p.A. (Foggia),p1g,Viale Europa,41.442,15.566,bus,3,24,26
+mdb-3776,ATAF S.p.A. (Foggia),p1h,V. Europa (Ang Via Smaldone),41.442,15.566167,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),p1i,Via Mons. Farina 1,41.44,15.564833,bus,4,45,14
+mdb-3776,ATAF S.p.A. (Foggia),p1j,Via Mons. Farina 2,41.440167,15.565,bus,6,76,26
+mdb-3776,ATAF S.p.A. (Foggia),p1k,VIA S. A. dei Liguori N. 70,41.470167,15.542333,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p1l,V.le Spagna,41.445667,15.559,bus,3,50,0
+mdb-3776,ATAF S.p.A. (Foggia),p1m,Via Grecia-Ang. Via M.lenotti,41.4435,15.561667,bus,1,22,0
+mdb-3776,ATAF S.p.A. (Foggia),p1n,Via Silvestri 1,41.438667,15.563167,bus,4,45,14
+mdb-3776,ATAF S.p.A. (Foggia),p1o,Via Silvestri 2,41.4385,15.5625,bus,6,76,26
+mdb-3776,ATAF S.p.A. (Foggia),p1p,Via Silvestri 3,41.438,15.560667,bus,4,45,14
+mdb-3776,ATAF S.p.A. (Foggia),p1q,Via Silvestri 4,41.438,15.560833,bus,4,72,0
+mdb-3776,ATAF S.p.A. (Foggia),p1r,Via Silvestri 5,41.439167,15.559167,bus,4,45,14
+mdb-3776,ATAF S.p.A. (Foggia),p1s,Via Silvestri 6,41.439167,15.559167,bus,4,72,0
+mdb-3776,ATAF S.p.A. (Foggia),p1t,Via Fares 1,41.440333,15.561333,bus,4,45,14
+mdb-3776,ATAF S.p.A. (Foggia),p1u,Via Fares 2,41.440167,15.561667,bus,4,72,0
+mdb-3776,ATAF S.p.A. (Foggia),p1v,V.le Lussemburgo,41.444333,15.556833,bus,3,50,0
+mdb-3776,ATAF S.p.A. (Foggia),p1w,Via De Petra 1,41.4475,15.548833,bus,2,29,0
+mdb-3776,ATAF S.p.A. (Foggia),p1x,Via De Petra - Coni,41.447333,15.548833,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),p1y,Via Einaudi 2,41.4445,15.549667,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),p1z,Via Einaudi 1,41.444333,15.549167,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),p2,Via della Repubblica,41.4635,15.549167,bus,10,92,35
+mdb-3776,ATAF S.p.A. (Foggia),p20,Via del Salice 1,41.411667,15.522,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p21,Via del Salice-Sacchitella,41.411667,15.522,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p22,Via Sbano 7,41.444,15.566333,bus,3,47,0
+mdb-3776,ATAF S.p.A. (Foggia),p23,Via Sbano 8,41.443667,15.566667,bus,5,34,35
+mdb-3776,ATAF S.p.A. (Foggia),p24,Via del Salice 3,41.412333,15.5245,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p25,Via del Salice 4,41.412333,15.5245,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p26,Via del Salice-Ang.daun. Coib.,41.413333,15.5295,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p27,Via del Salice-Fr. Daun. Coib.,41.413333,15.5295,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p28,Via del Salice-Mendolicchio,41.414833,15.5345,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p29,Via del Salice-Fr.mendolicchio,41.414833,15.534333,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p2a,Via del Salice-Civ. 117,41.415833,15.537167,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p2b,S.s.16-Dopo Staz. Esso,41.4215,15.527333,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p2c,S.s.16-Km. 681 700,41.423,15.537833,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p2d,S.s.16-Fr. Staz. Esso,41.421667,15.527833,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p2e,S.s.16-Staz. Agip,41.423333,15.541167,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p2f,Via Smaldone 4,41.444167,15.564167,bus,5,51,14
+mdb-3776,ATAF S.p.A. (Foggia),p2g,Via Imperiale-Fr.ist. da Vinci,41.443833,15.568333,bus,6,53,14
+mdb-3776,ATAF S.p.A. (Foggia),p2h,Via Scillitani 2,41.462167,15.556833,bus,4,51,8
+mdb-3776,ATAF S.p.A. (Foggia),p2i,Via Capitanata 1,41.4695,15.5375,bus,5,48,10
+mdb-3776,ATAF S.p.A. (Foggia),p2j,Via Capitanata 2,41.469333,15.537667,bus,5,48,10
+mdb-3776,ATAF S.p.A. (Foggia),p2k,Via Galilei 2,41.4695,15.5355,bus,4,31,10
+mdb-3776,ATAF S.p.A. (Foggia),p2l,Gandi - Ang. V. Miranda,41.442,15.554,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),p2m,B.go Tavernola,41.476167,15.682833,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p2n,Casa Cantoniera,41.455833,15.674,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p2o,Scalo Rignano,41.578667,15.489833,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),p2p,Borgo Segezia-Da Via Cast.,41.3755,15.4945,bus,1,10,0
+mdb-3776,ATAF S.p.A. (Foggia),p2q,Incrocio Ponte Spini -And.,41.575,15.549667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p2r,Villanova,41.658333,15.5885,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p2s,Strada Ordona-Maneggio,41.417167,15.593,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p2t,Via Camporeale-Ang. V. Telesf.,41.450167,15.531,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p2u,Via Camporeale-Fr. Ambassador,41.446,15.527167,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p2v,S.s.16-Euronics,41.423,15.536833,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p2w,Via Campor.-Ang. Telesf.(Rit.),41.450167,15.531167,bus,2,22,0
+mdb-3776,ATAF S.p.A. (Foggia),p2x,Via Camporeale-Ambassador,41.443333,15.525667,bus,2,22,0
+mdb-3776,ATAF S.p.A. (Foggia),p2y,V.le Aviatori-Mongolfiera,41.447333,15.5445,bus,2,26,0
+mdb-3776,ATAF S.p.A. (Foggia),p2z,V.le Aviatori-Fr.clin.s.franc.,41.443667,15.545,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p3,Via Altamura-Ang. Via Lucera,41.466333,15.529833,bus,2,39,0
+mdb-3776,ATAF S.p.A. (Foggia),p30,V.le Aviatori-Clinica S.franc.,41.443667,15.544833,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),p31,V.le Aviatori-Rist. Nando,41.439167,15.545,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p32,V.le Aviatori-Fr. Rist. Nando,41.438833,15.544833,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),p33,V.le Aviatori-Fr. G. Lisa,41.4345,15.5455,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p34,V.le degli Aviatori-Gino Lisa,41.434,15.5455,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),p35,V.le degli Aviatori-Di Lascia,41.428333,15.5465,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p36,V.le Aviatori-Fr. di Lascia,41.428333,15.546333,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),p37,Via Ascoli-Ang. Tangenziale,41.421333,15.547167,bus,3,22,5
+mdb-3776,ATAF S.p.A. (Foggia),p38,Via Ascoli-Ang.via del Salice,41.421167,15.547,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),p39,V.le Aviatori-Fr. Edilcasa,41.4255,15.547167,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p3a,V.le degli Aviatori-Edilcasa,41.425333,15.547,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),p3b,Via Ascoli-Ramundo,41.416667,15.547833,bus,3,36,0
+mdb-3776,ATAF S.p.A. (Foggia),p3c,Via Ascoli-Ang.pizzeria,41.416833,15.547667,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),p3d,Via Ascoli 21,41.415,15.5485,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p3e,Via Ascoli-Ang.contrada Jungo,41.414,15.548667,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),p3f,Via Ascoli 23,41.412333,15.549,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p3g,Via Cast.cio-Ang.casalang 00,41.448333,15.535833,bus,2,15,0
+mdb-3776,ATAF S.p.A. (Foggia),p3h,Via Cast.cio-Prima Incr.s.s.16,41.4195,15.522,bus,2,18,0
+mdb-3776,ATAF S.p.A. (Foggia),p3i,Via Castelluccio-Franzoni,41.4215,15.522833,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),p3j,Via Castelluccio-Piromania,41.418,15.521333,bus,2,18,0
+mdb-3776,ATAF S.p.A. (Foggia),p3k,Via Castelluccio-Fr. Piromania,41.418,15.521167,bus,3,19,5
+mdb-3776,ATAF S.p.A. (Foggia),p3l,Via Castelluccio 18,41.415833,15.5205,bus,2,18,0
+mdb-3776,ATAF S.p.A. (Foggia),p3m,Via Castelluccio 19,41.416,15.5205,bus,3,19,5
+mdb-3776,ATAF S.p.A. (Foggia),p3n,Via Cast.cio-Ang.v.salice 21,41.412167,15.519167,bus,3,19,5
+mdb-3776,ATAF S.p.A. (Foggia),p3o,Via D Addedda 5,41.4445,15.5555,bus,2,4,26
+mdb-3776,ATAF S.p.A. (Foggia),p3p,Via D Addedda 6,41.4425,15.556,bus,5,79,0
+mdb-3776,ATAF S.p.A. (Foggia),p3q,Via D Addedda 8,41.442,15.556333,bus,5,79,0
+mdb-3776,ATAF S.p.A. (Foggia),p3r,Via Fante D Italia And/ Iperc,41.448167,15.541667,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p3s,Viale Giotto 41,41.465,15.532,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),p3t,Viale Giotto Lato Sx 54,41.464,15.536,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),p3u,Via Gramsci 5,41.450833,15.564333,bus,2,25,0
+mdb-3776,ATAF S.p.A. (Foggia),p3v,Via Gramsci 6,41.4495,15.5665,bus,2,24,0
+mdb-3776,ATAF S.p.A. (Foggia),p3w,Via Gramsci 8,41.450833,15.564333,bus,2,24,0
+mdb-3776,ATAF S.p.A. (Foggia),p3x,Via Grecia,41.444833,15.56,bus,1,22,0
+mdb-3776,ATAF S.p.A. (Foggia),p3y,Via Imperiale-Ang.v.le Kennedy,41.442333,15.570333,bus,3,56,0
+mdb-3776,ATAF S.p.A. (Foggia),p3z,Viale Kennedy 10,41.441,15.568833,bus,4,42,0
+mdb-3776,ATAF S.p.A. (Foggia),p4,Via Napoli-Ang. Via Fani,41.457167,15.5305,bus,15,151,52
+mdb-3776,ATAF S.p.A. (Foggia),p40,Via Mons. Lenotti 5,41.440667,15.558333,bus,4,71,0
+mdb-3776,ATAF S.p.A. (Foggia),p41,Via Lucera-Fr. Staz. Agip,41.467833,15.525167,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),p42,Via Lucera-Foggia Uno,41.466667,15.530667,bus,7,72,25
+mdb-3776,ATAF S.p.A. (Foggia),p43,Via Telesforo-Dopo Sede Provin,41.451,15.535,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),p44,Mt. 135-Succ. Ss7302,41.471333,15.631167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p45,Mt. 880-Succ. Ss7304,41.473333,15.641333,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p46,Mt.1858-Succ. Ss7306,41.4755,15.663,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p47,Via Cast.cio-Ang.v.salice 20,41.412167,15.519333,bus,2,18,0
+mdb-3776,ATAF S.p.A. (Foggia),p48,Mt. 652-Succ. Ss7308,41.475667,15.670833,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p49,Mt. 383-Succ. Ss7310,41.475667,15.675333,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4a,Mt. 372-Succ. Ss7312,41.476,15.679667,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4b,Mt. 346-Succ. Tavern,41.473333,15.681667,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4c,Mt. 974-Succ. Tave02,41.465,15.678,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4d,Mt. 657-Succ. Tave04,41.459333,15.6755,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4e,Mt. 618-Succ. Canto1,41.4505,15.671667,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4f,Mt. 665-Succ. Tave08,41.444833,15.669167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4g,Mt. 661-Succ. Tave10,41.439167,15.667167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4h,Mt. 349-Succ. Tave12,41.436167,15.666167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4i,Mt. 752-Succ. Tave14,41.429667,15.663333,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p4j,Via Cast.cio-Dopo Incr. S.s.16,41.4195,15.521667,bus,3,19,5
+mdb-3776,ATAF S.p.A. (Foggia),p4k,Via Castelluccio-Fr. Franzoni,41.422167,15.523,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p4l,V.le Fortore-Fr. M.c.t.c.,41.458167,15.564167,bus,4,51,0
+mdb-3776,ATAF S.p.A. (Foggia),p4m,Via Gioberti-Stadio,41.455833,15.541167,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),p4n,Via Guglielmi,41.459167,15.557667,bus,1,16,0
+mdb-3776,ATAF S.p.A. (Foggia),p4o,S.s.16 -Dopo Superstr. Candela,41.426333,15.5635,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p4p,S.s. 16 -Staz. Serv. Ap,41.427833,15.575333,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p4q,S.s. 16 -Pasqualicchio,41.426167,15.606,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p4r,S.s. 16 -Conca D Oro,41.416667,15.6215,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p4s,S.s. 16 -Fr. Marmoteck,41.414667,15.6255,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p4t,S.s. 16 -Prima di Barilla,41.413167,15.628167,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p4u,S.s. 16 -Fr. Gercap,41.410167,15.633833,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p4v,S.s. 16 -Fr. Fil Daunia,41.408667,15.636833,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p4w,Bivio Montecalvello,41.345333,15.445667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p4x,Montecalvello-Incrocio 3,41.345333,15.4455,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p4y,Montecalvello-Pod. 740,41.342667,15.440167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p4z,Montecalvello-Fr. Pod. 740,41.342667,15.440167,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5,C.so del Mezzogiorno-Fiera,41.451667,15.566,bus,2,35,0
+mdb-3776,ATAF S.p.A. (Foggia),p50,Montecalvello6,41.340333,15.435667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p51,Montecalvello-7,41.3405,15.435833,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p52,Montecalvello8,41.338167,15.431167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p53,Montecalvello-9,41.338333,15.431333,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p54,Montecalvello-Incrocio 10,41.336833,15.4285,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p55,Montecalvello-Incrocio 11,41.336833,15.4285,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p56,Montecalvello-Pod. 766,41.336167,15.431833,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p57,Montecalvello-Fr. Pod. 766,41.336333,15.431667,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p58,Montecalvello-Fr. Lucia,41.3385,15.452667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p59,Montecalvello-Lucia,41.3385,15.4525,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5a,Montecalvello-16,41.339667,15.457167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5b,Montecalvello-17,41.339667,15.457167,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5c,Montecalvello-Fr. Pod. 780,41.342167,15.466833,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5d,Montecalvello-Pod. 780,41.342167,15.466833,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5e,Montecalvello-20,41.343333,15.471333,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5f,Montecalvello-21,41.343333,15.471333,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5g,Montecalvello-Fr. Pod. 783,41.343833,15.473667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5h,Montecalvello-Pod. 783,41.344,15.473667,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5i,Montecalvello-Fr. Pod. 787,41.345333,15.479333,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5j,Montecalvello-Pod. 787,41.345333,15.479333,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5k,Montecalvello-Pod. 789,41.346833,15.484667,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5l,Montecalvello-Fr. Pod. 791,41.3475,15.4875,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5m,Montecalvello-Pod. 791,41.3475,15.4875,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5n,Montecalvello-Incr.fr. Fontana,41.348833,15.493167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5o,Montecalvello-Incrocio Fontana,41.348833,15.493167,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5p,Via Camporeale-Fr.mirage Vill.,41.443333,15.525667,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p5q,Via Camporeale-Mirage Village,41.4345,15.519833,bus,2,22,0
+mdb-3776,ATAF S.p.A. (Foggia),p5r,Via Camporeale-Fr. Zulli,41.425167,15.514,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p5s,Via Camporeale-Zulli,41.425333,15.514,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p5t,Via Castelluccio-23,41.4065,15.517167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5u,Via Castelluccio-27,41.404333,15.516167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5v,Via Castelluccio-26,41.406333,15.517,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5w,Via Castelluccio-Pod. 73,41.401833,15.515333,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5x,Via Castelluccio-28,41.404,15.516167,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p5y,Via Castelluccio-31,41.394,15.5125,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p5z,Via Castelluccio-32,41.393833,15.5125,bus,2,12,0
+mdb-3776,ATAF S.p.A. (Foggia),p6,S.pio X 2,41.452167,15.5605,bus,4,56,0
+mdb-3776,ATAF S.p.A. (Foggia),p60,Via Castelluccio-33,41.389333,15.510833,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p61,Via Castelluccio-34,41.389167,15.510667,bus,2,12,0
+mdb-3776,ATAF S.p.A. (Foggia),p62,Via Castelluccio-35,41.3865,15.509667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p63,Via Castelluccio-36,41.386,15.5095,bus,2,12,0
+mdb-3776,ATAF S.p.A. (Foggia),p64,Montecalvello-Fr. Pod. 789,41.346833,15.484667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p65,Via Castelluccio-Fr. Pod. 644,41.378167,15.5065,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p66,Via Castelluccio-Pod. 644,41.378167,15.5065,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p67,Via Castelluccio-39,41.375,15.505,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p68,Via Castelluccio-40,41.375,15.505167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p69,Via Castelluccio-Fr. Pod. 647,41.366833,15.5015,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p6a,Via Castelluccio-Pod. 647,41.366833,15.5015,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p6b,Via Castelluccio-Pod. 797,41.363667,15.5,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p6c,Via Castelluccio-Fr. Pod. 797,41.3635,15.500167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p6d,Via Castelluccio-45,41.360667,15.498833,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p6e,Via Castelluccio-46,41.3605,15.498833,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p6f,Via Castelluccio-47,41.358167,15.497667,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p6g,Via Castelluccio-48,41.358167,15.497833,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p6h,Via Castelluccio-Pod. 793,41.354,15.495833,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p6i,Via Castelluccio-Fr. Pod. 793,41.354,15.496,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),p6j,Via Castelluccio-Fr. Pod. 73,41.401833,15.515667,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),p6k,Str. Cervaro-Dopo Pass. A Liv.,41.403167,15.591667,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p6l,Borgo Cervaro,41.396,15.5925,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p6m,Strada Cervaro-Piscitelli,41.39,15.583333,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p6n,Strada Cervaro-Incr.via Ascoli,41.365333,15.554333,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p6o,Strada Cervaro-Posta Conca,41.3605,15.529833,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p6p,Strada Cervaro-Corvino,41.377833,15.515667,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),p6q,S.s. 16 -Tra Fildau/Frig,41.407,15.640167,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p6r,S.s. 16 -Civ. 284,41.406,15.642167,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p6s,S.s. 16 -Fr. Lecablock,41.4045,15.645,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p6t,S.s. 16 -Fr. Staz. Serv.,41.3975,15.656333,bus,1,15,10
+mdb-3776,ATAF S.p.A. (Foggia),p6u,B.go Incor.- Fr. Bar,41.391333,15.6615,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p6v,S.s. 16 -Cantina Soc.,41.4255,15.607,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p6w,Incr. Case Popol,41.388667,15.657833,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p6x,S.s. 16 -Fonderia,41.420333,15.615167,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p6y,Da Denomin,41.386,15.654167,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p6z,S.s. 16 -Marmoteck,41.414667,15.625667,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p7,C.so Roma-Mexico,41.457667,15.552,bus,11,91,35
+mdb-3776,ATAF S.p.A. (Foggia),p70,Assicurat,41.384833,15.652333,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p71,S.s. 16 -Tizzano,41.412667,15.6295,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p72,S.s. 16 -Fildaunia,41.408,15.6385,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p73,Mt. 364-Succ. Trin10,41.421833,15.699333,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p74,Mt. 588-Succ. Trin12,41.421,15.706167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p75,Mt. 374-Succ. Mezzab,41.421,15.706167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p76,Mt. 580-Succ. Trin16,41.421833,15.6995,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p77,Mt. 380-Succ. Trin18,41.422333,15.695,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p78,Mt. 628-Succ. Trin20,41.423167,15.687667,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p79,Mt. 267-Succ. Trin22,41.423667,15.6845,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p7a,Mt. 419-Succ. Trin24,41.424167,15.679667,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p7b,Mt. 288-Succ. Trin26,41.424667,15.676167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p7c,Mt.1253-Succ. Trin28,41.429167,15.663333,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p7d,Mt.1615-Succ. Trin30,41.436,15.646333,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p7e,Mt.1962-Succ. Trin32,41.441333,15.624167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p7f,Mt. 408-Succ. Trin34,41.4425,15.6195,bus,3,35,8
+mdb-3776,ATAF S.p.A. (Foggia),p7g,Mt.1918-Succ. Trin36,41.447167,15.597667,bus,5,61,18
+mdb-3776,ATAF S.p.A. (Foggia),p7h,Mt. 691-Succ. Trin38,41.4505,15.591,bus,5,61,18
+mdb-3776,ATAF S.p.A. (Foggia),p7i,Mt. 691-Succ. Trin40,41.4505,15.591,bus,5,61,18
+mdb-3776,ATAF S.p.A. (Foggia),p7j,Mt. 305-Succ. Trin42,41.4565,15.581667,bus,5,61,18
+mdb-3776,ATAF S.p.A. (Foggia),p7k,Mt. 216-Succ. Trin44,41.457333,15.579333,bus,5,61,18
+mdb-3776,ATAF S.p.A. (Foggia),p7l,Mt. 543-Succ. Trin46,41.460167,15.574,bus,5,61,18
+mdb-3776,ATAF S.p.A. (Foggia),p7m,Mt. 230-Succ. Trin48,41.461333,15.571667,bus,5,61,18
+mdb-3776,ATAF S.p.A. (Foggia),p7n,S.s. 16 -Frigodaunia,41.406333,15.641667,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p7o,S.s. 16 -Staz. Serv.,41.396333,15.658,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p7p,B.go Incor.-Bar,41.391333,15.6615,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p7q,Fr. Incr. Case Popol,41.388667,15.657833,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),p7r,Via Gioberti-Bar Luisini,41.453167,15.539167,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),p7s,Via Gioberti -Fr. Bar Luisini,41.453167,15.539167,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p7t,Via Gioberti-Fr. Superm. Md,41.451667,15.537833,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),p7u,Via Gioberti-Case Popolari,41.451,15.5375,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p7v,Via S.pellico-Ang. V.salvemini,41.4545,15.535833,bus,5,47,29
+mdb-3776,ATAF S.p.A. (Foggia),p7w,Via S. Pellico-Ang. Via Biondi,41.454833,15.535833,bus,3,39,0
+mdb-3776,ATAF S.p.A. (Foggia),p7x,Via S. Pellico-Civico 57,41.452833,15.534167,bus,6,61,29
+mdb-3776,ATAF S.p.A. (Foggia),p7y,Via S. Pellico-Ang.via Telesf.,41.453,15.534,bus,3,39,0
+mdb-3776,ATAF S.p.A. (Foggia),p7z,Via Telesforo-Fr. Sede Provin.,41.4535,15.531333,bus,6,76,0
+mdb-3776,ATAF S.p.A. (Foggia),p8,C.so Roma-Fr. Mexico,41.458,15.552167,bus,10,101,31
+mdb-3776,ATAF S.p.A. (Foggia),p80,Via Telesforo-Sede Provincia,41.453333,15.531167,bus,9,81,34
+mdb-3776,ATAF S.p.A. (Foggia),p81,Via Telesforo-Ang. Via Napoli,41.455167,15.529333,bus,6,76,0
+mdb-3776,ATAF S.p.A. (Foggia),p82,Via Telesforo-Notarangelo,41.455333,15.529,bus,9,81,34
+mdb-3776,ATAF S.p.A. (Foggia),p83,Via Salvemini 1,41.454333,15.537833,bus,4,35,25
+mdb-3776,ATAF S.p.A. (Foggia),p84,Via Salvemini 2,41.4545,15.537667,bus,2,31,0
+mdb-3776,ATAF S.p.A. (Foggia),p85,Via Natola 1,41.450333,15.542,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),p86,Via Natola 2,41.450167,15.539333,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),p87,Via Natola 3,41.451167,15.535,bus,4,45,0
+mdb-3776,ATAF S.p.A. (Foggia),p88,Via Imperiale-Ang. V.le Ofanto,41.449833,15.5615,bus,5,62,14
+mdb-3776,ATAF S.p.A. (Foggia),p89,Via Imperiale 1,41.45,15.561167,bus,5,37,35
+mdb-3776,ATAF S.p.A. (Foggia),p8a,Via Imperiale 3,41.447833,15.564,bus,5,37,35
+mdb-3776,ATAF S.p.A. (Foggia),p8b,Via Imperiale-Farmacia,41.447667,15.564333,bus,5,62,14
+mdb-3776,ATAF S.p.A. (Foggia),p8c,Via Imperiale 5,41.445,15.566667,bus,6,57,35
+mdb-3776,ATAF S.p.A. (Foggia),p8d,Via Imperiale-Ang.via Smaldone,41.445667,15.566,bus,5,62,14
+mdb-3776,ATAF S.p.A. (Foggia),p8e,Via Casermette-Sudinvest,41.4765,15.557333,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),p8f,Via Casermette-Carcere,41.475,15.561,bus,3,18,22
+mdb-3776,ATAF S.p.A. (Foggia),p8g,Via Casermette-Caserma,41.472167,15.564667,bus,3,18,22
+mdb-3776,ATAF S.p.A. (Foggia),p8h,Via Manfredonia-Cimitero,41.469833,15.549,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p8i,Via Manfredonia-Fr. Cimitero,41.470167,15.5495,bus,4,23,25
+mdb-3776,ATAF S.p.A. (Foggia),p8j,Via Manfredonia-Ist. Zooprof.,41.473333,15.552333,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),p8k,Via Manfredonia-Mattatoio,41.475333,15.554,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),p8l,V.le Fortore-Ex Scivar,41.469833,15.552167,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p8m,Via Trinitapoli 2,41.461167,15.572,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),p8n,Mt.1330-Succ. Tave16,41.4245,15.676167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p8o,Via Trinitapoli 3,41.460167,15.573833,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),p8p,V.le Leone Xiii-Domus,41.463167,15.568833,bus,5,53,25
+mdb-3776,ATAF S.p.A. (Foggia),p8q,V.le Leone Xiii-Staz. Agip,41.463167,15.5695,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),p8r,V.le Leone Xiii-Bar,41.4635,15.573667,bus,5,53,25
+mdb-3776,ATAF S.p.A. (Foggia),p8s,V.le Leone Xiii-Fr. Bar,41.463333,15.572333,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),p8t,V.le Leone Xiii-Rione Diaz,41.463667,15.576,bus,5,69,25
+mdb-3776,ATAF S.p.A. (Foggia),p8u,V.le Leone Xiii-Fr. Rione Diaz,41.4635,15.576,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),p8v,V.le Leone Xiii-Parcheggio,41.464,15.581333,bus,5,53,25
+mdb-3776,ATAF S.p.A. (Foggia),p8w,V.le Leone Xiii-Fr. Cartiera,41.463833,15.579333,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),p8x,V.le Leone Xiii 9,41.464,15.584167,bus,5,53,25
+mdb-3776,ATAF S.p.A. (Foggia),p8y,Via di Salpi 2,41.465833,15.563167,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),p8z,Via M. Bisceglia 3,41.466167,15.564833,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),p9,C.so Roma-Zuretti,41.455167,15.549833,bus,6,53,5
+mdb-3776,ATAF S.p.A. (Foggia),p90,Via M. Bisceglia 4,41.466167,15.564667,bus,5,51,25
+mdb-3776,ATAF S.p.A. (Foggia),p91,Via Lofferdo 5,41.466667,15.5665,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),p92,Via Lofferdo 6,41.4665,15.566333,bus,5,50,25
+mdb-3776,ATAF S.p.A. (Foggia),p93,Via De Miro D Ajeta 7,41.466,15.568167,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),p94,Via De Miro D Ajeta 8,41.465833,15.568333,bus,5,50,25
+mdb-3776,ATAF S.p.A. (Foggia),p95,Via Sen. Pepe 9,41.4645,15.569167,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),p96,Via Sen. Pepe 10,41.464333,15.569,bus,5,50,25
+mdb-3776,ATAF S.p.A. (Foggia),p97,Via S.a. dei Liguori N. 18,41.470333,15.541167,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p98,V.le Fortore-Fr. Officine F.s.,41.46,15.564167,bus,4,51,0
+mdb-3776,ATAF S.p.A. (Foggia),p99,V.le Fortore-M.c.t.c.,41.458333,15.564333,bus,3,36,0
+mdb-3776,ATAF S.p.A. (Foggia),p9a,V.le Leone Xiii-Fr. Farmacia,41.462833,15.5665,bus,6,77,18
+mdb-3776,ATAF S.p.A. (Foggia),p9b,V.le Leone Xiii-Conad,41.463,15.566333,bus,9,95,43
+mdb-3776,ATAF S.p.A. (Foggia),p9c,Via S. Lazzaro 1,41.465833,15.5455,bus,5,23,25
+mdb-3776,ATAF S.p.A. (Foggia),p9d,Via S. Lazzaro 2,41.466167,15.545667,bus,2,14,0
+mdb-3776,ATAF S.p.A. (Foggia),p9e,Via Montegrappa,41.463333,15.557,bus,7,63,43
+mdb-3776,ATAF S.p.A. (Foggia),p9f,Via Monte Sabotino,41.463167,15.554833,bus,34,342,114
+mdb-3776,ATAF S.p.A. (Foggia),p9g,Capolinea Ferrovia,41.4655,15.554333,bus,40,839,314
+mdb-3776,ATAF S.p.A. (Foggia),p9h,Piazza Cavour,41.462,15.552667,bus,19,176,83
+mdb-3776,ATAF S.p.A. (Foggia),p9i,Piazza Cavour-Upim,41.4615,15.552667,bus,29,338,90
+mdb-3776,ATAF S.p.A. (Foggia),p9j,P.le Italia - Monum. Caduti,41.46,15.5535,bus,27,266,84
+mdb-3776,ATAF S.p.A. (Foggia),p9k,P.le Italia -Fr. Monum. Caduti,41.46,15.553333,bus,26,282,80
+mdb-3776,ATAF S.p.A. (Foggia),p9l,Via Torelli,41.4635,15.551167,bus,30,296,102
+mdb-3776,ATAF S.p.A. (Foggia),p9m,Via della Repubblica-Fr. Banca,41.463833,15.548667,bus,13,128,60
+mdb-3776,ATAF S.p.A. (Foggia),p9n,Via Imperiale 7,41.443833,15.568333,bus,6,57,35
+mdb-3776,ATAF S.p.A. (Foggia),p9o,Via Sbano 1,41.449,15.560333,bus,6,75,14
+mdb-3776,ATAF S.p.A. (Foggia),p9p,Via Sbano 2,41.449167,15.560333,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),p9q,Via Sbano 3,41.448,15.561667,bus,6,75,14
+mdb-3776,ATAF S.p.A. (Foggia),p9r,Via Sbano 4,41.447667,15.561833,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),p9s,Via Sbano 5,41.446,15.563833,bus,6,75,14
+mdb-3776,ATAF S.p.A. (Foggia),p9t,Via Sbano 6,41.445833,15.564167,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),p9u,Via Rovelli-Omnibus,41.461833,15.5245,bus,6,70,25
+mdb-3776,ATAF S.p.A. (Foggia),p9v,Mt. 293-Succ. Trin02,41.424167,15.679667,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),p9w,Via Smaldone-Ang. V. Imperiale,41.445667,15.566833,bus,3,47,0
+mdb-3776,ATAF S.p.A. (Foggia),p9x,Via Smaldone 2,41.446333,15.567167,bus,2,42,0
+mdb-3776,ATAF S.p.A. (Foggia),p9y,Via Alfieri 2,41.44,15.569167,bus,4,47,14
+mdb-3776,ATAF S.p.A. (Foggia),p9z,Via Alfieri 4,41.4425,15.572167,bus,4,47,14
+mdb-3776,ATAF S.p.A. (Foggia),pa,C.so Roma-Bar Dream,41.456833,15.551167,bus,10,101,31
+mdb-3776,ATAF S.p.A. (Foggia),pa0,Via Alfieri 3,41.442667,15.572167,bus,7,76,35
+mdb-3776,ATAF S.p.A. (Foggia),pa1,Capolinea Cep,41.4425,15.570667,bus,8,126,45
+mdb-3776,ATAF S.p.A. (Foggia),pa2,Capolinea Cep 4,41.4425,15.570833,bus,6,114,28
+mdb-3776,ATAF S.p.A. (Foggia),pa3,Viale Kennedy 5,41.444,15.572667,bus,8,89,35
+mdb-3776,ATAF S.p.A. (Foggia),pa4,Viale Kennedy 6,41.444,15.5725,bus,6,71,14
+mdb-3776,ATAF S.p.A. (Foggia),pa5,Via Castellino 1,41.442,15.567167,bus,3,30,10
+mdb-3776,ATAF S.p.A. (Foggia),pa6,Via Castellino 2,41.441833,15.567333,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pa7,Via della Repub.-Fr.museo Civ.,41.465667,15.544667,bus,9,105,35
+mdb-3776,ATAF S.p.A. (Foggia),pa8,Via della Repub.-Museo Civico,41.465667,15.544667,bus,9,78,35
+mdb-3776,ATAF S.p.A. (Foggia),pa9,Piazza S. Eligio,41.466333,15.541833,bus,9,105,35
+mdb-3776,ATAF S.p.A. (Foggia),paa,Via S. Eligio-Fr. Total,41.466,15.542667,bus,9,78,35
+mdb-3776,ATAF S.p.A. (Foggia),pab,Corso Cairoli,41.461667,15.5485,bus,18,188,43
+mdb-3776,ATAF S.p.A. (Foggia),pac,Via San Severo 2,41.468667,15.54,bus,4,45,0
+mdb-3776,ATAF S.p.A. (Foggia),pad,Via San Severo 1,41.468833,15.54,bus,7,75,35
+mdb-3776,ATAF S.p.A. (Foggia),pae,Via S. Severo-Euronics,41.474333,15.535833,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),paf,Via S. Severo-Fr. Euronics,41.474167,15.535833,bus,4,38,0
+mdb-3776,ATAF S.p.A. (Foggia),pag,Viale Candelaro 1,41.468667,15.537333,bus,9,91,35
+mdb-3776,ATAF S.p.A. (Foggia),pah,Viale Candelaro 2,41.468333,15.537,bus,5,70,0
+mdb-3776,ATAF S.p.A. (Foggia),pai,V.le Candelaro-Ang. Via Lucera,41.467167,15.535667,bus,9,91,35
+mdb-3776,ATAF S.p.A. (Foggia),paj,Vle Candelaro (Ang. V. Lucera),41.466667,15.535167,bus,5,70,0
+mdb-3776,ATAF S.p.A. (Foggia),pak,Capolinea Candelaro,41.470333,15.5345,bus,5,78,11
+mdb-3776,ATAF S.p.A. (Foggia),pal,Via Lucera-Ang. Via S. Antonio,41.465,15.539333,bus,4,57,0
+mdb-3776,ATAF S.p.A. (Foggia),pam,Via Lucera-Ang. Via Fuiani,41.465,15.5395,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),pan,Via Lucera-Ang. V.le Candelaro,41.465667,15.536333,bus,4,57,0
+mdb-3776,ATAF S.p.A. (Foggia),pao,Via Lucera-Ang. Via Marchesi,41.4655,15.536667,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),pap,Via Lucera-Sacro Cuore,41.466333,15.533,bus,7,71,25
+mdb-3776,ATAF S.p.A. (Foggia),paq,Via Lucera-Ang. Via Altamura,41.466833,15.530667,bus,6,34,25
+mdb-3776,ATAF S.p.A. (Foggia),par,Via Lucera-Fr. Osp. Psichiatr.,41.4675,15.527167,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),pas,Via Lucera-Osp. Psichiatrico,41.4675,15.526833,bus,5,32,25
+mdb-3776,ATAF S.p.A. (Foggia),pat,Via Lucera-Orto Mucelli,41.468833,15.520833,bus,6,34,25
+mdb-3776,ATAF S.p.A. (Foggia),pau,Via Altamura-Fr. Scuola,41.464833,15.529833,bus,7,72,25
+mdb-3776,ATAF S.p.A. (Foggia),pav,Via Altamura-Ang. Via La Torre,41.464833,15.5295,bus,2,39,0
+mdb-3776,ATAF S.p.A. (Foggia),paw,Viale Giotto 2,41.462833,15.538167,bus,4,46,0
+mdb-3776,ATAF S.p.A. (Foggia),pax,Viale Giotto 51,41.466667,15.5305,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),pay,Via Rovelli-Ang. Via Altamura,41.463333,15.528,bus,4,43,25
+mdb-3776,ATAF S.p.A. (Foggia),paz,Via Rovelli-Ang. Via La Malfa,41.4635,15.528333,bus,7,74,25
+mdb-3776,ATAF S.p.A. (Foggia),pb,C.so Roma-Ang. V.le Ofanto,41.453667,15.548667,bus,6,53,5
+mdb-3776,ATAF S.p.A. (Foggia),pb0,Via Rovelli 3,41.462833,15.526667,bus,6,70,25
+mdb-3776,ATAF S.p.A. (Foggia),pb1,Via Rovelli-Ang. Via Nadi,41.462667,15.526667,bus,7,74,25
+mdb-3776,ATAF S.p.A. (Foggia),pb2,Via C. Baffi-Fr. Palestra,41.460667,15.530833,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),pb3,Via Fuiani 1,41.461667,15.539833,bus,3,27,0
+mdb-3776,ATAF S.p.A. (Foggia),pb4,Via Fuiani 2,41.462,15.5395,bus,4,46,0
+mdb-3776,ATAF S.p.A. (Foggia),pb5,Via Vittime Civili-Fr. Tamoil,41.460333,15.538,bus,15,159,43
+mdb-3776,ATAF S.p.A. (Foggia),pb6,Via Vittime Civili-Tamoil,41.460333,15.537833,bus,14,146,47
+mdb-3776,ATAF S.p.A. (Foggia),pb7,Via Vitt.civili-Fr. Villa Igea,41.459333,15.535833,bus,15,159,43
+mdb-3776,ATAF S.p.A. (Foggia),pb8,Via Vittime Civili-Villa Igea,41.459333,15.5355,bus,14,146,47
+mdb-3776,ATAF S.p.A. (Foggia),pb9,Via Napoli-Ang. Via B. Croce,41.458167,15.533167,bus,12,142,18
+mdb-3776,ATAF S.p.A. (Foggia),pba,Via Napoli-San Salvatore,41.458333,15.533167,bus,15,151,52
+mdb-3776,ATAF S.p.A. (Foggia),pbb,Via Napoli-Universita,41.457167,15.531,bus,12,142,18
+mdb-3776,ATAF S.p.A. (Foggia),pbc,Via Mart. V.fani-Ang.v.rovelli,41.461167,15.525167,bus,7,74,25
+mdb-3776,ATAF S.p.A. (Foggia),pbd,Via Mart. di Via Fani-Longo,41.459833,15.525333,bus,7,71,25
+mdb-3776,ATAF S.p.A. (Foggia),pbe,Via Mart. Via Fani-Ang. Asilo,41.458667,15.527,bus,7,74,25
+mdb-3776,ATAF S.p.A. (Foggia),pbf,Via Mart. Via Fani-Ang. Oo.rr.,41.458,15.526667,bus,7,71,25
+mdb-3776,ATAF S.p.A. (Foggia),pbg,Via Mart. V.fani-Ang.v. Napoli,41.457167,15.528333,bus,12,150,14
+mdb-3776,ATAF S.p.A. (Foggia),pbh,Via Mart.via Fani-Liceo Volta,41.456667,15.527667,bus,12,146,14
+mdb-3776,ATAF S.p.A. (Foggia),pbi,Capolinea Oo.rr.,41.456667,15.523333,bus,14,190,39
+mdb-3776,ATAF S.p.A. (Foggia),pbj,V.le Pinto-Ang. Via Fani,41.457167,15.5255,bus,14,161,39
+mdb-3776,ATAF S.p.A. (Foggia),pbk,Via Scillitani 1,41.462167,15.553333,bus,38,393,122
+mdb-3776,ATAF S.p.A. (Foggia),pbl,Via Nadi-Cristallo,41.4605,15.529,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),pbm,Ingresso Cimitero,41.472667,15.549,bus,1,0,0
+mdb-3776,ATAF S.p.A. (Foggia),pbn,Piazza Giordano,41.461833,15.549167,bus,17,173,47
+mdb-3776,ATAF S.p.A. (Foggia),pbo,Via Galliani-Sala Rosa,41.461333,15.553667,bus,3,49,0
+mdb-3776,ATAF S.p.A. (Foggia),pbp,Via Galliani- Fronte Scuola,41.461167,15.557,bus,3,49,0
+mdb-3776,ATAF S.p.A. (Foggia),pbq,Corso Giannone 1,41.459833,15.550833,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pbr,Corso Giannone 2,41.457167,15.548667,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pbs,Via Caggese (Ippodromo),41.459,15.557,bus,3,49,0
+mdb-3776,ATAF S.p.A. (Foggia),pbt,Viale Mazzini 1,41.456667,15.546167,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pbu,C.so del Mezzogiorno-Onpi,41.449833,15.569,bus,2,35,0
+mdb-3776,ATAF S.p.A. (Foggia),pbv,Corso del Mezzogiorno 2,41.449333,15.569333,bus,2,42,0
+mdb-3776,ATAF S.p.A. (Foggia),pbw,Corso del Mezzogiorno 4,41.4515,15.566167,bus,2,42,0
+mdb-3776,ATAF S.p.A. (Foggia),pbx,Via Bari 1,41.458333,15.5545,bus,16,175,49
+mdb-3776,ATAF S.p.A. (Foggia),pby,Via Bari 2,41.458,15.554833,bus,16,181,49
+mdb-3776,ATAF S.p.A. (Foggia),pbz,V.le di Vittorio-Museo,41.4565,15.558333,bus,16,175,49
+mdb-3776,ATAF S.p.A. (Foggia),pc,C.so Roma-Despar,41.454167,15.549,bus,6,67,5
+mdb-3776,ATAF S.p.A. (Foggia),pc0,V. di Vittorio-Ang. V.le Mich.,41.456667,15.5575,bus,16,181,49
+mdb-3776,ATAF S.p.A. (Foggia),pc1,V. di Vittorio-Banca del Monte,41.455667,15.559667,bus,15,164,49
+mdb-3776,ATAF S.p.A. (Foggia),pc2,V.le di Vittorio-Atzori,41.453833,15.562667,bus,13,154,24
+mdb-3776,ATAF S.p.A. (Foggia),pc3,V.le di Vittorio-Enel,41.453667,15.562833,bus,15,164,49
+mdb-3776,ATAF S.p.A. (Foggia),pc4,Viale Ofanto 1,41.451,15.561333,bus,8,92,24
+mdb-3776,ATAF S.p.A. (Foggia),pc5,Viale Ofanto 2,41.451167,15.5615,bus,10,95,49
+mdb-3776,ATAF S.p.A. (Foggia),pc6,V.le Ofanto-Ang. Via Fini,41.450833,15.555667,bus,7,29,26
+mdb-3776,ATAF S.p.A. (Foggia),pc7,Viale Ofanto 4,41.450833,15.556,bus,6,45,0
+mdb-3776,ATAF S.p.A. (Foggia),pc8,V. Ofanto-Ang.via Ord. Lavello,41.452667,15.5495,bus,3,38,4
+mdb-3776,ATAF S.p.A. (Foggia),pc9,V.le Ofanto-Fr. Staz. Esso,41.451833,15.552333,bus,3,54,0
+mdb-3776,ATAF S.p.A. (Foggia),pca,V.le Ofanto-Fr. Ual,41.453833,15.546333,bus,9,91,9
+mdb-3776,ATAF S.p.A. (Foggia),pcb,V.le Ofanto-Ang. Corso Roma,41.452833,15.549,bus,3,54,0
+mdb-3776,ATAF S.p.A. (Foggia),pcc,V.le Ofanto-Stadio,41.455333,15.543333,bus,8,93,4
+mdb-3776,ATAF S.p.A. (Foggia),pcd,V.le Ofanto-Ual,41.454167,15.546167,bus,7,91,5
+mdb-3776,ATAF S.p.A. (Foggia),pce,V. Ofanto-Ang. Via V.zo Cuoco,41.4565,15.540333,bus,7,76,4
+mdb-3776,ATAF S.p.A. (Foggia),pcf,V.le Ofanto-Fr. Stadio,41.4555,15.543333,bus,10,111,30
+mdb-3776,ATAF S.p.A. (Foggia),pcg,V.le Ofanto-Fr. Stelluto,41.457667,15.537667,bus,4,47,0
+mdb-3776,ATAF S.p.A. (Foggia),pch,V. Ofanto-Fr. Via Confalonieri,41.456667,15.540333,bus,9,94,30
+mdb-3776,ATAF S.p.A. (Foggia),pci,V.le Ofanto-Stelluto,41.457667,15.537667,bus,7,69,30
+mdb-3776,ATAF S.p.A. (Foggia),pcj,S.pio X 1,41.451333,15.56,bus,6,60,25
+mdb-3776,ATAF S.p.A. (Foggia),pck,Via Capitanata 3,41.471167,15.536333,bus,3,30,10
+mdb-3776,ATAF S.p.A. (Foggia),pcl,Via Castelluccio-(Salvato),41.446333,15.534833,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pcm,Via Castelluccio 4,41.443667,15.533333,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pcn,Mt. 543-Succ. Diaz24,41.471167,15.6295,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),pco,Strada Ordona-Fr. Oleificio,41.397,15.601667,bus,1,7,0
+mdb-3776,ATAF S.p.A. (Foggia),pcp,Stabilimento Sofim,41.4285,15.646,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),pcq,Stabilimento Alenia,41.422,15.654667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),pcr,Via Smaldone-Istituto,41.444333,15.564667,bus,4,74,0
+mdb-3776,ATAF S.p.A. (Foggia),pcs,Via del Salice-Fr. Civ. 117,41.416,15.537333,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pct,Via del Salice-Fr. Vill. Fior.,41.417,15.540333,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pcu,Via del Salice-Villa Fiorina,41.417,15.54,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pcv,Via del Salice-Ang. Via Ascoli,41.419167,15.5465,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pcw,Via del Salice_ang. Via Ascoli,41.419167,15.546167,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pcx,Via Gioberti-Suore,41.454333,15.539833,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pcy,Via Gioberti-Fr. Suore,41.454333,15.54,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pcz,Via Gioberti-Fr. Stadio,41.455667,15.541,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pd,Prol. C.so Roma-Ang. L. Sturzo,41.452667,15.547667,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pd0,Via Parini 1,41.440333,15.5685,bus,9,90,35
+mdb-3776,ATAF S.p.A. (Foggia),pd1,Via M.lenotti-Fr. Ist. Marconi,41.4415,15.560833,bus,4,71,0
+mdb-3776,ATAF S.p.A. (Foggia),pd2,Via Sbano 9,41.442,15.568833,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pd3,Incrocio Scuole Agrarie,41.557333,15.610833,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),pd4,Via Fratelli Biondi,41.451,15.537,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pd5,V.le Candelaro-Ex O.m.,41.464333,15.532833,bus,2,27,0
+mdb-3776,ATAF S.p.A. (Foggia),pd6,Quadrone delle Vigne 1,41.453167,15.588,bus,3,20,25
+mdb-3776,ATAF S.p.A. (Foggia),pd7,Quadrone delle Vigne 2,41.455333,15.589,bus,3,20,25
+mdb-3776,ATAF S.p.A. (Foggia),pd8,Quadrone delle Vigne 3,41.457667,15.5905,bus,3,20,25
+mdb-3776,ATAF S.p.A. (Foggia),pd9,Quadr. delle Vigne-Caggianiel.,41.4605,15.5925,bus,3,20,25
+mdb-3776,ATAF S.p.A. (Foggia),pda,Quadrone delle Vigne 5,41.463667,15.594,bus,3,20,25
+mdb-3776,ATAF S.p.A. (Foggia),pdb,Via Castelluccio-Area G.lisa,41.443667,15.533,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pdc,Via Castelluccio 6,41.4395,15.529667,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pdd,Via Castelluccio-Dopo G.lisa,41.439333,15.529333,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pde,Via Castelluccio-Fr. Bmw,41.4345,15.526333,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pdf,Via Castelluccio-Bmw,41.434667,15.526,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pdg,Via Castelluccio-Fr.d Ambrosio,41.431333,15.526,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pdh,Via Castelluccio-D Ambrosio,41.4315,15.525833,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pdi,V.le Leone Xiii-Fr.parchegghio,41.463833,15.581333,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),pdj,V.le Leone Xiii-Centro Chimico,41.463833,15.586667,bus,5,53,25
+mdb-3776,ATAF S.p.A. (Foggia),pdk,V.le Leone Xiii 12,41.464,15.584,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),pdl,V.le Leone Xiii-Fr. di Marco,41.464,15.5905,bus,5,53,25
+mdb-3776,ATAF S.p.A. (Foggia),pdm,V.le Leone Xiii-Schiavone,41.463833,15.586833,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),pdn,V.le Leone Xiii 15,41.464167,15.5945,bus,4,37,25
+mdb-3776,ATAF S.p.A. (Foggia),pdo,V.le Leone Xiii-Di Marco,41.464,15.591167,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),pdp,V.le Leone Xiii-Fr.strada Pini,41.465167,15.599333,bus,4,37,25
+mdb-3776,ATAF S.p.A. (Foggia),pdq,V.le Leone Xiii 18,41.464167,15.594833,bus,4,63,8
+mdb-3776,ATAF S.p.A. (Foggia),pdr,V.le Leone Xiii-Fr.ponte Tang.,41.466333,15.603833,bus,4,37,25
+mdb-3776,ATAF S.p.A. (Foggia),pds,V.le Leone Xiii-Ang. Str. Pini,41.465167,15.5995,bus,6,67,33
+mdb-3776,ATAF S.p.A. (Foggia),pdt,V.le Leone Xiii-Fr.ponte Auto.,41.467667,15.611,bus,4,37,25
+mdb-3776,ATAF S.p.A. (Foggia),pdu,V.le Leone Xiii-Ponte Tangenz.,41.466333,15.603833,bus,6,67,33
+mdb-3776,ATAF S.p.A. (Foggia),pdv,V.le Leone Xiii-Bivio Rizzi,41.468,15.620167,bus,4,37,25
+mdb-3776,ATAF S.p.A. (Foggia),pdw,V.le Leone Xiii-Ponte Autostr.,41.467667,15.611,bus,6,67,33
+mdb-3776,ATAF S.p.A. (Foggia),pdx,V.le Fortore-Officine Ff.ss.,41.460333,15.5645,bus,3,36,0
+mdb-3776,ATAF S.p.A. (Foggia),pdy,Via Trinitapoli-Fr. Mulini,41.4575,15.5795,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),pdz,Via Cast.cio-Ang.casalan 00,41.448333,15.535667,bus,4,29,5
+mdb-3776,ATAF S.p.A. (Foggia),pe,Prol. C.so Roma-Ang. 1 Maggio,41.451,15.546167,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pe0,Via Saggese 1,41.470833,15.5325,bus,3,30,10
+mdb-3776,ATAF S.p.A. (Foggia),pe1,Via Saggese 2,41.471167,15.534167,bus,3,30,10
+mdb-3776,ATAF S.p.A. (Foggia),pe2,Viale Kennedy 2,41.441333,15.568667,bus,3,48,0
+mdb-3776,ATAF S.p.A. (Foggia),pe3,Via Lucera-Staz. Agip,41.468,15.524833,bus,5,32,25
+mdb-3776,ATAF S.p.A. (Foggia),pe4,Via Lucera-Ang. Via La Torre,41.468833,15.520167,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),pe5,Via Lucera-Ex Capolinea,41.468333,15.5225,bus,3,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pe6,Via Lucera-Ex Dep. Galbani,41.466333,15.533,bus,7,72,25
+mdb-3776,ATAF S.p.A. (Foggia),pe7,Via Macchiavelli,41.439667,15.5705,bus,2,35,0
+mdb-3776,ATAF S.p.A. (Foggia),pe8,Via Manfredonia-Daunia Latte,41.476833,15.555167,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),pe9,Via Sen. Pepe 13,41.4635,15.5675,bus,5,50,25
+mdb-3776,ATAF S.p.A. (Foggia),pea,Via Sen. Pepe 14,41.4635,15.5675,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),peb,Via Napoli-Fr. Rosati,41.455667,15.527333,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pec,Via Natola-Pacinotti,41.45,15.539333,bus,4,31,25
+mdb-3776,ATAF S.p.A. (Foggia),ped,Via Natola 5,41.450167,15.542167,bus,4,31,25
+mdb-3776,ATAF S.p.A. (Foggia),pee,Via Oberty,41.469333,15.532833,bus,3,30,10
+mdb-3776,ATAF S.p.A. (Foggia),pef,Via Parini 2,41.439167,15.5695,bus,3,48,0
+mdb-3776,ATAF S.p.A. (Foggia),peg,Via Fares 3,41.4415,15.561167,bus,4,45,14
+mdb-3776,ATAF S.p.A. (Foggia),peh,Via Fares 4,41.4415,15.561667,bus,4,72,0
+mdb-3776,ATAF S.p.A. (Foggia),pei,S.pio X 4,41.450667,15.558833,bus,4,56,0
+mdb-3776,ATAF S.p.A. (Foggia),pej,Via S. Pellico-Despar,41.456333,15.538,bus,2,25,0
+mdb-3776,ATAF S.p.A. (Foggia),pek,Via S. Pellico-Ang.v.le Ofanto,41.456333,15.538167,bus,2,25,0
+mdb-3776,ATAF S.p.A. (Foggia),pel,Via La Torre 4,41.466333,15.520333,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pem,Via La Torre 5,41.466167,15.520167,bus,5,33,25
+mdb-3776,ATAF S.p.A. (Foggia),pen,Via La Torre 7,41.465667,15.522167,bus,5,33,25
+mdb-3776,ATAF S.p.A. (Foggia),peo,Via La Torre 8,41.465333,15.524667,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pep,Via La Torre 9,41.465167,15.5245,bus,5,33,25
+mdb-3776,ATAF S.p.A. (Foggia),peq,Via La Torre 10,41.4645,15.5275,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),per,Via Latorre-Ang. Via Rovelli,41.464333,15.527333,bus,5,33,25
+mdb-3776,ATAF S.p.A. (Foggia),pes,Via La Torre 6,41.465667,15.5225,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pet,Via Gentile 1,41.439167,15.557833,bus,2,29,0
+mdb-3776,ATAF S.p.A. (Foggia),peu,Via Gentile 2,41.437667,15.558667,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pev,Via Almirante,41.437667,15.563667,bus,1,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pew,Via Mandara 1,41.447167,15.550833,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),pex,Via Mandara 2,41.447,15.550833,bus,2,29,0
+mdb-3776,ATAF S.p.A. (Foggia),pey,Via D Addedda 1,41.442333,15.556333,bus,2,4,26
+mdb-3776,ATAF S.p.A. (Foggia),pez,Via D Addedda 2,41.4455,15.555,bus,2,29,0
+mdb-3776,ATAF S.p.A. (Foggia),pf,P.zza Xx Sett.-Fr. Pal. Dogana,41.462,15.544833,bus,17,173,47
+mdb-3776,ATAF S.p.A. (Foggia),pf0,Via D Addedda 3,41.441,15.557167,bus,2,4,26
+mdb-3776,ATAF S.p.A. (Foggia),pf1,Via D Addedda 4,41.443667,15.5555,bus,5,79,0
+mdb-3776,ATAF S.p.A. (Foggia),pf2,Via Gramsci 2,41.446,15.572333,bus,2,24,0
+mdb-3776,ATAF S.p.A. (Foggia),pf3,Via Gramsci 4,41.447333,15.570333,bus,2,24,0
+mdb-3776,ATAF S.p.A. (Foggia),pf4,Localita Arpinova,41.532667,15.5925,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),pf5,Bretel. Cast./Asc.-Dopo Incr.,41.3985,15.524833,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),pf6,Via Castelluccio-Fr. Iadarola,41.428667,15.5255,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pf7,S.s.16-Fr. Corte Corona,41.423833,15.544333,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),pf8,S.s.16-Fr. Staz. Agip,41.423667,15.541667,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),pf9,Via Castelluccio-Iadarola,41.428667,15.525333,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pfa,Bretel. Cast./Asc.-Panarai,41.3985,15.532167,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),pfb,Via Ghandi 2,41.436833,15.556667,bus,5,53,26
+mdb-3776,ATAF S.p.A. (Foggia),pfc,Via Ghandi 4,41.438333,15.555833,bus,5,52,26
+mdb-3776,ATAF S.p.A. (Foggia),pfd,Via De Petra 3,41.4485,15.545333,bus,2,29,0
+mdb-3776,ATAF S.p.A. (Foggia),pfe,Via De Petra - Tribunale,41.4485,15.545667,bus,2,28,0
+mdb-3776,ATAF S.p.A. (Foggia),pff,Via Santoro,41.436,15.557667,bus,5,54,26
+mdb-3776,ATAF S.p.A. (Foggia),pfg,V.le Aviatori-Fr. Mongolfiera,41.447333,15.544667,bus,2,14,5
+mdb-3776,ATAF S.p.A. (Foggia),pfh,Via Latorre-Ang. Via Lucera,41.468167,15.518333,bus,5,33,25
+mdb-3776,ATAF S.p.A. (Foggia),pfi,Via La Torre 2,41.468,15.5185,bus,2,30,0
+mdb-3776,ATAF S.p.A. (Foggia),pfj,Via La Marmora,41.4565,15.5415,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pfk,Viale Mazzini 3,41.4555,15.545167,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pfl,V.le Ofanto-Staz. Esso,41.451833,15.552,bus,2,34,0
+mdb-3776,ATAF S.p.A. (Foggia),pfm,Mt. 407-Succ. Trin04,41.4235,15.6845,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),pfn,Via Trinitapoli-Fr. Trattoria,41.456667,15.581167,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),pfo,Mt. 270-Succ. Trin06,41.423167,15.687667,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),pfp,Via Trinitapoli-Casello Ff.ss.,41.455167,15.584333,bus,6,51,35
+mdb-3776,ATAF S.p.A. (Foggia),pfq,Mt. 638-Succ. Trin08,41.422333,15.695,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),pfr,Francese,41.386167,15.654333,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),pfs,Santuario,41.383167,15.642,bus,2,26,10
+mdb-3776,ATAF S.p.A. (Foggia),pft,Via M.lenotti-Ang. V.le Europa,41.443167,15.563,bus,8,141,0
+mdb-3776,ATAF S.p.A. (Foggia),pfu,Via Mons. Lenotti 2,41.442833,15.562333,bus,5,46,14
+mdb-3776,ATAF S.p.A. (Foggia),pfv,V.le Michelangelo-P.za San Pio,41.452167,15.554833,bus,6,12,26
+mdb-3776,ATAF S.p.A. (Foggia),pfw,Via Napoli-Rosati,41.454833,15.526,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pfx,Via Napoli-Pascal,41.452333,15.520167,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pfy,Via Napoli-Fr. Pascal,41.452833,15.521667,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pfz,Via Napoli-Istit. Sperimentale,41.450667,15.516333,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg,P.zza Xx Sett.-Palazzo Dogana,41.462,15.544833,bus,18,188,43
+mdb-3776,ATAF S.p.A. (Foggia),pg0,Via Napoli-Aquilano,41.452167,15.520167,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg1,Via Napoli-Seminario,41.449,15.5125,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg2,Via Napoli-Fr. Ist. Speriment.,41.450667,15.517167,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg3,Via Napoli-Fr. Vivavio,41.446833,15.507833,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg4,Via Napoli-Fr. Seminario,41.449,15.512833,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg5,Via Napoli-Pod. 124,41.445667,15.5055,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg6,Via Napoli-Vivaio,41.446833,15.508333,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg7,Via Napoli-Nissan,41.444667,15.503,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg8,Via Napoli-Fr. Pod. 124,41.445667,15.5055,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pg9,Via Napoli-Fr. Strippoli,41.442,15.4975,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pga,Via Napoli-Pegna,41.444333,15.502667,bus,2,13,4
+mdb-3776,ATAF S.p.A. (Foggia),pgb,Via Napoli-Casa_cantoniera,41.432167,15.495333,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgc,Via Napoli-Deposito Strippoli,41.442167,15.497667,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgd,Via Napoli-Fr. Civico 131,41.429167,15.496333,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pge,Via Napoli-Fr- Casa Cantoniera,41.432833,15.495333,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgf,Via Napoli-Fr. Civico 132,41.426,15.497167,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgg,Via Napoli-Civico 131,41.429167,15.496333,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgh,Via Napoli-Fr. Civico 135,41.4245,15.4975,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgi,Via Napoli-Civico 132,41.426167,15.497167,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgj,Via Napoli-Fr. Civico 135/B,41.423333,15.498,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgk,Via Napoli-Civico 135,41.4245,15.497667,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgl,Via Napoli-Fr. Civico 136/B,41.421167,15.4985,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgm,Via Napoli-Civico 135/B,41.423333,15.498,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgn,Via Napoli-Fr. Civico 137,41.4195,15.499,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgo,Via Napoli-Civico 136/B,41.421167,15.4985,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgp,Via Napoli-Fr. Civico 138/B,41.414333,15.5005,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgq,Via Napoli-Civico 137,41.419333,15.499,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgr,Via Napoli-38,41.4105,15.5015,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgs,Via Napoli-Civico 138/B,41.4145,15.5005,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgt,Via Napoli-40,41.408667,15.502,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgu,Via Napoli-41,41.410333,15.501667,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgv,Via Napoli-Fenicia,41.406333,15.502333,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgw,Via Napoli-43,41.4085,15.502167,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgx,Via Napoli-Dopo Incr.cop.mont.,41.401167,15.499833,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),pgy,Via Napoli-Fr. Fenicia,41.405667,15.502167,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),pgz,Via Napoli-Pod. 98,41.3965,15.496167,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),ph,C.so Garibaldi-Belle Arti,41.462,15.5435,bus,18,188,43
+mdb-3776,ATAF S.p.A. (Foggia),ph0,Via Napoli-Prima Inc.cop.mont.,41.401167,15.5,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),ph1,Via Napoli-Pod. 96,41.390667,15.492833,bus,2,8,4
+mdb-3776,ATAF S.p.A. (Foggia),ph2,Via Napoli-Fr. Pod. 98,41.3965,15.496333,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),ph3,Via Napoli-Fr. Ovile,41.380333,15.488,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),ph4,Via Napoli-Fr. Pod. 96,41.3905,15.492833,bus,1,9,4
+mdb-3776,ATAF S.p.A. (Foggia),ph5,Via Napoli-Pod. 88,41.372667,15.481167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),ph6,Via Napoli-Ovile,41.380667,15.488333,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),ph7,Via Napoli-Pod. 85,41.368167,15.474333,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),ph8,Via Napoli-Fr. Pod. 88,41.3725,15.481,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),ph9,Via Napoli-Incr. Per Troia,41.365333,15.469667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),pha,Via Napoli-Fr. Pod. 85,41.368,15.474167,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),phb,Via Napoli-Pod. 750,41.3605,15.4655,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),phc,Via Napoli-Incrocio Troia,41.365167,15.4695,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),phd,Via Napoli-Casa Cantoniera,41.359333,15.464833,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),phe,Via Napoli-Fr. Pod. 750,41.360333,15.4655,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),phf,Via Napoli-Pod. 749,41.355667,15.461833,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),phg,Via Napoli-Fr. Casa Cantoniera,41.359333,15.465,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),phh,Via Napoli-Pod. 747,41.353333,15.458167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),phi,Via Napoli-36,41.352333,15.4565,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),phj,Via Napoli-Fr. Pod. 749,41.355667,15.461667,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),phk,Via Napoli-Pod. 746,41.350333,15.4535,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),phl,Via Napoli-Fr. Pod. 747,41.3535,15.4585,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),phm,Via Napoli-Pod. 744,41.348833,15.451167,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),phn,Via Napoli-71,41.352333,15.456667,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),pho,Via Napoli-Fr. Pod. 746,41.3505,15.453833,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),php,Via Napoli-Fr. Pod. 744,41.348667,15.450833,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),phq,Strada Ordona-Cantina,41.395167,15.602333,bus,1,7,0
+mdb-3776,ATAF S.p.A. (Foggia),phr,Strada Ordona-Incr. Incoronata,41.374833,15.617167,bus,1,7,0
+mdb-3776,ATAF S.p.A. (Foggia),phs,Salice Nuovo-Fr. Civico 41,41.421167,15.568333,bus,1,13,0
+mdb-3776,ATAF S.p.A. (Foggia),pht,Salice Nuovo-Civico 90,41.421667,15.577833,bus,1,13,0
+mdb-3776,ATAF S.p.A. (Foggia),phu,Salice Nuovo-Pass. A Livello,41.422,15.585833,bus,1,13,0
+mdb-3776,ATAF S.p.A. (Foggia),phv,Borgo Segezia-Da Via Napoli,41.385333,15.4945,bus,2,12,4
+mdb-3776,ATAF S.p.A. (Foggia),phw,Str.segezia-Prima Incr. Napoli,41.386167,15.4915,bus,1,14,4
+mdb-3776,ATAF S.p.A. (Foggia),phx,Str.segezia-Dopo Incr. Napoli,41.386,15.491333,bus,2,12,4
+mdb-3776,ATAF S.p.A. (Foggia),phy,Via S. Severo-Fr. 4^ Traversa,41.477333,15.5335,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),phz,Via S. Severo-4^ Traversa,41.477167,15.5335,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pi,C.so Garibaldi-Municipio,41.461833,15.543,bus,17,173,47
+mdb-3776,ATAF S.p.A. (Foggia),pi0,Via S. Severo-Fr. Ex Nomadi,41.4805,15.531167,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pi1,Via S. Severo-Ex Nomadi,41.480667,15.530833,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pi2,Via S. Severo-Campi S.luigi,41.484333,15.528167,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pi3,Via S. Severo-Fr.campi S.luigi,41.484333,15.528167,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pi4,Via S. Severo-3 R Legnami,41.486333,15.5265,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pi5,Via S. Severo-Fr. 3 R Legnami,41.4865,15.526333,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pi6,Via S.severo-Ritor. Circonval.,41.489167,15.524333,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pi7,Via S. Severo-Ang. Circonval.,41.489167,15.524333,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pi8,S.s.16-Green Park,41.502333,15.516833,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pi9,S.s.16- 2^ Piazzola,41.507833,15.514,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pia,S.s.16-Dopo Distr. Metano,41.516167,15.509667,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pib,S.s.16-Barbarossa,41.5245,15.505333,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pic,S.s.16-Fr. Green Park,41.503167,15.516333,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pid,S.s.16- 5^ Piazzola,41.5335,15.503667,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pie,S.s.16-Fr. Distr. Metano,41.511833,15.511833,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pif,S.s.16-Fr. Casa Cantoniera,41.5425,15.5025,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pig,S.s.16-Fr. Barbarossa,41.520333,15.507333,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pih,S.s.16- Bivio La Rocca Andata,41.5505,15.501333,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pii,S.s.16- Piazz. Dopo Casa Cant.,41.538167,15.502833,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pij,S.s.16-Fr. Ristorante La Rocca,41.552,15.501667,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pik,S.s.16- Prima della Casa Cant.,41.546167,15.501667,bus,2,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pil,Borgo La Rocca,41.554167,15.5105,bus,1,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pim,Ss.16-Distrib. Gas,41.434,15.505667,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),pin,Ss.16-Fr. Distrib. Gas,41.433,15.506333,bus,1,4,0
+mdb-3776,ATAF S.p.A. (Foggia),pio,Via Trinitapoli-Dopo Ponte,41.4505,15.591,bus,3,31,10
+mdb-3776,ATAF S.p.A. (Foggia),pip,Via Trinitapoli-Fr. Cantina,41.447167,15.597667,bus,3,31,10
+mdb-3776,ATAF S.p.A. (Foggia),piq,Via Trinitap.-Prima Bivio A.i.,41.442333,15.6195,bus,1,5,0
+mdb-3776,ATAF S.p.A. (Foggia),pir,Bret. Cast./Asc.-Succ. Panarai,41.3985,15.538167,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),pis,Bret. Cast./Asc-Prima X Ascoli,41.398667,15.543833,bus,1,8,0
+mdb-3776,ATAF S.p.A. (Foggia),pit,Via Bonante da Via Castellucci,41.448,15.538333,bus,2,15,0
+mdb-3776,ATAF S.p.A. (Foggia),piu,B.go Mezzanone,41.42,15.710167,bus,2,30,8
+mdb-3776,ATAF S.p.A. (Foggia),piv,Via da Sarno,41.414,15.654,bus,1,20,0
+mdb-3776,ATAF S.p.A. (Foggia),piw,Via Berlinguer,41.438833,15.566,bus,1,20,0
+mdb-3776,ATAF S.p.A. (Foggia),pix,Via Gandi 10,41.436833,15.556667,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),piy,Via Gramsci = 7,41.4495,15.566833,bus,2,25,0
+mdb-3776,ATAF S.p.A. (Foggia),piz,Via Ghandi 5,41.444,15.553167,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pj,C.so Garibaldi-Fr. Marcelline,41.4615,15.540833,bus,18,188,43
+mdb-3776,ATAF S.p.A. (Foggia),pj0,Via Ghandi 6,41.4405,15.5545,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pj1,Via Smaldone-Lato Liceo,41.4415,15.56,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pj2,Via Ghandi 7,41.4405,15.554667,bus,3,29,0
+mdb-3776,ATAF S.p.A. (Foggia),pj3,Via Ghandi 8,41.4435,15.553333,bus,3,29,0
+mdb-3776,ATAF S.p.A. (Foggia),pj4,Via Miranda - Sala Mult,41.4475,15.540667,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pj5,Via Miranda - Fronte Civ. 6,41.444333,15.542333,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pj6,Via Miranda - Civ. 6,41.4445,15.5425,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pj7,Via Miranda - Fronte Sala Mul,41.447167,15.540667,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pj8,Via Bonante da Via Miranda,41.448167,15.537667,bus,2,15,0
+mdb-3776,ATAF S.p.A. (Foggia),pj9,V.le di Vittorio-Fr.banca Mon,41.455333,15.560167,bus,15,158,49
+mdb-3776,ATAF S.p.A. (Foggia),pja,Via L. Oberty,41.469167,15.5325,bus,1,0,10
+mdb-3776,ATAF S.p.A. (Foggia),pjb,Via Almirante3,41.436667,15.559667,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pjc,Via Almirante4,41.4375,15.563333,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pjd,Via Berlinguer1,41.438833,15.566167,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pje,Via Fante D Italia Rit/Iperc,41.448167,15.542167,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pjf,Via Lorusso Unieuro,41.475167,15.536833,bus,2,18,0
+mdb-3776,ATAF S.p.A. (Foggia),pjg,Via Mario Forcella,41.476833,15.532667,bus,2,18,0
+mdb-3776,ATAF S.p.A. (Foggia),pjh,Via Mario Forcella Capol.,41.475167,15.529667,bus,2,18,0
+mdb-3776,ATAF S.p.A. (Foggia),pji,Via S. Severo Uff. Collocam.,41.471667,15.537667,bus,3,33,0
+mdb-3776,ATAF S.p.A. (Foggia),pjj,Villaggio Artigiani Stradone,41.475333,15.5595,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),pjk,Villag.art. Centro,41.473167,15.557833,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),pjl,Villag. Art. Difronte Euronics,41.470833,15.555833,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),pjm,S. Giuliano Fianco Oleificio,41.4695,15.558,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),pjn,S. Giuliano Eurospin,41.467667,15.562167,bus,3,18,25
+mdb-3776,ATAF S.p.A. (Foggia),pjo,Via Lucera Residence Nuovo,41.468,15.522667,bus,6,34,24
+mdb-3776,ATAF S.p.A. (Foggia),pjp,Salice Ferrovia,41.436667,15.571667,bus,1,13,0
+mdb-3776,ATAF S.p.A. (Foggia),pjq,Salice- Campo degli Ulivi,41.438167,15.570667,bus,1,13,0
+mdb-3776,ATAF S.p.A. (Foggia),pjr,Salice/Dopo Ponte,41.425167,15.5835,bus,1,13,0
+mdb-3776,ATAF S.p.A. (Foggia),pjs,Galilei-Ang. Via A. Russi,41.4695,15.535333,bus,5,48,10
+mdb-3776,ATAF S.p.A. (Foggia),pjt,Via Guglielmi di Fronte Chiesa,41.456333,15.5615,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),pju,Via Guglielmi Chiesa,41.456167,15.5615,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),pjv,Via Galliani- Scuola,41.461167,15.557,bus,4,56,10
+mdb-3776,ATAF S.p.A. (Foggia),pjw,Via Caggese di Fro (Ippodromo),41.461167,15.557667,bus,2,33,0
+mdb-3776,ATAF S.p.A. (Foggia),pjx,V. Natola(Lidl),41.450833,15.534833,bus,2,1,5
+mdb-3776,ATAF S.p.A. (Foggia),pjy,Centro Comm. Sarni,41.4145,15.653833,bus,2,24,10
+mdb-3776,ATAF S.p.A. (Foggia),pjz,Via Spera 138,41.463,15.52,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pk,C.so Garibaldi-Marcelline,41.4615,15.541,bus,17,173,47
+mdb-3776,ATAF S.p.A. (Foggia),pk0,V. A. De Mita,41.461,15.525,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pk1,V. Fortore(Ex F.g)> V. Manfred,41.467,15.559,bus,1,14,0
+mdb-3776,ATAF S.p.A. (Foggia),pk2,Ss.16 Compl. Fr. Conca D Oro,41.415833,15.621,bus,1,11,0
+mdb-3776,ATAF S.p.A. (Foggia),pk3,Ss.16 Compl. Sx Bmw,41.414,15.625,bus,1,11,0
+mdb-3776,ATAF S.p.A. (Foggia),pk4,Ss.16 Compl. Sx Tizzano,41.412833,15.628,bus,1,11,0
+mdb-3776,ATAF S.p.A. (Foggia),pk5,Ss.16 Compl. Sx Fildaunia,41.410333,15.633833,bus,1,11,0
+mdb-3776,ATAF S.p.A. (Foggia),pk6,Ss.16 Compol. Sx Chevrolen,41.409,15.636,bus,1,11,0
+mdb-3776,ATAF S.p.A. (Foggia),pk7,Ss.16 Compl. Sx Dal Cin,41.403,15.646,bus,1,11,0
+mdb-3776,ATAF S.p.A. (Foggia),pk8,Via Alpi # 1,41.436,15.553333,bus,6,38,26
+mdb-3776,ATAF S.p.A. (Foggia),pl,Via B. Croce 1,41.456333,15.535333,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pm,Via B. Croce 2,41.456167,15.535667,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pn,Via Capozzi 2,41.459667,15.540833,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),po,Via Spera 14,41.462,15.524,bus,1,1,0
+mdb-3776,ATAF S.p.A. (Foggia),pp,S.pio X-Ang. V.le Ofanto,41.450833,15.557167,bus,6,60,25
+mdb-3776,ATAF S.p.A. (Foggia),pq,V.le Michelang.-Ang. V. Ofanto,41.451667,15.553833,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pr,V.michelang.-La Torre C/Centr.,41.451667,15.554333,bus,8,33,30
+mdb-3776,ATAF S.p.A. (Foggia),ps,V. Michelang.-Fr. P.za San Pio,41.453,15.556333,bus,8,33,30
+mdb-3776,ATAF S.p.A. (Foggia),pt,V. Michelang.-Ang.p.za San Pio,41.452833,15.556167,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pu,V.michelang.-Ang. V.le Colombo,41.454167,15.5585,bus,8,33,30
+mdb-3776,ATAF S.p.A. (Foggia),pv,V.michelang.-Ang. Via Amatruda,41.453833,15.5575,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),pw,V.michelang.-Ang. V. Colombo,41.455333,15.5585,bus,1,17,0
+mdb-3776,ATAF S.p.A. (Foggia),px,V.le Colombo-Ang.p.za Liberta,41.455667,15.5515,bus,7,72,30
+mdb-3776,ATAF S.p.A. (Foggia),py,V.le Colombo 2,41.4555,15.553,bus,6,68,26
+mdb-3776,ATAF S.p.A. (Foggia),pz,V.le Colombo-Immacolata,41.4555,15.554167,bus,7,72,30

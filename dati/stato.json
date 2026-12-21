@@ -9,16 +9,6 @@
   "validita_a": "2027-12-31",
   "fermate": 2309
  },
- "mdb-855": {
-  "sha256": "b4296f145b42ccb35c26085470ff4b3fd5dffe533251c0aab312312a73820ad6",
-  "gestore": "Trenord",
-  "area": "Lombardy / Milan",
-  "licenza": "",
-  "aggiornato": "2026-12-06",
-  "validita_da": "2026-07-26",
-  "validita_a": "2026-12-12",
-  "fermate": 520
- },
  "mdb-891": {
   "sha256": "1c01fbe23c5d5b32a4867ec488145815b2d1da022e4862f82c0076d85834aadf",
   "gestore": "Alilaguna",
@@ -40,14 +30,14 @@
   "fermate": 2369
  },
  "mdb-895": {
-  "sha256": "802c2f14d0d8de9617523338bf862cb12a23d145ab2793b79ef7718748ae3413",
+  "sha256": "cfc1d25c158c6819550f9829f85ee8e6a9b2c4f2229bcb5a35777a1720cee3f7",
   "gestore": "ARST SpA - Trasporti Regionali Della Sardegna",
   "area": "Sardinia / Aristanis/Oristano",
   "licenza": "",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-01-01",
-  "validita_a": "2026-12-31",
-  "fermate": 3547
+  "validita_a": "2027-12-31",
+  "fermate": 3546
  },
  "mdb-912": {
   "sha256": "0ae4a53993cd1636647f02244215ff467bf91e8bae5ac70581af60610f5affc2",
@@ -90,14 +80,14 @@
   "fermate": 7
  },
  "mdb-1052": {
-  "sha256": "455e232cbf62d7ffb8987a6d422114e624a570668ba7a402b3798603827a47bc",
+  "sha256": "993f70934ecf650a8ab37775ca8bbc29c2fd08f783ded6f197c2bc3c8b17b718",
   "gestore": "TRENITALIA",
   "area": "Sardinia / Figari/Golfo Aranci",
   "licenza": "",
-  "aggiornato": "2026-12-06",
-  "validita_da": "2026-06-06",
-  "validita_a": "2026-12-12",
-  "fermate": 42
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-13",
+  "validita_a": "2027-06-12",
+  "fermate": 41
  },
  "mdb-1059": {
   "sha256": "4ac1571443d1f1972e20a107510dbffa13e0b7c9539a3ed2499b5d2516dc9975",
@@ -110,14 +100,14 @@
   "fermate": 1758
  },
  "mdb-1062": {
-  "sha256": "78663ac7198f9970de1b31ba878c803d4920db907cebaf1ee1713781a6b58349",
+  "sha256": "30d885bc9c2adfa835c3313e44de73cd99823fb30494478961dac41856c1f60d",
   "gestore": "Automobilistico",
   "area": "Veneto / Venice",
   "licenza": "",
-  "aggiornato": "2026-12-06",
-  "validita_da": "2026-12-07",
-  "validita_a": "2027-01-10",
-  "fermate": 2206
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-22",
+  "validita_a": "2027-01-31",
+  "fermate": 2208
  },
  "mdb-1063": {
   "sha256": "7eb331d31197697cc9baa380b74da3821adb7f467e0772047fa9d1bcb24e3450",
@@ -140,24 +130,14 @@
   "fermate": 10
  },
  "mdb-1294": {
-  "sha256": "6023ec26fe38a829b09d71ee494f65bda2031f170d0a2a609dbb1fdd6a27aa82",
+  "sha256": "8139325e29ad6d3be0fb5ecd772deee7aa0ff61d594ac3e8855dca561067d516",
   "gestore": "Roma Servizi per la Mobilità",
   "area": "Lazio / Rome",
   "licenza": "https://romamobilita.it/it/tecnologie/open-data/dataset",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-11-30",
-  "validita_a": "2027-01-13",
-  "fermate": 8323
- },
- "mdb-1319": {
-  "sha256": "a262c5bdfccd98a5c7e7ae08eea8eecb3189222f34c1015f5d4608faf3efc152",
-  "gestore": "Trenitalia",
-  "area": "Liguria / Genoa",
-  "licenza": "http://www.opendefinition.org/licenses/cc-by",
-  "aggiornato": "2026-12-06",
-  "validita_da": "2026-01-15",
-  "validita_a": "2026-12-12",
-  "fermate": 313
+  "validita_a": "2027-01-20",
+  "fermate": 8348
  },
  "mdb-2008": {
   "sha256": "003278f32ac43d90a69bc4e603f124d261b80345c300fefa658ad8f0195cb382",
@@ -220,11 +200,11 @@
   "fermate": 4913
  },
  "mdb-2668": {
-  "sha256": "5013361bc1d7e77984a446edb85a7ea5f3a58c89a319cc40b58756b6e66a1a3a",
+  "sha256": "75a8af57e2ab193f1c559bff1be8ceab59ef41c9be5c42f75be65a6488a621db",
   "gestore": "Centrale Operativa REgionale (CORE) Calabria",
   "area": "Calabria / Rende",
   "licenza": "https://dati.regione.calabria.it/catalogo/percorsi-linee-trasporto-pubblico/",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "1970-01-01",
   "validita_a": "2027-12-31",
   "fermate": 6250
@@ -260,214 +240,214 @@
   "fermate": 3
  },
  "mdb-3386": {
-  "sha256": "11314167fcbce7c75f2aa00736c402fff99228de8c974b0d5ab3c044b331d206",
+  "sha256": "90773b909af6655a023629aa23cb1f114d8fb6f6a59618526a6abc6e2e834b8a",
   "gestore": "Cotral S.p.A.",
   "area": "Lazio / Rome",
   "licenza": "https://proxy.busone.app/cotral/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-12-07",
-  "validita_a": "2027-01-10",
-  "fermate": 13625
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-14",
+  "validita_a": "2027-01-17",
+  "fermate": 13615
  },
  "mdb-3548": {
-  "sha256": "132bba13a22566e8d104d4ce6cced3533a9b6789582b688b7a4e73da1188d30f",
+  "sha256": "8b5d6f51933f2af7181f3bea76dc912d33d42dba2048f7d0686ef318b102a1ef",
   "gestore": "Azienda del Consorzio Trasporti Veneziano (ACTV) Navigazione",
-  "area": "Veneto / Cavallino-Treporti",
+  "area": "Veneto / Venice",
   "licenza": "https://proxy.busone.app/actv-nav/readme",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-09-12",
-  "validita_a": "2026-12-21",
+  "validita_a": "2026-12-28",
   "fermate": 142
  },
  "mdb-3551": {
-  "sha256": "985a0511a0d1a4a8bc373dc278de19e5c1f904879c48941ff0a892e3b164aae5",
+  "sha256": "8302211ae61e3bbe861366c410eb89e895627ea727ebf7f18d10d2d0e4dd5dae",
   "gestore": "TEP S.p.A.",
   "area": "Emilia-Romagna / Parma",
   "licenza": "https://proxy.busone.app/tep/readme",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-10-07",
   "validita_a": "2027-06-05",
   "fermate": 4600
  },
  "mdb-3554": {
-  "sha256": "58743902a387209f299d5bf65b04dbb745bd41b0c87f23f9660cf0d106f8bcdc",
+  "sha256": "4fd84a47e809274f0a9cac8fbade25cac5869520c5da41ea086dfe2c1590c108",
   "gestore": "SETA S.p.A. - Modena",
   "area": "Emilia-Romagna / Baiso",
   "licenza": "https://proxy.busone.app/seta-mo/readme",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-11-03",
-  "validita_a": "2026-12-23",
+  "validita_a": "2026-12-27",
   "fermate": 4770
  },
  "mdb-3557": {
-  "sha256": "879784323f54c9c915b6d6fa4e51146b8d59a3c91eb858a9751d4917ccf00eff",
+  "sha256": "a12b10951deeb9807af7f9301464c96dca2692c85978cd4320b5befbabe9f254",
   "gestore": "SETA S.p.A. - Reggio Emilia",
   "area": "Emilia-Romagna / Albinea",
   "licenza": "https://proxy.busone.app/seta-re/readme",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-11-03",
-  "validita_a": "2026-12-23",
+  "validita_a": "2026-12-26",
   "fermate": 3153
  },
  "mdb-3560": {
-  "sha256": "df9dbe44924aec8d54f9e039e184c4be35449c0c56dd26e5220348c3ae366634",
+  "sha256": "38294c49411895752442a44e843337d419e86d5d61fbc053e4e03cec96adcdbf",
   "gestore": "SETA S.p.A. - Piacenza",
   "area": "Emilia-Romagna / Agazzano",
   "licenza": "https://proxy.busone.app/seta-pc/readme",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-11-03",
   "validita_a": "2026-12-23",
   "fermate": 1761
  },
  "mdb-3563": {
-  "sha256": "76b30213409dae888972dfdfc7d086f97962d45cea7b7d82853f1b0e122e4ed4",
+  "sha256": "8467ecd6ba226f9ea96069eeb03b8570678088c40bec5d2eeb2ff3ab96d8e089",
   "gestore": "Autolinee Toscane S.p.A.",
   "area": "Tuscany / Florence",
   "licenza": "https://proxy.busone.app/toscana/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-12-13",
-  "validita_a": "2027-01-02",
-  "fermate": 33941
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-20",
+  "validita_a": "2027-01-09",
+  "fermate": 33996
  },
  "mdb-3566": {
-  "sha256": "eb57efe301b2fc541f1833855b1081ef2ea6d2e3db15634fce25fba6618286bf",
+  "sha256": "843b265ae0783e4c3c42d94de79c18ddd8c33d3e29e878b5283536e95ce8f6fc",
   "gestore": "TPL FVG",
   "area": "Friuli-Venezia Giulia / Trieste",
   "licenza": "https://proxy.busone.app/TPLFVG/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-11-24",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-11-22",
   "validita_a": "2027-02-28",
   "fermate": 7949
  },
  "mdb-3569": {
-  "sha256": "02ab85420bc8887a6f05320f15ed950b0b9c71df06b3391e28535f1105b2d982",
+  "sha256": "d1757ed939350f6e128779733ceaf7f9326b2fb16978daec03aacc438db2dbd6",
   "gestore": "TRENITALIA S.p.A.",
   "area": "",
   "licenza": "https://proxy.busone.app/trenitalia/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-12-13",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-19",
   "validita_a": "2027-06-12",
   "fermate": 1921
  },
  "mdb-3571": {
-  "sha256": "0dd29461c6c3984a35f2922fa5860814404e55c4fb3f6f99b6bf0bd654cc4638",
+  "sha256": "142338f775d6f94e5b925ad5a55c75499f840b81c4f29538b0bd7d1648e8174d",
   "gestore": "Italo",
   "area": "Lazio / Rome",
   "licenza": "https://proxy.busone.app/italo/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-12-12",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-19",
   "validita_a": "2027-06-12",
   "fermate": 66
  },
  "mdb-3573": {
-  "sha256": "a4a038ec26e4b1b646580389ff905dd64d585aad6916a2c420bce22c2bf05a7f",
+  "sha256": "a250bbe3535a5d7fb59cb8ac5f4526fcbc8813aea5fe9c46d0cde1f4fe090f20",
   "gestore": "STA - Südtiroler Transportstrukturen AG",
   "area": "Trentino-Alto Adige/Südtirol / Bolzano - Bozen",
   "licenza": "https://proxy.busone.app/sta/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2025-12-14",
-  "validita_a": "2027-08-31",
-  "fermate": 6335
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-08-15",
+  "validita_a": "2027-12-11",
+  "fermate": 6082
  },
  "mdb-3576": {
-  "sha256": "6f8b0677205b1c7836ab6649bb726f603675c48d3d2082629a3235e024162ba9",
+  "sha256": "e6f0d7bd323c88e90d90bea62f678167924f149dcff3c05a8de6860c51716fa7",
   "gestore": "START Romagna S.p.A.",
   "area": "Emilia-Romagna / Ravenna",
   "licenza": "https://proxy.busone.app/start/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-11-18",
-  "validita_a": "2027-01-05",
-  "fermate": 8446
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-09",
+  "validita_a": "2027-01-14",
+  "fermate": 8445
  },
  "mdb-3579": {
-  "sha256": "5274262c0f250c793c3f61f95ebd5fd16e271b96e8857506e62168a614eddce0",
+  "sha256": "cc7ecd6acba22a43cb3f6b58deccd08605da26bbd652d0123243f2fe1b45a619",
   "gestore": "AMTAB S.p.A.",
   "area": "Apulia / Bari",
   "licenza": "https://proxy.busone.app/amtab/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-11-30",
-  "validita_a": "2026-12-22",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-19",
+  "validita_a": "2026-12-31",
   "fermate": 1107
  },
  "mdb-3582": {
-  "sha256": "c72c6418d27fc23da5c176018a5216e6cec9d8366783bd4959fcfc5480bd76b6",
+  "sha256": "ecd7e599ab6fe6e73fb8b0b07fc9338731b4bf0f53f02e85712bd2f8913392fe",
   "gestore": "Trentino trasporti S.p.A.",
   "area": "Lombardy / Anfo",
   "licenza": "https://proxy.busone.app/trentino/readme",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-09-10",
   "validita_a": "2027-06-25",
   "fermate": 3973
  },
  "mdb-3584": {
-  "sha256": "c8d08a3c94fb89117cf463fc51790044e5021767a586878d49effa3474230f8e",
+  "sha256": "a755852b194f0aac66274222b3976813bdcedcdc2a1e3d57fb6f0d53763c45ed",
   "gestore": "Busitalia Veneto S.p.A.",
   "area": "Veneto / Padua",
   "licenza": "https://proxy.busone.app/biv/readme",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-12-09",
-  "validita_a": "2027-01-12",
+  "validita_a": "2027-01-19",
   "fermate": 3879
  },
  "mdb-3587": {
-  "sha256": "c9089d615c4abdb0ec354a77588ef615062aebf79d80e19f589f75194aabb13a",
+  "sha256": "a8899dc97600f245df124de59cbecc80fae0bc1c55fa973c7f28dbd747a46c5d",
   "gestore": "Gruppo Torinese Trasporti (GTT)",
   "area": "Piemont / Turin",
   "licenza": "https://proxy.busone.app/gtt/readme",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-12-11",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-17",
   "validita_a": "2027-12-31",
-  "fermate": 7025
+  "fermate": 7080
  },
  "mdb-3590": {
-  "sha256": "fcfd0933ff31a4641529cca917b8df6f73e938d4c11cb10659bde0870c57d65a",
+  "sha256": "0363bdd0a9d94bd5f079b0acca142e04e29b6b20556f4ffc381232499edb5f57",
   "gestore": "Azienda del Consorzio Trasporti Veneziano (ACTV) Automobilistico",
   "area": "Veneto / Venice",
   "licenza": "https://proxy.busone.app/actv-aut/readme",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-09-07",
-  "validita_a": "2026-12-21",
+  "validita_a": "2026-12-28",
   "fermate": 2207
  },
  "mdb-3659": {
-  "sha256": "2296e3ef7da94de96fde73f91091b0a6e486a3f865b0cb7ca477e83c85ebb03d",
+  "sha256": "4db56351fcfc30cac5f7abf1752cc6d5772a042909b1ee23a7357bc3e3fe74cb",
   "gestore": "STC Società Trasporti Cerignola",
   "area": "Apulia / Cerignola",
   "licenza": "https://creativecommons.org/licenses/by/4.0/",
-  "aggiornato": "2026-12-07",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-10-01",
   "validita_a": "2027-12-31",
   "fermate": 41
  },
  "mdb-3718": {
-  "sha256": "55710b61713087fe434b5c8cabbdceb383d57124e3284df89e3c15a0dfb6c698",
+  "sha256": "771bdae997f991de33339601ed1266e4dea5580ac671d9070e853217e9b0df42",
   "gestore": "Trenitalia",
   "area": "Lazio / Rome",
   "licenza": "",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-11-28",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-13",
   "validita_a": "2027-06-12",
-  "fermate": 1924
+  "fermate": 1921
  },
  "mdb-3719": {
-  "sha256": "f7ad096746eb4a2801b5826da1ac31e72e53c2f17fc71a9542094e44d7dc581b",
+  "sha256": "1f4f86939575da890836a3c991b61d83b89d100bf7d64508f5acd2ccefc826ef",
   "gestore": "Italo - Nuovo Trasporto Viaggiatori",
   "area": "Lazio / Rome",
   "licenza": "",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-12-06",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-13",
   "validita_a": "2027-06-12",
   "fermate": 66
  },
  "mdb-3722": {
-  "sha256": "5df573f259e70bf8d91eb90293dfceeff17005e5fdea21e111334b78fd2ecc6f",
+  "sha256": "84558db53c44cf433fc9caa2f8d37789e33efcd44b2a764065a97fcf67356898",
   "gestore": "Comune di Marsala",
   "area": "Sicily / Marsala",
   "licenza": "",
-  "aggiornato": "2026-12-06",
+  "aggiornato": "2026-12-21",
   "validita_da": "2026-11-02",
   "validita_a": "2027-06-13",
-  "fermate": 572
+  "fermate": 574
  },
  "tld-47": {
   "sha256": "d8566713c270cc83b691bc46e3f2c6e26edac728de64004ab1f0f0d58b9674ae",
@@ -480,34 +460,34 @@
   "fermate": 2369
  },
  "tld-576": {
-  "sha256": "730a2a5e29ff10defd7b0094c65c7d2740b562368a2bd0644659a15530148716",
+  "sha256": "c8dd3f01df94599a6944818054553304299c1623389180812a9328b6341d95ce",
   "gestore": "CTM SpA Cagliari",
   "area": "Sardinia / Cagliari - Casteddu",
   "licenza": "",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-12-14",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-21",
   "validita_a": "2027-01-31",
   "fermate": 967
  },
  "tld-958": {
-  "sha256": "d83b72857f033b6d49d182c7a4c70b868904a96d46fa55f68fa9eb3abbbc7de6",
+  "sha256": "09914160fcb95ee754c9eba3ae7c93971be4a54ea9bba68da1d6a1fd6e5ee0c4",
   "gestore": "Azienda Mobilità e Trasporti",
   "area": "Liguria / Genoa",
   "licenza": "",
-  "aggiornato": "2026-12-14",
-  "validita_da": "2026-12-10",
-  "validita_a": "2027-01-29",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-17",
+  "validita_a": "2027-02-05",
   "fermate": 2751
  },
  "tld-4833": {
-  "sha256": "e7515c0f60b67d6f1eaface2be8e35f407a0368dad0de01d63fa31852d9f1355",
+  "sha256": "9ff1596fa8f22a0c7dd5869e8c8b11a3c7e6c494a0d1534124c0b7c211b5cd9c",
   "gestore": "Ente Autonomo Volturno  S.r.l., Prova",
   "area": "Campania / Naples",
   "licenza": "",
-  "aggiornato": "2026-12-06",
-  "validita_da": "2025-09-15",
-  "validita_a": "2030-12-31",
-  "fermate": 4210
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-11-01",
+  "validita_a": "2027-12-31",
+  "fermate": 4236
  },
  "tld-6952": {
   "sha256": "e22866a55f21886280299ef7a058ba1f366863a8cfd8e075dcde822031c67896",
@@ -949,16 +929,6 @@
   "validita_a": "2026-12-31",
   "fermate": 803
  },
- "tld-7005": {
-  "sha256": "c21c70f7e3f583dee024595d6edd6d5f44b30d08475992c5f8fb481256e722b5",
-  "gestore": "Trasporto Ferroviario Toscano",
-  "area": "Tuscany / Arezzo",
-  "licenza": "",
-  "aggiornato": "2026-12-06",
-  "validita_da": "2026-09-08",
-  "validita_a": "2026-12-12",
-  "fermate": 25
- },
  "tld-7006": {
   "sha256": "48333f0841b9f1a1d0116fc710f853df9cdecad7836066ad658f3854f8da8b05",
   "gestore": "Autolinee Toscane - Urbano Intercomunale Valdarno Aretino",
@@ -1058,5 +1028,175 @@
   "validita_da": "2026-11-27",
   "validita_a": "2026-12-31",
   "fermate": 1673
+ },
+ "mdb-3740": {
+  "sha256": "87c963290b8815fd966f7378b9dba13719dd4b07b1865f4e53631fa28f07ce89",
+  "gestore": "Azienda Napoletana Mobilità (ANM)",
+  "area": "Campania / Naples",
+  "licenza": "https://proxy.busone.app/anm/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-07",
+  "validita_a": "2026-12-31",
+  "fermate": 2369
+ },
+ "mdb-3743": {
+  "sha256": "832c5110e66cd800c32b62f1f4def395c0a725ce8dacf433c9f47dde7f5d19f4",
+  "gestore": "SIT Vallée (SVAP, Arriva Italia, VITA)",
+  "area": "Aosta Valley / Aosta",
+  "licenza": "https://proxy.busone.app/aosta/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-19",
+  "validita_a": "2026-12-27",
+  "fermate": 1258
+ },
+ "mdb-3746": {
+  "sha256": "bf01bc7f4648f282420c5f9cec404e3cd38dd1991c413eef39ff69899a8c9cb9",
+  "gestore": "Arriva Italia",
+  "area": "Lombardy / Cremona",
+  "licenza": "https://proxy.busone.app/arriva/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-08-28",
+  "validita_a": "2027-06-08",
+  "fermate": 4108
+ },
+ "mdb-3749": {
+  "sha256": "60eaa62d33e5cd08abc3b0513c5a1b05317d3b6cf7d27f36d366c5af6bb96b5e",
+  "gestore": "ASF Autolinee S.r.l.",
+  "area": "Lombardy / Como",
+  "licenza": "https://proxy.busone.app/asf/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-06-09",
+  "validita_a": "2027-06-08",
+  "fermate": 5612
+ },
+ "mdb-3752": {
+  "sha256": "68c6dd8ffb25d5bbd0d60f27fb612c63e01c553383119f72211e2ab129fc9a93",
+  "gestore": "Azienda Trasporti Verona (ATV)",
+  "area": "Veneto / Verona",
+  "licenza": "https://proxy.busone.app/atv/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-18",
+  "validita_a": "2027-01-17",
+  "fermate": 4294
+ },
+ "mdb-3755": {
+  "sha256": "cbcc9e982033e5fe30c988cdf1ead27afa54378438ccd856cef4bc13c92a3dce",
+  "gestore": "Autoguidovie S.p.A.",
+  "area": "Lombardy",
+  "licenza": "https://proxy.busone.app/autoguidovie/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-17",
+  "validita_a": "2027-12-17",
+  "fermate": 4205
+ },
+ "mdb-3758": {
+  "sha256": "ae37d603df8092e7478125acc09b63248f8e076a71c5f42757bfc6ad3636094f",
+  "gestore": "Brescia Trasporti S.p.A.",
+  "area": "Lombardy / Brescia",
+  "licenza": "https://proxy.busone.app/brescia/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-20",
+  "validita_a": "2027-02-28",
+  "fermate": 1300
+ },
+ "mdb-3761": {
+  "sha256": "bbca041beb5623cf32cf801072c9f1d071726de862677c15a7c811794681ce1d",
+  "gestore": "Regione Calabria (TPL Calabria)",
+  "area": "Calabria / Rende",
+  "licenza": "https://proxy.busone.app/calabria/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-01-01",
+  "validita_a": "2027-12-31",
+  "fermate": 6196
+ },
+ "mdb-3764": {
+  "sha256": "e30f252469e12d16ba00444533b0b38588411d02a24c32a3ea29f9e05fe449c1",
+  "gestore": "Contram Mobilità s.c.p.a.",
+  "area": "Marche / Macerata",
+  "licenza": "https://proxy.busone.app/contram/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-11-12",
+  "validita_a": "2027-03-31",
+  "fermate": 2198
+ },
+ "mdb-3767": {
+  "sha256": "ea5b38372198b6bd78d560d15bead1c3fcf4c566c2e32f41b4645d57f6752f11",
+  "gestore": "CO.S.MO. - Consorzio Stabile Siciliano Mobilità",
+  "area": "Sicily / Catania",
+  "licenza": "https://proxy.busone.app/cosmo/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-08-01",
+  "validita_a": "2027-07-31",
+  "fermate": 313
+ },
+ "mdb-3770": {
+  "sha256": "5d3d4a8e8ea92d6e8704b561acc963ddef796f8e64b5bc68beb25048b4851ab9",
+  "gestore": "Consorzio Trasporti e Mobilità (CTM Cagliari)",
+  "area": "Sardinia / Cagliari - Casteddu",
+  "licenza": "https://proxy.busone.app/ctm/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-20",
+  "validita_a": "2027-01-06",
+  "fermate": 962
+ },
+ "mdb-3773": {
+  "sha256": "0280eb4cf5bb708acbd6b131b4fd78982fae26451a2ee0361a309b9039c6c63e",
+  "gestore": "Dolomiti Bus S.p.A.",
+  "area": "Veneto / Belluno",
+  "licenza": "https://proxy.busone.app/dolomitibus/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-20",
+  "validita_a": "2027-01-03",
+  "fermate": 2125
+ },
+ "mdb-3776": {
+  "sha256": "4a06f53ab17e15a2ce486dcef633a1267ddb6b1e66d98448bdb79ab289c79aa8",
+  "gestore": "ATAF S.p.A. (Foggia)",
+  "area": "Apulia / Foggia",
+  "licenza": "https://proxy.busone.app/foggia/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-09-07",
+  "validita_a": "2027-06-05",
+  "fermate": 728
+ },
+ "mdb-3779": {
+  "sha256": "8249607727aca06b7523d56cd3ee20feb3d2304df9ab088a53d611ea4e16114a",
+  "gestore": "Azienda Trasporti Messina (ATM)",
+  "area": "Sicily / Messina",
+  "licenza": "https://proxy.busone.app/messina/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-08-01",
+  "validita_a": "2026-12-31",
+  "fermate": 1490
+ },
+ "mdb-3782": {
+  "sha256": "f46f4bd7953d7a8e2c8a33dbe858505f198d6b23d3030732c16694f434b85de8",
+  "gestore": "Regione Piemonte - TPL BIP",
+  "area": "Piemont / Asti",
+  "licenza": "https://proxy.busone.app/piemonte/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2025-01-10",
+  "validita_a": "2027-12-31",
+  "fermate": 23761
+ },
+ "mdb-3785": {
+  "sha256": "b1ac290c05f72dacb6bd972f2bbb0445bd7676e7166cc05e57670e7e9b6ba3f1",
+  "gestore": "Trasporto Passeggeri Emilia-Romagna (TPER)",
+  "area": "Emilia-Romagna / Bologna",
+  "licenza": "https://proxy.busone.app/tper/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-11-05",
+  "validita_a": "2027-06-05",
+  "fermate": 8773
+ },
+ "mdb-3791": {
+  "sha256": "2a2678e7b2ef9cf7df954547a02852c163514bf8bf33d07f986d29589b0aaafb",
+  "gestore": "AMTS Catania S.p.A.",
+  "area": "Sicily / Catania",
+  "licenza": "https://proxy.busone.app/amts/readme",
+  "aggiornato": "2026-12-21",
+  "validita_da": "2026-12-18",
+  "validita_a": "2027-01-10",
+  "fermate": 1399
  }
 }

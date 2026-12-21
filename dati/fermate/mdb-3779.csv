@@ -1,0 +1,1491 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3779,Azienda Trasporti Messina (ATM),1,DEP. ATM SpA,38.169375,15.545398,bus,2,1,2
+mdb-3779,Azienda Trasporti Messina (ATM),100,Caval.tti,38.1868,15.5597,bus,56,516,195
+mdb-3779,Azienda Trasporti Messina (ATM),1000,Rotond. Gr.atari,38.267,15.6339,bus,3,85,28
+mdb-3779,Azienda Trasporti Messina (ATM),1002,Pad. B-A,38.165043,15.53816,bus,1,90,0
+mdb-3779,Azienda Trasporti Messina (ATM),1003,Pad. A-F,38.1657,15.5379,bus,1,90,0
+mdb-3779,Azienda Trasporti Messina (ATM),1004,PS Ginecologico,38.165,15.537,bus,1,60,0
+mdb-3779,Azienda Trasporti Messina (ATM),1005,Pad. B,38.1641,15.537,bus,1,60,0
+mdb-3779,Azienda Trasporti Messina (ATM),1006,Pad. F,38.1661,15.537,bus,1,90,0
+mdb-3779,Azienda Trasporti Messina (ATM),1007,Pad. C,38.1665,15.5362,bus,1,90,0
+mdb-3779,Azienda Trasporti Messina (ATM),1008,Pad. D,38.1667,15.5352,bus,1,90,0
+mdb-3779,Azienda Trasporti Messina (ATM),1009,Pad. G-H,38.1642,15.5347,bus,1,60,0
+mdb-3779,Azienda Trasporti Messina (ATM),101,V. I Sett. -  INA,38.1888,15.5577,bus,42,260,112
+mdb-3779,Azienda Trasporti Messina (ATM),1010,Aular.,38.1668,15.5315,bus,1,60,0
+mdb-3779,Azienda Trasporti Messina (ATM),1011,Centro Congressi,38.1671,15.5303,bus,1,60,0
+mdb-3779,Azienda Trasporti Messina (ATM),1012,CLOPD,38.1676,15.5286,bus,1,60,0
+mdb-3779,Azienda Trasporti Messina (ATM),1013,P.zza Bisconte,38.1915,15.5361,bus,2,38,16
+mdb-3779,Azienda Trasporti Messina (ATM),1014,V. del Carmine,38.156,15.5393,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),102,Arcivescovado,38.1905,15.5561,bus,24,111,88
+mdb-3779,Azienda Trasporti Messina (ATM),103,Battisti-Università,38.1888,15.5539,bus,32,250,145
+mdb-3779,Azienda Trasporti Messina (ATM),104,C.Battisti- Seggiola,38.1862,15.5519,bus,23,164,73
+mdb-3779,Azienda Trasporti Messina (ATM),105,C.Battisti-S Antonio,38.1845,15.5505,bus,23,164,73
+mdb-3779,Azienda Trasporti Messina (ATM),106,CBattisti q Avignone,38.1828,15.5492,bus,22,134,73
+mdb-3779,Azienda Trasporti Messina (ATM),107,M.to Zaera,38.181436,15.548122,bus,22,134,73
+mdb-3779,Azienda Trasporti Messina (ATM),108,Colle Reale,38.1793,15.5472,bus,10,94,14
+mdb-3779,Azienda Trasporti Messina (ATM),109,Scuola Pirandello,38.177033,15.54594,bus,17,86,30
+mdb-3779,Azienda Trasporti Messina (ATM),110,Gr. Camposanto,38.1745,15.5445,bus,20,200,30
+mdb-3779,Azienda Trasporti Messina (ATM),1108,Colle Reale,38.1793,15.5471,bus,16,96,32
+mdb-3779,Azienda Trasporti Messina (ATM),111,San Cosimo,38.172744,15.543393,bus,20,200,30
+mdb-3779,Azienda Trasporti Messina (ATM),1112,Provinc.,38.1712,15.5428,bus,3,30,16
+mdb-3779,Azienda Trasporti Messina (ATM),1115,Stad. Celeste,38.164315,15.539488,bus,2,27,0
+mdb-3779,Azienda Trasporti Messina (ATM),1117,V. Bonino,38.166395,15.542046,bus,5,83,49
+mdb-3779,Azienda Trasporti Messina (ATM),1118,ATM V. La Farina,38.169452,15.544797,bus,7,93,49
+mdb-3779,Azienda Trasporti Messina (ATM),1119,S. Pietro e Paolo,38.171801,15.546995,bus,6,93,47
+mdb-3779,Azienda Trasporti Messina (ATM),112,Provinc.,38.1711,15.5425,bus,20,200,30
+mdb-3779,Azienda Trasporti Messina (ATM),1120,"Farina, inc. V. Roma",38.174799,15.549726,bus,6,93,47
+mdb-3779,Azienda Trasporti Messina (ATM),1121,"Farina,  V.le Europa",38.177912,15.552588,bus,6,93,47
+mdb-3779,Azienda Trasporti Messina (ATM),1124,"V. La Farina, Royal",38.184635,15.558708,bus,11,190,47
+mdb-3779,Azienda Trasporti Messina (ATM),1125,Staz. Centrale,38.185691,15.559906,bus,49,562,202
+mdb-3779,Azienda Trasporti Messina (ATM),1129,Cannizzaro-Tribunale,38.188947,15.552335,bus,7,66,14
+mdb-3779,Azienda Trasporti Messina (ATM),113,Palzzo Palano,38.1694,15.5415,bus,20,200,30
+mdb-3779,Azienda Trasporti Messina (ATM),1130,Cannizzaro - 166,38.189626,15.550471,bus,4,46,6
+mdb-3779,Azienda Trasporti Messina (ATM),1131,Cannizzaro - 231,38.190056,15.549079,bus,4,46,6
+mdb-3779,Azienda Trasporti Messina (ATM),1132,Cannizzaro - 252,38.190814,15.547457,bus,4,46,6
+mdb-3779,Azienda Trasporti Messina (ATM),1133,Umberto-Ortobotanico,38.192178,15.546679,bus,3,91,13
+mdb-3779,Azienda Trasporti Messina (ATM),1134,Umberto-Le Terrazze,38.193902,15.546456,bus,3,91,13
+mdb-3779,Azienda Trasporti Messina (ATM),1135,V.le P. Umberto - 38,38.19504,15.546721,bus,3,91,13
+mdb-3779,Azienda Trasporti Messina (ATM),1136,P Umberto-S. Camillo,38.193727,15.548136,bus,3,91,13
+mdb-3779,Azienda Trasporti Messina (ATM),1137,P. Umberto-Cristo Re,38.194701,15.549338,bus,3,91,13
+mdb-3779,Azienda Trasporti Messina (ATM),1138,P Umberto-Cristo Re,38.195863,15.551043,bus,3,91,13
+mdb-3779,Azienda Trasporti Messina (ATM),1139,P Umberto-V Grattoni,38.197483,15.549625,bus,3,91,13
+mdb-3779,Azienda Trasporti Messina (ATM),114,Carc. di Gazzi,38.1678,15.5406,bus,22,210,30
+mdb-3779,Azienda Trasporti Messina (ATM),1140,P. Umberto - 137,38.198101,15.547732,bus,3,91,13
+mdb-3779,Azienda Trasporti Messina (ATM),1141,V.le Boccetta - Archimede,38.1984,15.5475,bus,5,44,8
+mdb-3779,Azienda Trasporti Messina (ATM),1142,V.le Boccetta - 15,38.19826,15.548928,bus,5,44,8
+mdb-3779,Azienda Trasporti Messina (ATM),1143,Bocc-Buon Pastore,38.1981,15.5518,bus,5,44,8
+mdb-3779,Azienda Trasporti Messina (ATM),1144,V.le Boccetta - Palacultura,38.19784,15.553768,bus,6,52,8
+mdb-3779,Azienda Trasporti Messina (ATM),1145,Boccetta-V Romagnosi,38.197527,15.555268,bus,5,44,8
+mdb-3779,Azienda Trasporti Messina (ATM),115,Stad. Celeste,38.164258,15.539204,bus,23,266,30
+mdb-3779,Azienda Trasporti Messina (ATM),1154,Gazzi-Ov Policlinico,38.166505,15.536641,bus,6,94,8
+mdb-3779,Azienda Trasporti Messina (ATM),1155,V. Rosso da Messina,38.1672,15.5349,bus,2,34,16
+mdb-3779,Azienda Trasporti Messina (ATM),1156,VL Pirandello-f 1,38.1677,15.5336,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1157,VL Pirandello-f 2,38.1689,15.5319,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1158,V. Anfuso - fer. 1,38.169508,15.530806,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1159,V. Anfuso - fer. 2,38.1703,15.5287,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),116,V. Bonino Gazzetta,38.1643,15.5404,bus,25,293,79
+mdb-3779,Azienda Trasporti Messina (ATM),1160,V. Anfuso - fer. 3,38.171031,15.527019,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1161,"Rione Aldisio,Anfuso",38.171711,15.525396,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1163,Aldisio-G di Giov,38.1724,15.5268,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1165,Case Gialle,38.173325,15.523788,bus,2,30,0
+mdb-3779,Azienda Trasporti Messina (ATM),1167,ponte Autostrada,38.17491,15.519544,bus,2,30,0
+mdb-3779,Azienda Trasporti Messina (ATM),1169,Bordonaro-V.Comunale,38.1751,15.5176,bus,2,30,0
+mdb-3779,Azienda Trasporti Messina (ATM),117,V. Bonino,38.1662,15.5422,bus,25,293,79
+mdb-3779,Azienda Trasporti Messina (ATM),1173,C.se GESCAL - V. 30Q,38.172715,15.526395,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1174,C.se GESCAL-Str.30A,38.172418,15.523798,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1175,GESCAL174A V Allegra,38.17293,15.522028,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1176,C.se GESCAL -St.174A,38.1726,15.5208,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1177,GESCAL-V. C. Gescal,38.1719,15.5199,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1178,GESCAL-V.Comun fer.2,38.1709,15.5179,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1179,GESCAL-V.Comun fer.3,38.170373,15.518779,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),118,V. La Farina - ATM,38.168857,15.544589,bus,25,293,79
+mdb-3779,Azienda Trasporti Messina (ATM),1180,GESCAL-in Cda Baglio,38.169245,15.520434,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1181,"S.Fili,S.Giovannello",38.169195,15.519133,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1182,SFilippo-P.no Stella,38.1662,15.516,bus,3,31,24
+mdb-3779,Azienda Trasporti Messina (ATM),1183,S. Filippo Stella f1,38.1664,15.5181,bus,2,27,16
+mdb-3779,Azienda Trasporti Messina (ATM),1184,P.no Stella f2,38.1664,15.5188,bus,2,27,16
+mdb-3779,Azienda Trasporti Messina (ATM),1186,S.Filip-f1 Cimitero,38.165792,15.514043,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1187,S Filip-f 2 Cimitero,38.1659,15.5126,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1188,S. Filippo Sup.,38.166076,15.505438,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1189,S. Filippo Sup. -,38.1657,15.504,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),119,V.lafar. S Piet. e P,38.172322,15.547768,bus,18,152,62
+mdb-3779,Azienda Trasporti Messina (ATM),1192,"Gazzi,V. del Ciclo",38.167975,15.533951,bus,3,47,0
+mdb-3779,Azienda Trasporti Messina (ATM),1193,Largo Diogene n5,38.171046,15.533039,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),1196,Fond. Fucile - V.38A,38.1714,15.5316,bus,1,33,0
+mdb-3779,Azienda Trasporti Messina (ATM),1197,V. Socrate,38.171086,15.530433,bus,3,78,0
+mdb-3779,Azienda Trasporti Messina (ATM),1198,VSocrate-Sc Minutoli,38.172202,15.528611,bus,3,78,0
+mdb-3779,Azienda Trasporti Messina (ATM),120,V. La Farina-V. Roma,38.174964,15.550136,bus,18,152,62
+mdb-3779,Azienda Trasporti Messina (ATM),1201,"Bordonaro,V Comu n58",38.176432,15.52165,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1203,inc. Oglio Vecchio,38.175899,15.517279,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1204,Bord-V Cianciolo n90,38.176438,15.513482,bus,3,26,8
+mdb-3779,Azienda Trasporti Messina (ATM),1205,Bor-V Cianciolo n120,38.1769,15.5124,bus,3,19,16
+mdb-3779,Azienda Trasporti Messina (ATM),1206,Bor-V Cianciolo n178,38.177828,15.510769,bus,3,19,16
+mdb-3779,Azienda Trasporti Messina (ATM),1207,Bord-V Cianciolo n73,38.1797,15.5103,bus,3,21,16
+mdb-3779,Azienda Trasporti Messina (ATM),121,V.La Far-V. Salandra,38.1765,15.5515,bus,18,152,62
+mdb-3779,Azienda Trasporti Messina (ATM),122,V.L Farina-V. Trento,38.178886,15.55373,bus,21,156,78
+mdb-3779,Azienda Trasporti Messina (ATM),1220,V. del Santo - 105,38.173811,15.530746,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1221,V. del Santo - 222,38.173328,15.529187,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1222,V. del Santo - 288,38.17307,15.527275,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1228,V. del Santo- 442,38.176059,15.522798,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),123,L Farina-V. N. Bixio,38.180561,15.555262,bus,20,152,78
+mdb-3779,Azienda Trasporti Messina (ATM),1230,V. Comunale Bordo 84,38.176851,15.519501,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1232,V. Cumia - 23,38.1767,15.5126,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1233,V. Cumia Km 1 -000,38.173086,15.508119,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1234,V. Cumia Km 1-500,38.173922,15.503957,bus,1,0,8
+mdb-3779,Azienda Trasporti Messina (ATM),1235,VCumia-p.z Cumia Inf,38.1749,15.503,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1236,V. Cumia Km 1 -900,38.1741,15.5027,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1237,V. Cumia Km 2 -600,38.172075,15.502376,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1238,V. Cumia Km 3 -000,38.1715,15.5016,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1239,V. Cumia Km 3-200,38.172473,15.501522,bus,1,0,8
+mdb-3779,Azienda Trasporti Messina (ATM),123_EX,L Farina-V. N. Bixio,38.181522,15.556213,bus,2,4,0
+mdb-3779,Azienda Trasporti Messina (ATM),124,L Far V. XXVII Lugl,38.183213,15.557699,bus,20,180,68
+mdb-3779,Azienda Trasporti Messina (ATM),1240,V. Cumia Km 3 -350,38.1727,15.4999,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1244,Cesare Battisti-267,38.184645,15.550808,bus,12,201,43
+mdb-3779,Azienda Trasporti Messina (ATM),1246,V.T.Cannizz Forest,38.187424,15.555136,bus,17,245,69
+mdb-3779,Azienda Trasporti Messina (ATM),125,P.zzo Satellite,38.186077,15.560587,bus,15,190,46
+mdb-3779,Azienda Trasporti Messina (ATM),1254,V.le Europa 225,38.183615,15.541888,bus,1,34,0
+mdb-3779,Azienda Trasporti Messina (ATM),1255,V.Comunale Camaro-49,38.1862,15.5388,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1256,V.Comunale Camaro-89,38.1869,15.5366,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1257,VComunale Camaro-111,38.187126,15.535289,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1258,VComunale Camaro-139,38.187525,15.532256,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1259,Camaro-V. Polveriera,38.18796,15.530083,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),126,V. Dante- S. Cosimo,38.17285,15.545411,bus,11,141,16
+mdb-3779,Azienda Trasporti Messina (ATM),1260,Camaro-Sc Elementare,38.1885,15.5272,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1261,CamSup.re-P.zF Fazio,38.1894,15.5243,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1262,Camaro Sup.re - 13,38.1895,15.5215,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1263,Camaro Sup-res Archi,38.1906,15.52,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1264,Camaro Sup-c.da Luce,38.190901,15.518327,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1265,c.da Luce n. 10,38.190655,15.516354,bus,3,33,8
+mdb-3779,Azienda Trasporti Messina (ATM),1267,V.Gerobino Pilli-13,38.1841,15.541,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),1269,V.Gerobino Pilli-73,38.185463,15.538643,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),127,V.lla Dante- inc. V. Roosevelt,38.1742,15.5469,bus,11,141,16
+mdb-3779,Azienda Trasporti Messina (ATM),1270,Ger Pilli-Empetocle,38.1861,15.5373,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),1271,Ger Pilli-La Badessa,38.186224,15.535707,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),1272,V.Tommaso Fazello-11,38.1854,15.5346,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),1273,comp. Parco Serro,38.1842,15.5344,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),1274,comp. Alma Mater,38.183201,15.53515,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),1276,V.lla Contino,38.1814,15.536,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),1277,Petrazza-L.tto F 2,38.180917,15.538981,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),128,V.lla Dante,38.1754,15.5455,bus,11,237,0
+mdb-3779,Azienda Trasporti Messina (ATM),1280,Bisconte-Artiglieria,38.189622,15.537204,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1281,Bisc-V.Caltanissetta,38.1922,15.5332,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1282,Bisconte-ferrovia,38.1931,15.5322,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1283,Catarrat-V.Militare,38.19364,15.531642,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1284,V.Com Catarratti-12,38.1939,15.5279,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1285,Catarratti - 7,38.1941,15.526,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1286,Catarratti - 46,38.1954,15.5245,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1288,V.le Italia - 19,38.184974,15.542091,bus,3,75,13
+mdb-3779,Azienda Trasporti Messina (ATM),1289,V.le Italia - 53,38.185829,15.544138,bus,3,75,13
+mdb-3779,Azienda Trasporti Messina (ATM),129,V. T. Cann-Tribunale,38.188716,15.552834,bus,19,277,71
+mdb-3779,Azienda Trasporti Messina (ATM),1290,V.le Italia-V. Iceta,38.18635,15.546341,bus,3,75,13
+mdb-3779,Azienda Trasporti Messina (ATM),1291,V.le Italia - 129,38.187498,15.548361,bus,3,75,13
+mdb-3779,Azienda Trasporti Messina (ATM),1292,V.le Italia 44b,38.18944,15.546095,bus,3,75,13
+mdb-3779,Azienda Trasporti Messina (ATM),1293,V.le Italia -109 COT,38.190239,15.545021,bus,3,75,13
+mdb-3779,Azienda Trasporti Messina (ATM),1295,P. Cas-Orto Botanico,38.191936,15.545507,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),1296,P.Castelli-V.Turiano,38.192828,15.543773,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),1297,V. P. Castelli - 134,38.1937,15.5421,bus,1,3,0
+mdb-3779,Azienda Trasporti Messina (ATM),1298,Città del Ragazzo,38.1947,15.5406,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),1299,S.Maria delle Grazie,38.195906,15.539176,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),130,Cannizzaro- 166,38.189722,15.550597,bus,4,47,6
+mdb-3779,Azienda Trasporti Messina (ATM),1301,V Taormina-Policlini,38.1621,15.5384,bus,17,199,71
+mdb-3779,Azienda Trasporti Messina (ATM),1303,"Via Adolfo Celi, 35",38.1596,15.5354,bus,15,166,71
+mdb-3779,Azienda Trasporti Messina (ATM),1305,"Via Adolfo Celi, 63",38.1583,15.5344,bus,15,166,71
+mdb-3779,Azienda Trasporti Messina (ATM),1307,"Via Adolfo Celi, 135",38.1545,15.5316,bus,15,166,71
+mdb-3779,Azienda Trasporti Messina (ATM),1309,"Via Adolfo Celi, 159",38.1531,15.5308,bus,16,180,71
+mdb-3779,Azienda Trasporti Messina (ATM),1311,"Via Adolfo Celi, 209",38.1513,15.5299,bus,15,166,71
+mdb-3779,Azienda Trasporti Messina (ATM),1312,Contes SS114 Km4800,38.147391,15.527377,bus,12,122,61
+mdb-3779,Azienda Trasporti Messina (ATM),1313,Pist- Isola Ecolog,38.146226,15.526555,bus,13,139,61
+mdb-3779,Azienda Trasporti Messina (ATM),1314,Pist.nia- Poste,38.1432,15.52498,bus,12,122,61
+mdb-3779,Azienda Trasporti Messina (ATM),1315,Bv Lard SS114 Km5000,38.141113,15.524214,bus,12,122,61
+mdb-3779,Azienda Trasporti Messina (ATM),1317,Trem.- SS114 Km6000,38.1387,15.5234,bus,10,104,55
+mdb-3779,Azienda Trasporti Messina (ATM),1318,Trem.ri- C Commerc.,38.136793,15.52263,bus,10,104,55
+mdb-3779,Azienda Trasporti Messina (ATM),132,Cannizzaro- 252,38.1909,15.5476,bus,4,47,6
+mdb-3779,Azienda Trasporti Messina (ATM),1320,Port. Trem.ri,38.131015,15.52166,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),1321,Trem SS114 Km 7-200,38.12787,15.520018,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),1322,Tremest SS114 Km7600,38.1256,15.5188,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),1323,M.li M- SS114 Km7900,38.124587,15.518086,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),1324,Mil M- SS114 Km 8300,38.121183,15.514786,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),1325,B.vio  M.li Mar,38.1193,15.5138,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),1326,M.li M- SS114Km 8900,38.1185,15.5131,bus,10,97,55
+mdb-3779,Azienda Trasporti Messina (ATM),1327,M.li Mar- Depuratore,38.1156,15.5112,bus,10,97,55
+mdb-3779,Azienda Trasporti Messina (ATM),1328,M.li - SS114 Km9550,38.1104,15.5096,bus,10,108,55
+mdb-3779,Azienda Trasporti Messina (ATM),1329,M.li M- B.vio Galati,38.1084,15.5083,bus,10,98,55
+mdb-3779,Azienda Trasporti Messina (ATM),133,P. Umb. Ortobotanico,38.192121,15.5467,bus,3,58,13
+mdb-3779,Azienda Trasporti Messina (ATM),1330,M.li M- FFSS Galati,38.1052,15.5064,bus,10,98,55
+mdb-3779,Azienda Trasporti Messina (ATM),1331,S. Mar SS114 Km10900,38.0976,15.5049,bus,10,110,55
+mdb-3779,Azienda Trasporti Messina (ATM),1332,S. Mar SS114 Km11200,38.094892,15.503831,bus,10,99,55
+mdb-3779,Azienda Trasporti Messina (ATM),1333,S. Mar SS114 Km12000,38.088701,15.501293,bus,10,138,49
+mdb-3779,Azienda Trasporti Messina (ATM),1334,S. Mar SS114 Km12400,38.0858,15.4988,bus,10,189,57
+mdb-3779,Azienda Trasporti Messina (ATM),1335,S Marg SS114 Km12800,38.083907,15.497199,bus,8,119,57
+mdb-3779,Azienda Trasporti Messina (ATM),1336,S.Marg SS114 Km13000,38.080904,15.495303,bus,7,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),1337,BrigaM SS114 Km13300,38.078805,15.494595,bus,7,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),1338,Br Mar SS114 Km13550,38.076398,15.493714,bus,7,102,53
+mdb-3779,Azienda Trasporti Messina (ATM),1339,Br Mar SS114 Km13900,38.074408,15.492668,bus,7,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),134,P.Umb. - Le Terrazze,38.193908,15.54657,bus,3,58,13
+mdb-3779,Azienda Trasporti Messina (ATM),1340,BrigaM SS114 Km14100,38.072434,15.491069,bus,7,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),1341,G Mar SS114 Km 14300,38.0693,15.4863,bus,7,107,53
+mdb-3779,Azienda Trasporti Messina (ATM),1342,GiamM SS114 Km 14800,38.0683,15.485,bus,7,107,53
+mdb-3779,Azienda Trasporti Messina (ATM),1343,G. Mar SS114Km 15000,38.067035,15.483177,bus,7,107,53
+mdb-3779,Azienda Trasporti Messina (ATM),1344,Giamp.-Biv Giamp Sup,38.0652,15.4811,bus,6,99,53
+mdb-3779,Azienda Trasporti Messina (ATM),1345,Giamp.- Staz.FFSS,38.0639,15.4794,bus,6,100,53
+mdb-3779,Azienda Trasporti Messina (ATM),1346,Giamp.-SP33 Km 0-500,38.0613,15.4782,bus,6,100,53
+mdb-3779,Azienda Trasporti Messina (ATM),1347,Giamp. SP33 Km 0-700,38.062023,15.47643,bus,6,100,53
+mdb-3779,Azienda Trasporti Messina (ATM),1348,Giamp. SP33 Km 0-900,38.0632,15.4745,bus,6,100,53
+mdb-3779,Azienda Trasporti Messina (ATM),135,V.le P. Umberto- 38,38.19497,15.546631,bus,3,58,13
+mdb-3779,Azienda Trasporti Messina (ATM),1351,G Sup -SP33 Km 1 800,38.0697,15.468,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1352,G. Sup. SP33 Km 2500,38.072339,15.46127,bus,3,12,6
+mdb-3779,Azienda Trasporti Messina (ATM),1353,G. Sup.-SP33 Km 2900,38.0719,15.4643,bus,3,12,6
+mdb-3779,Azienda Trasporti Messina (ATM),1354,G. Sup.-SP33 Km 3100,38.0717,15.4664,bus,3,12,6
+mdb-3779,Azienda Trasporti Messina (ATM),1355,Giamp. Sup -Cimitero,38.0745,15.4602,bus,3,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),1356,B.vio  Molino,38.0756,15.4587,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1357,Molino,38.0751,15.455,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1358,Molino -SP33 Km 4600,38.0745,15.4535,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),1359,Altolia-SP33 Km 5000,38.076,15.4486,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),136,P.Umb.-S. Camillo,38.193683,15.54796,bus,3,58,13
+mdb-3779,Azienda Trasporti Messina (ATM),1360,Altolia-SP33 Km 5350,38.0768,15.4462,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1362,S Prov.le 34 -fer. 1,38.072114,15.484018,bus,3,10,6
+mdb-3779,Azienda Trasporti Messina (ATM),1363,S. Prov.le 34-fer. 2,38.0747,15.4824,bus,3,16,6
+mdb-3779,Azienda Trasporti Messina (ATM),1364,S Prov.le 34- fer. 3,38.0766,15.4813,bus,3,16,6
+mdb-3779,Azienda Trasporti Messina (ATM),1366,BrigaSup.,38.0778,15.4737,bus,3,10,6
+mdb-3779,Azienda Trasporti Messina (ATM),1368,C.da Runci,38.0835,15.4961,bus,4,20,4
+mdb-3779,Azienda Trasporti Messina (ATM),1369,Sc Agraria Calonero,38.081232,15.494603,bus,4,20,4
+mdb-3779,Azienda Trasporti Messina (ATM),137,P. Umb.- Cristo Re,38.194676,15.549456,bus,3,58,13
+mdb-3779,Azienda Trasporti Messina (ATM),1370,P.teSch- SP35 Km200,38.0809,15.4927,bus,4,20,4
+mdb-3779,Azienda Trasporti Messina (ATM),1371,P.teSchi-SP35 Km550,38.0818,15.4883,bus,4,20,4
+mdb-3779,Azienda Trasporti Messina (ATM),1372,P.Schiavo-SP35 Km650,38.082,15.4874,bus,4,20,4
+mdb-3779,Azienda Trasporti Messina (ATM),1373,PSchiavo-SP35 Km1300,38.0799,15.4912,bus,4,20,4
+mdb-3779,Azienda Trasporti Messina (ATM),1375,Cuppari -SP35 Km2630,38.0781,15.4881,bus,4,20,4
+mdb-3779,Azienda Trasporti Messina (ATM),1376,PSchiavo-SP35 Km3000,38.0796,15.4853,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),1377,P.Schiavo- Km3200,38.0794,15.4825,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),1378,P.teSchiavo-Km 4800,38.0813,15.4757,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),1379,P.teSchiavo-Km 5100,38.083,15.4743,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),138,P. Umb- Sacrario,38.1958,15.551,bus,3,58,13
+mdb-3779,Azienda Trasporti Messina (ATM),1380,P.teSchiavo-Km 5500,38.083356,15.471043,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),1382,P.teSchiavo -Km 6200,38.0845,15.4637,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),1383,P.teSchiavo-Km 6450,38.0848,15.4621,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),1384,P.teSchiavo-Km 6750,38.0867,15.4608,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),1385,P.teSchiavo-Km 6900,38.0867,15.4598,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),1388,S.Margh -V.Nazionale,38.0951,15.5029,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),1389,S. Margh-SP36 Km 140,38.0962,15.5016,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),139,P. Umb- V. Grattoni,38.197546,15.549622,bus,3,58,13
+mdb-3779,Azienda Trasporti Messina (ATM),1390,S. Margh-SP36 Km 450,38.0978,15.4988,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),1391,"S. Margh, SP36 Km630",38.098795,15.497132,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),1392,S. Margh-SP36 Km800,38.0994,15.4955,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),1393,S.Stef M-SP36 Km 900,38.1,15.4948,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),1394,S.Stef M-SP36 Km1000,38.1011,15.4932,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),1395,S.Stef M-SP36 Km1300,38.1017,15.4909,bus,3,21,6
+mdb-3779,Azienda Trasporti Messina (ATM),1396,S.Stef M-SP36 Km1550,38.1012,15.4881,bus,3,21,6
+mdb-3779,Azienda Trasporti Messina (ATM),1397,S.Stef M-SP36 Km1800,38.1021,15.4859,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),1398,S.Stef M-SP36 Km2000,38.1019,15.4838,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),1399,SP36 Km 2150,38.101,15.4828,bus,3,24,6
+mdb-3779,Azienda Trasporti Messina (ATM),140,V.le P. Umberto- 137,38.198147,15.547778,bus,3,58,13
+mdb-3779,Azienda Trasporti Messina (ATM),1401,G S.Anna-VComunale,38.108758,15.506675,bus,2,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),1402,Gal-V.Comunale n.18,38.109372,15.504305,bus,2,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),1403,GS. Anna-V.Comunale,38.1102,15.5029,bus,2,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),1404,GS. Anna-V. Comunale,38.1111,15.4995,bus,2,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),1405,GS.Anna V.Comunale82,38.112441,15.498072,bus,2,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),1407,MS. Marco-SP38 Km150,38.1194,15.5116,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1408,MS. Marco-SP38 Km390,38.1199,15.5092,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1409,"MS. Marco,SP38 Km600",38.120997,15.507424,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),141,Boccetta- Archimede,38.198606,15.547473,bus,4,43,8
+mdb-3779,Azienda Trasporti Messina (ATM),1410,MS. Marco-SP38 Km930,38.120629,15.50532,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1411,MS Marco-SP38 Km1100,38.121458,15.50489,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1412,MS Marco-SP38 Km1200,38.122428,15.503097,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1413,MS Marco-SP38 Km1500,38.1218,15.5014,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1414,MS Marco-SP38 Km2200,38.123325,15.495633,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1415,MS Marco-SP38 Km2400,38.1237,15.4936,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1416,MS PietroSP38 Km2600,38.124422,15.491209,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1417,MS. Piet-SP38 Km2700,38.1246,15.4904,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1418,"MSPietro,SP38 Km2900",38.126199,15.489144,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),1419,MS Pietro SP38Km3000,38.1265,15.4883,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),142,V.le Boccetta- 15,38.198436,15.548993,bus,4,43,8
+mdb-3779,Azienda Trasporti Messina (ATM),1421,Lard Inf.-SP39 Km50,38.1396,15.5227,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1422,Lard Inf.-SP39 Km360,38.1399,15.5192,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1423,Lard Inf.-SP39 Km800,38.1414,15.5163,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1424,Lard Inf-SP39 Km1470,38.141417,15.511753,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1425,Lard Inf-SP39 Km1600,38.1411,15.5068,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1426,Lard Inf-SP39 Km1800,38.141009,15.504276,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1427,Lard Inf-SP39 Km2100,38.1417,15.5034,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1428,Lard Inf-SP39 Km2300,38.1413,15.5019,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1429,Lard Inf-SP39 Km2500,38.141838,15.500375,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),143,Bocc-Buon Pastore,38.198216,15.55171,bus,4,43,8
+mdb-3779,Azienda Trasporti Messina (ATM),1430,Larderia-Km 2700,38.1432,15.4996,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1431,Larderia Km 3000,38.141968,15.497368,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1432,Larderia-Km 3300,38.141859,15.495274,bus,1,0,6
+mdb-3779,Azienda Trasporti Messina (ATM),1433,Larderia-Km 3500,38.1398,15.4958,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1434,Larderia-Km 3700,38.13903,15.495011,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1435,Larderia-Km 3800,38.1383,15.4951,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1436,Larderia-Km 4000,38.137,15.494,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1437,Larderia-Km 4500,38.1358,15.4914,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1438,Larderia Km 4900,38.133754,15.490642,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1439,Larderia Km 5100,38.133305,15.489486,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),144,Boccetta-Palacultura,38.198157,15.553163,bus,5,51,8
+mdb-3779,Azienda Trasporti Messina (ATM),1440,Tipoldo-Km 5700,38.13191,15.485891,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1442,V. Comunale Km 150,38.1449,15.5237,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),1443,Zafferia-Com Km 460,38.146318,15.520863,bus,1,0,11
+mdb-3779,Azienda Trasporti Messina (ATM),1444,V. Comunale Km 650,38.1473,15.5189,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),1445,V. Comunale Km 840,38.1476,15.5169,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),1446,V. Comunale Km 980,38.147942,15.515051,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),1447,V. Comunale Km 1400,38.150021,15.511695,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),1448,V. Comunale Km 1800,38.152665,15.508683,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),1449,Zafferia-C Popolari,38.153444,15.50965,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),145,Boccetta-V.Romagnosi,38.197657,15.555359,bus,4,43,8
+mdb-3779,Azienda Trasporti Messina (ATM),1450,Zafferia- 2-000,38.152857,15.507224,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),1452,St.Com S.Lucia Km140,38.1498,15.5272,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),1453,St.Com S.Lucia Km400,38.151142,15.525135,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),1454,St.Com S.Lucia Km550,38.1525,15.525,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),1455,St. Com SLucia Km800,38.1542,15.5243,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),1456,S.Lucia-Scuola Elem.,38.15495,15.523033,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),1457,StCom SLucia Km1100,38.156144,15.521976,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),1458,S.Lucia Km 300,38.1503,15.5255,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),1459,Militare-Arcobaleno,38.155,15.5191,bus,2,12,10
+mdb-3779,Azienda Trasporti Messina (ATM),146,Garibaldi- is. 371,38.1965,15.5571,bus,31,359,94
+mdb-3779,Azienda Trasporti Messina (ATM),1462,Militare-Arcobaleno,38.1559,15.5142,bus,2,12,10
+mdb-3779,Azienda Trasporti Messina (ATM),1463,Strada Com. S Lucia,38.158131,15.516232,bus,2,25,0
+mdb-3779,Azienda Trasporti Messina (ATM),1464,S.Com S.Lucia Km2000,38.160422,15.515518,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),1465,S Com SLucia Km2300,38.16196,15.512705,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),1466,SFilippo i-V.Libertà,38.16248,15.51222,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),1467,SFili i-VLibertà n37,38.162795,15.511022,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),1468,SFili-VLibertà n69,38.1631,15.51,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),147,P.zza Unione Europea,38.1935,15.5568,bus,31,359,94
+mdb-3779,Azienda Trasporti Messina (ATM),1470,Ch. Sant. Lucia,38.156722,15.52016,bus,1,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),1471,"Via Cariddi, 34",38.156206,15.518585,bus,1,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),1472,"S.da Comunale,  37",38.157305,15.516842,bus,1,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),1473,S Milit P.no di Zona,38.1553,15.5135,bus,2,54,20
+mdb-3779,Azienda Trasporti Messina (ATM),1478,Fratelli Di Mari-f 1,38.204056,15.555761,bus,2,57,0
+mdb-3779,Azienda Trasporti Messina (ATM),1479,fratelli di Mari-f 2,38.203768,15.553493,bus,2,57,0
+mdb-3779,Azienda Trasporti Messina (ATM),148,C Battisti p Lepanto,38.191548,15.556222,bus,10,145,57
+mdb-3779,Azienda Trasporti Messina (ATM),1480,Torrente Trapani - 6,38.204707,15.550547,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),1481,Torrente Trapani-16,38.204959,15.549047,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),1482,Torrente Trapani-34,38.205334,15.547286,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),1483,Torrente Trapani-40,38.205753,15.545773,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),1484,Città Nuova-fer.1,38.206326,15.543193,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),1485,Città   Nuova fer.2,38.2067,15.5401,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),1487,R. Livatino - V. 1A,38.1525,15.5295,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),1488,R. Livatino - V. 17R,38.1534,15.5287,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),1489,R Livatino-Gelsomini,38.1547,15.5285,bus,1,5,0
+mdb-3779,Azienda Trasporti Messina (ATM),149,P.zza Repubblica,38.18588,15.559806,bus,1,9,0
+mdb-3779,Azienda Trasporti Messina (ATM),1491,V. degli Agrumi,38.152995,15.526926,bus,1,9,0
+mdb-3779,Azienda Trasporti Messina (ATM),1494,V. Calispera - 2,38.1523,15.5333,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),1495,Scuola D'Acquisto,38.150951,15.532375,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),1496,V. Calispera - 41,38.15,15.5316,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),1497,V. Beatrice - 55,38.149,15.533,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),1498,V. Beatrice - 22,38.150187,15.533494,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),150,Dogana,38.188316,15.559119,bus,1,9,0
+mdb-3779,Azienda Trasporti Messina (ATM),1500,P Castelli-G Versaci,38.196222,15.537265,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),1501,Sp 42-V Pietra Santa,38.1927,15.5382,bus,3,33,12
+mdb-3779,Azienda Trasporti Messina (ATM),151,Aliscafi,38.188166,15.559645,bus,1,9,0
+mdb-3779,Azienda Trasporti Messina (ATM),1510,Cavour- Maurolico,38.192014,15.553077,bus,4,20,8
+mdb-3779,Azienda Trasporti Messina (ATM),1511,Cavour-S. Antonio,38.195015,15.554941,bus,4,20,8
+mdb-3779,Azienda Trasporti Messina (ATM),1513,C.so Cavour- 205,38.196685,15.555936,bus,4,20,8
+mdb-3779,Azienda Trasporti Messina (ATM),1517,Giostra-S. Orsola,38.2069,15.5575,bus,10,63,18
+mdb-3779,Azienda Trasporti Messina (ATM),1518,Giostra-G. Alibrandi,38.208423,15.554751,bus,10,63,18
+mdb-3779,Azienda Trasporti Messina (ATM),1519,Regina Elena  51,38.209497,15.55512,bus,5,91,21
+mdb-3779,Azienda Trasporti Messina (ATM),152,V Arrosto-Giadinetto,38.1661,15.5391,bus,5,38,8
+mdb-3779,Azienda Trasporti Messina (ATM),1520,Reg Elena-Ogliastri,38.209107,15.557883,bus,5,91,21
+mdb-3779,Azienda Trasporti Messina (ATM),1521,Regina Elena- 38,38.210811,15.559904,bus,5,91,21
+mdb-3779,Azienda Trasporti Messina (ATM),1522,V.le Reg Elena 117,38.212239,15.559508,bus,5,91,21
+mdb-3779,Azienda Trasporti Messina (ATM),1523,"Via L. Sciascia, 4",38.2138,15.5576,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1524,V. Pola- 30,38.208196,15.560535,bus,16,154,56
+mdb-3779,Azienda Trasporti Messina (ATM),1527,"Via L. Sciascia, 31",38.218406,15.553212,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1528,V. L. Sciascia - V. Olimpia,38.2197,15.553,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1529,V. Olimpia - coop. Iride 83,38.217845,15.555111,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),153,Ovest Policlinico,38.1665,15.5371,bus,5,65,8
+mdb-3779,Azienda Trasporti Messina (ATM),1530,V. Olimpia,38.217178,15.557689,bus,2,8,8
+mdb-3779,Azienda Trasporti Messina (ATM),1531,Cappellani-V Olimpia,38.216736,15.558494,bus,2,8,8
+mdb-3779,Azienda Trasporti Messina (ATM),1532,Cappellani-c Grifone,38.2175,15.5594,bus,2,8,8
+mdb-3779,Azienda Trasporti Messina (ATM),1533,V.co Anastasi,38.2196,15.5573,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),1534,Leonardi-scuola ele,38.221,15.5577,bus,2,10,0
+mdb-3779,Azienda Trasporti Messina (ATM),1535,"Via Leonardi, 42",38.22203,15.557002,bus,2,10,0
+mdb-3779,Azienda Trasporti Messina (ATM),1536,V. Fiore-ist. Basile,38.224705,15.556718,bus,2,19,0
+mdb-3779,Azienda Trasporti Messina (ATM),1537,V. G. A. Bosurgi- 7,38.226469,15.555266,bus,3,28,0
+mdb-3779,Azienda Trasporti Messina (ATM),1538,Bosurgi-comp. Eolo,38.2272,15.5565,bus,2,19,0
+mdb-3779,Azienda Trasporti Messina (ATM),1539,Bosurgi-largo Citola,38.2285,15.5565,bus,3,28,0
+mdb-3779,Azienda Trasporti Messina (ATM),1540,C.da Citola- 20,38.229239,15.5555,bus,4,38,14
+mdb-3779,Azienda Trasporti Messina (ATM),1541,SP44- C.da Citola,38.230785,15.555625,bus,4,38,14
+mdb-3779,Azienda Trasporti Messina (ATM),1542,C.da Sorba,38.232707,15.5548,bus,4,38,14
+mdb-3779,Azienda Trasporti Messina (ATM),1543,SP44 rif. La Sterza,38.234696,15.553756,bus,4,35,14
+mdb-3779,Azienda Trasporti Messina (ATM),1544,C Italia Aldebaran,38.2366,15.5532,bus,4,35,14
+mdb-3779,Azienda Trasporti Messina (ATM),1545,SP44 - Campo Italia coop. Le Tuie,38.2369,15.5538,bus,4,35,14
+mdb-3779,Azienda Trasporti Messina (ATM),1546,C Italia coop Athena,38.2371,15.5543,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),1547,C Italia comp Italia,38.238753,15.554257,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),1548,SP44 - 16,38.2374,15.5566,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),1553,V.le Giostra,38.2066,15.5589,bus,22,223,76
+mdb-3779,Azienda Trasporti Messina (ATM),1554,Libertà-S. Francesco,38.208689,15.560919,bus,5,36,20
+mdb-3779,Azienda Trasporti Messina (ATM),1555,V.le Libertà-Caronte,38.2109,15.5611,bus,21,223,76
+mdb-3779,Azienda Trasporti Messina (ATM),1556,V.le Libertà-  Ringo,38.213529,15.562219,bus,22,223,76
+mdb-3779,Azienda Trasporti Messina (ATM),1557,V.le  Libertà- Museo,38.216567,15.564417,bus,22,223,76
+mdb-3779,Azienda Trasporti Messina (ATM),1558,Annunziata-V. Luce,38.218116,15.56477,bus,10,126,54
+mdb-3779,Azienda Trasporti Messina (ATM),1559,Annunziata- S. Elena,38.21847,15.562922,bus,9,88,32
+mdb-3779,Azienda Trasporti Messina (ATM),156,VL Pirandello- f 1,38.167761,15.533717,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1560,V.le Annunziata - 14,38.2188,15.5612,bus,7,56,26
+mdb-3779,Azienda Trasporti Messina (ATM),1561,V.le Annunziata - 29,38.219,15.5591,bus,7,56,26
+mdb-3779,Azienda Trasporti Messina (ATM),1562,V.le Annunziata - 44,38.2195,15.5579,bus,7,56,26
+mdb-3779,Azienda Trasporti Messina (ATM),1564,V. Fiore,38.221258,15.558414,bus,2,19,0
+mdb-3779,Azienda Trasporti Messina (ATM),1565,Fiore-Padre Pio,38.222902,15.559577,bus,2,19,0
+mdb-3779,Azienda Trasporti Messina (ATM),1566,Fiore- I Falchi,38.2238,15.559,bus,2,19,0
+mdb-3779,Azienda Trasporti Messina (ATM),1567,Militare C Italia 1,38.228498,15.555322,bus,2,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),1568,Militare C Italia 2,38.228098,15.554025,bus,2,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),1569,Militare C Italia 3,38.227,15.5542,bus,2,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),157,VL Pirandello-f 2,38.168905,15.532031,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1570,SP44- V. A. Giuffrè,38.22576,15.553433,bus,4,41,14
+mdb-3779,Azienda Trasporti Messina (ATM),1571,V.le Annunziata - scuola E. Vittorini,38.2238,15.5533,bus,5,46,18
+mdb-3779,Azienda Trasporti Messina (ATM),1572,SS. Annunziata - 414,38.223635,15.552849,bus,4,42,22
+mdb-3779,Azienda Trasporti Messina (ATM),1573,SS. Annunziata - c.da Conte,38.2244,15.5515,bus,4,42,22
+mdb-3779,Azienda Trasporti Messina (ATM),1576,V. Annunziata 101a- sc. Elementare,38.222162,15.553996,bus,5,46,18
+mdb-3779,Azienda Trasporti Messina (ATM),1577,V. Annunziata 85 - Ch. SS. Annunziata,38.2209,15.5557,bus,5,46,18
+mdb-3779,Azienda Trasporti Messina (ATM),1578,V. Annunziata 69,38.2199,15.5572,bus,5,46,18
+mdb-3779,Azienda Trasporti Messina (ATM),1579,Piazza d'Armi,38.19333,15.537681,bus,1,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),158,V. Anfuso- fer. 1,38.169614,15.530718,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1582,R Elena-S. Licandro,38.213873,15.558702,bus,2,72,13
+mdb-3779,Azienda Trasporti Messina (ATM),1583,R Elena-Cappellani,38.21436,15.561504,bus,2,72,13
+mdb-3779,Azienda Trasporti Messina (ATM),1584,Reg Elena - 363,38.216,15.5619,bus,2,72,13
+mdb-3779,Azienda Trasporti Messina (ATM),1585,R Elena-S. Elena,38.218,15.5618,bus,2,72,13
+mdb-3779,Azienda Trasporti Messina (ATM),1587,R Margh-Osservatorio,38.2008,15.5529,bus,6,111,21
+mdb-3779,Azienda Trasporti Messina (ATM),1588,R Margh-Lourdes,38.2026,15.5519,bus,6,111,21
+mdb-3779,Azienda Trasporti Messina (ATM),1589,Regina Margherita 63,38.204,15.5511,bus,6,111,21
+mdb-3779,Azienda Trasporti Messina (ATM),159,V. Anfuso- fer. 2,38.170434,15.528732,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1590,R Margh-Ignatianum,38.205598,15.552489,bus,6,111,21
+mdb-3779,Azienda Trasporti Messina (ATM),1592,V.le Regina Margh 87,38.2051,15.5544,bus,4,39,8
+mdb-3779,Azienda Trasporti Messina (ATM),1593,R Margh 87a,38.20625,15.552957,bus,6,111,21
+mdb-3779,Azienda Trasporti Messina (ATM),1594,Elena 10-S Domenico,38.207533,15.553039,bus,6,111,21
+mdb-3779,Azienda Trasporti Messina (ATM),1596,V.le Regina Elena - 61,38.208316,15.553724,bus,6,111,21
+mdb-3779,Azienda Trasporti Messina (ATM),160,V. Anfuso- fer. 3,38.1711,15.5271,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1601,V.le Giostra - V. Adamello,38.211508,15.546507,bus,11,83,18
+mdb-3779,Azienda Trasporti Messina (ATM),1602,V.le Giostra - 73,38.2122,15.545,bus,11,83,18
+mdb-3779,Azienda Trasporti Messina (ATM),1603,V.le Giostra - Sal. Curcuruto,38.213,15.5422,bus,11,83,18
+mdb-3779,Azienda Trasporti Messina (ATM),1604,V.le Giostra - Ch. Maria di Gesù,38.213774,15.539546,bus,10,63,18
+mdb-3779,Azienda Trasporti Messina (ATM),1605,V.le Giostra - V. S. Jachiddu,38.2146,15.5377,bus,9,52,16
+mdb-3779,Azienda Trasporti Messina (ATM),1606,V.le Giostra- 84,38.216442,15.53481,bus,9,51,16
+mdb-3779,Azienda Trasporti Messina (ATM),1607,V.le Giostra- C.sette Ritiro,38.219414,15.531923,bus,9,52,16
+mdb-3779,Azienda Trasporti Messina (ATM),1608,V.le Giostra - svincolo Autostrada,38.221004,15.530021,bus,9,52,16
+mdb-3779,Azienda Trasporti Messina (ATM),1609,Ch. di S. Michele,38.221718,15.527794,bus,6,41,16
+mdb-3779,Azienda Trasporti Messina (ATM),161,Rione Aldisio-Anfuso,38.171761,15.525459,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1610,SP50 Torr.nte S. Michele,38.223481,15.526926,bus,6,41,10
+mdb-3779,Azienda Trasporti Messina (ATM),1611,S. Michele,38.226557,15.526415,bus,5,26,10
+mdb-3779,Azienda Trasporti Messina (ATM),1612,R. Margh-Villa Salus,38.199522,15.549449,bus,6,111,21
+mdb-3779,Azienda Trasporti Messina (ATM),162,Aldisio-VG Giovanni,38.1722,15.5271,bus,2,17,8
+mdb-3779,Azienda Trasporti Messina (ATM),1635,Ch. Ritiro,38.2133,15.5381,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1636,V. Palermo - 690,38.213,15.5375,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1637,V. Palermo - 587,38.213411,15.535601,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1638,V. Palermo - 754,38.213119,15.53189,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1639,V. Palermo - 731,38.212278,15.528413,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),164,Bordonar Case Gialle,38.173461,15.523517,bus,2,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),1640,V. Palermo- 846,38.211248,15.52651,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1641,SS113- 1,38.209563,15.526011,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1642,SS113 - 906,38.2075,15.5246,bus,1,11,0
+mdb-3779,Azienda Trasporti Messina (ATM),1643,SS113 - B.vio  Noviziato Casazza,38.2032,15.5228,bus,3,19,2
+mdb-3779,Azienda Trasporti Messina (ATM),1644,SS113 - Centro Neurolesi,38.2066,15.5199,bus,3,19,2
+mdb-3779,Azienda Trasporti Messina (ATM),1645,SS113 - Centro Neurolesi Ospes,38.207711,15.51757,bus,3,19,2
+mdb-3779,Azienda Trasporti Messina (ATM),1646,SS113 - Quattro Strade,38.2157,15.5059,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1647,SS113 - Loc.nda 1,38.2295,15.4977,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1648,SS113 - Loc.nda 2,38.229956,15.495807,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1649,SS113 - Loc.nda 3,38.230571,15.493323,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1650,SS113 - Loc.nda 4,38.2304,15.4893,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1651,SS113 - Loc.nda 5,38.2306,15.4847,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1652,SS113 - Loc.nda 6,38.230532,15.481099,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),1653,Vill. Gesso - Cimitero,38.232073,15.476987,bus,2,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),1654,Vill. Gesso- c.da Castello,38.232641,15.474958,bus,2,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),1655,Vill. Gesso - p.zza Castello,38.233593,15.471626,bus,1,22,0
+mdb-3779,Azienda Trasporti Messina (ATM),1656,Vill. Gesso- Belvedere,38.234127,15.469273,bus,1,22,0
+mdb-3779,Azienda Trasporti Messina (ATM),1657,Vill. Gesso - 37,38.23512,15.46856,bus,1,22,0
+mdb-3779,Azienda Trasporti Messina (ATM),1659,SP50 - località Reginella,38.2279,15.5242,bus,4,26,4
+mdb-3779,Azienda Trasporti Messina (ATM),166,Bordonaro Autostrada,38.1752,15.5193,bus,2,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),1660,SP50 -  Reginella 2,38.228026,15.523214,bus,4,26,4
+mdb-3779,Azienda Trasporti Messina (ATM),1661,SP50 - M.te Bandiera,38.227,15.5204,bus,4,26,4
+mdb-3779,Azienda Trasporti Messina (ATM),1662,Portella Castanea - B.vio  Salice,38.2365,15.5253,bus,4,26,4
+mdb-3779,Azienda Trasporti Messina (ATM),1663,SP51 - fer. 1 -  statua Padre Pio,38.2377,15.5153,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1664,SP51 - fer. 2,38.2377,15.5131,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1665,SP51 - fer. 3 - chiesa,38.2382,15.5109,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1666,SP51 - fer. 4,38.2411,15.511,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1667,SP51 - fer. 5,38.243,15.5039,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1668,SP51 - fer. 6,38.244519,15.502903,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1669,SP51 - fer. 7 - prima Cimitero,38.2438,15.4989,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1670,SP51 - fer. 8 - dopo Cimitero,38.2452,15.4958,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1671,SP51 - fer. 9,38.2467,15.4959,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1672,SP51 - fer. 10 - Madonnina,38.2479,15.496,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1673,Salice - V. Principe Umberto,38.249,15.4971,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1674,Salice - V. Principe Umberto n. 19,38.2497,15.4967,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1675,Salice - V. Principe Umberto  - Bar,38.250256,15.495372,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1676,Salice - V. Principe Umberto - p.zza Chiesa,38.250754,15.493677,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1677,Salice - V. Principe Umberto n. 209,38.25161,15.491607,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1678,Salice - V. Principe Umberto n. 239,38.252651,15.489112,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1679,SP51 - 12,38.256998,15.483987,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),168,Bordonaro V.Comunale,38.175244,15.517346,bus,2,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),1680,SP51- V.lla Romeo,38.25857,15.481692,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1681,SP51 - V.lla Ferraù,38.259469,15.480078,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1682,SP51 - c/o Torr.nte Marmora,38.264775,15.473846,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1683,SS113-Km 30-300,38.264209,15.472891,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),1684,SS113-Km 30-700,38.262118,15.469182,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),1685,SS113 -Km 31-100,38.259413,15.465986,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),1686,SS113 - Campanella,38.255715,15.461878,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),1687,SS113 - Ortoliuzzo,38.2521,15.4578,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),1688,SS113-Pontegallo n23,38.249532,15.454756,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),1689,SS113- Pontegallo n.44,38.247968,15.453247,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),1691,Paradiso Pompea n 17,38.219295,15.565741,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1692,Paradiso Pompea n45,38.221495,15.565558,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1693,V. C. Pompea 245,38.224021,15.566662,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1694,Paradiso - Poste,38.2266,15.5684,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1695,Cont - Pompea n. 239,38.2292,15.5697,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1696,Cont - Pompea n. 419,38.2323,15.5709,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1697,Cont - V.lla Bosurgi,38.2343,15.572,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1698,Pace -Torr.nte Pace,38.23665,15.575248,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1699,"Pace, Trocadero",38.238172,15.577745,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),170,Bordonaro Semiramide,38.1747,15.5148,bus,2,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),1700,Grotte-Pompea n.836,38.2419,15.5799,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1701,Grotte -c.da Fortino,38.2442,15.5808,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1702,Grotte-Pompea n.1129,38.2464,15.5827,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1703,Grotte-Pompea n.1279,38.2479,15.5846,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1704,Grotte Pompea n.1349,38.2494,15.5876,bus,14,191,69
+mdb-3779,Azienda Trasporti Messina (ATM),1705,Torr.nte Guardia - fer. 1,38.2513,15.5876,bus,4,25,9
+mdb-3779,Azienda Trasporti Messina (ATM),1706,Torr.nte Guardia - fer. 2,38.2513,15.5867,bus,5,25,15
+mdb-3779,Azienda Trasporti Messina (ATM),1707,SP45 - Faro Sup.re Lam 85,38.2569,15.5967,bus,4,40,4
+mdb-3779,Azienda Trasporti Messina (ATM),1708,SP45 - Faro Sup.re n. 33,38.2575,15.5929,bus,4,40,4
+mdb-3779,Azienda Trasporti Messina (ATM),1709,SP45 - Faro Sup.re Km 2 -200,38.2589,15.5871,bus,4,40,4
+mdb-3779,Azienda Trasporti Messina (ATM),171,piazza Semiramide,38.174622,15.515064,bus,2,30,0
+mdb-3779,Azienda Trasporti Messina (ATM),1710,Faro Sup.re - V. Messina n.4,38.2607,15.5841,bus,4,40,4
+mdb-3779,Azienda Trasporti Messina (ATM),1711,FaroSup. - V. Messina n.16,38.26252,15.583403,bus,3,30,4
+mdb-3779,Azienda Trasporti Messina (ATM),1712,FaroSup. - P.zza S. Rocco,38.264782,15.583184,bus,4,30,10
+mdb-3779,Azienda Trasporti Messina (ATM),1713,SP45 Faro Sup.re - V. Lecce n. 46,38.263447,15.58169,bus,4,30,10
+mdb-3779,Azienda Trasporti Messina (ATM),1714,SP45 Faro Sup.re - V. Lecce,38.262775,15.579899,bus,4,30,10
+mdb-3779,Azienda Trasporti Messina (ATM),1715,SP45 FaroSup. - Cimitero,38.261744,15.580338,bus,4,30,10
+mdb-3779,Azienda Trasporti Messina (ATM),1716,SP45 Curcuraci - C.sa Sardella,38.261823,15.57737,bus,4,30,10
+mdb-3779,Azienda Trasporti Messina (ATM),1717,SP45 Curcuraci,38.262456,15.575461,bus,4,30,10
+mdb-3779,Azienda Trasporti Messina (ATM),1718,SP45 Curcuraci - comp. Sicim 8,38.2623,15.5721,bus,4,30,10
+mdb-3779,Azienda Trasporti Messina (ATM),1719,SP45 Curcuraci- B.vio  Marotta,38.260957,15.568946,bus,3,30,4
+mdb-3779,Azienda Trasporti Messina (ATM),172,Bordonaro,38.175398,15.513843,bus,3,73,0
+mdb-3779,Azienda Trasporti Messina (ATM),1720,SP45 Curcuraci - B.vio  Marotta,38.2616,15.5675,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1721,SP45 Curcuraci - comp. Delle More,38.264,15.5664,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1722,SP45 Curcuraci Km 6 -200,38.2617,15.5613,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1723,SP45 Curcuraci Km 6 -500,38.2609,15.559,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1724,SP45 Massa S. Giovanni Km 7-700,38.259277,15.548953,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1725,SP45 Massa S. Giovanni Km 9 -700,38.259419,15.543707,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1726,SP45 Massa S. Giovanni Km 9 -900,38.25981,15.542209,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1727,SP45 Massa S. Giovanni Km 10 -000,38.262095,15.542321,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1728,SP45 Massa S. Giovanni Km 10-200,38.263697,15.54266,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1729,Massa S. Giovanni - Ch. di S. Giovanni,38.264967,15.543824,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),173,C.se GESCAL- V. 30Q,38.17285,15.526307,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1730,Massa S. Giovanni - P.zza di S. Giovanni,38.266,15.545,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1731,SP45 Massa S. Giovanni Km 10 -800,38.267929,15.54592,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1732,SP45 Massa S. Lucia Km 11-000,38.26873,15.547485,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1733,SP45 Massa S. Lucia - 5,38.2687,15.5482,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),1734,SP45 Massa S. Lucia - scuola elementare,38.2703,15.548,bus,3,29,8
+mdb-3779,Azienda Trasporti Messina (ATM),1735,SP45 Massa S. Nicola Km 12 -000,38.270949,15.543199,bus,2,14,4
+mdb-3779,Azienda Trasporti Messina (ATM),1736,SP50 Massa S. Giorgio- inizio,38.273889,15.537077,bus,2,14,4
+mdb-3779,Azienda Trasporti Messina (ATM),1738,SP50 Massa S. Giorgio - 41,38.273787,15.536826,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1739,SP50 Massa S. Giorgio - c.da Vigna Gr.de,38.272369,15.535732,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),174,C.se GESCAL- Str.30A,38.172464,15.523883,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1740,SP50 Castanea - inizio,38.2698,15.5309,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1741,SP50 Castanea - C.sa Camarda-Costa,38.2683,15.5285,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1742,SP50 Castanea,38.2674,15.5254,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1743,SP50 Castanea - C.sa vinicola,38.2658,15.5234,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1744,SP50 Castanea - p.zza SS. Rosario,38.2633,15.5217,bus,2,14,4
+mdb-3779,Azienda Trasporti Messina (ATM),1745,SP50 Castanea - 5a,38.2632,15.523,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1746,SP50 Castanea - C.sa Popolari,38.26184,15.52434,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1747,SP50 Castanea,38.260386,15.523879,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1748,SP50 Castanea,38.259723,15.523761,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1749,SP50 S. Cosimo - Carabinieri,38.256898,15.522055,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),175,GESCAL inc VCAllegra,38.173,15.522,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1750,SP50 S. Cosimo - 117,38.2545,15.5234,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1751,SP50 S. Cosimo - 125,38.252,15.5243,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1752,SP50 S. Cosimo - C.sa di Riposo,38.251,15.5269,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1753,SP50 C.da Orbo,38.248,15.5278,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1754,SP50,38.241,15.5253,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),1755,F Guardia-Autodromo,38.250436,15.590352,bus,13,166,78
+mdb-3779,Azienda Trasporti Messina (ATM),1756,FGuar Pompea n.52-62,38.251924,15.594469,bus,13,166,78
+mdb-3779,Azienda Trasporti Messina (ATM),1757,S. Agata Pompea 1553,38.2526,15.5965,bus,13,166,78
+mdb-3779,Azienda Trasporti Messina (ATM),1758,SAgata  Pompea n1647,38.253953,15.599682,bus,13,166,78
+mdb-3779,Azienda Trasporti Messina (ATM),1759,SAgata-Pompea n.1681,38.255636,15.60225,bus,13,166,78
+mdb-3779,Azienda Trasporti Messina (ATM),176,C.se GESCAL-St. 174A,38.1726,15.5207,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1760,Ganzirri V. Papardo,38.256605,15.604869,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),1761,Ganzirri-sc Petrarca,38.257984,15.606906,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),1762,Ganzirri- V. Petraro,38.2596,15.6095,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),1763,Ganzirri Pompea 1861,38.260732,15.612333,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),1764,Ganzirri -Ortopedico,38.2613,15.615,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),1765,Ganzirri-Pompea 1929,38.2621,15.6181,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),1766,Ganzirri-Pompea 1955,38.2629,15.6215,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),1767,Ganzirri - V. C. Pompea - 382,38.2644,15.627,bus,2,36,9
+mdb-3779,Azienda Trasporti Messina (ATM),1768,Ganzirri - V. C. Pompea - 2055,38.2659,15.6307,bus,2,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),1769,Ganzirri - V. C. Pompea - 2095,38.2665,15.6323,bus,2,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),177,GESCAL inc.V.Gescal,38.171911,15.519752,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1771,S S 113-V.lla Regina,38.270493,15.632985,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1772,ss 113-Lido Mortelle,38.271251,15.629194,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1773,ss 113 n. 33,38.271346,15.627195,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1774,ss113 - Lido Delfino,38.271164,15.623695,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1775,ss 113 n. 75a,38.271,15.6212,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1777,ss113-Spiaggia D'Oro,38.270785,15.614507,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1778,ss 113 - Km 13 -400,38.270784,15.611095,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1779,ss113 - Km 13 -900,38.271573,15.604893,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),178,GESCAL-V Comun fer.2,38.17102,15.517827,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1780,ss 113 - Km 14 -000,38.272134,15.601489,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1781,Timpazzi - Str. Statale 113 - Km 14 -600,38.273356,15.596659,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1782,Timpazzi - Str. Statale 113 - Km 14 -900,38.274831,15.592512,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1783,C.sa Bianca - Str. Statale 113 - Km 15 -150,38.277074,15.588476,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1784,C.sa Bianca - Str. Statale 113 - Km 15 -500,38.278,15.5852,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1785,Tono - Str. Statale 113 - Km 15 - 950,38.2803,15.5804,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1787,Tono - Str. Statale 113 - Km 16 -900,38.2842,15.5741,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1788,Tono - Str. Statale 113 - B.vio  Faro Sup.,38.283884,15.570699,bus,3,38,15
+mdb-3779,Azienda Trasporti Messina (ATM),1789,Tono - Str. Statale 113 - Km 17 -200,38.2859,15.569,bus,3,38,15
+mdb-3779,Azienda Trasporti Messina (ATM),179,GESCAL-V.Comun fer.3,38.17048,15.518629,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1790,Tono - Str. Statale 113 - Torr. Mezzana,38.2904,15.5631,bus,3,38,15
+mdb-3779,Azienda Trasporti Messina (ATM),1791,P.no Rocca - SS113 - B.vio  Acqualadrone,38.291618,15.554881,bus,3,38,15
+mdb-3779,Azienda Trasporti Messina (ATM),1792,P.no Rocca - SS113 - Km 20 -100,38.2938,15.5543,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1793,P.no Rocca - SS113 - Km 20 -300,38.2942,15.5519,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1794,P.no Rocca - SS113 - Km 20 -500,38.2948,15.5484,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1795,Spartà - Str. Statale 113 - Km 20 -800,38.293274,15.546214,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1796,Spartà - Str. Statale 113 - Km 21 -30,38.294353,15.54189,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1798,P.no Torr. - disc. Marina di Mezzacampa,38.293118,15.532859,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1799,P.no Torr. - SS113 - Km 22 -500,38.292548,15.528691,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),180,GESCAL-in Cda Baglio,38.169308,15.520333,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),1801,P.no Torr. - SS113 - Km 23 -000,38.2929,15.5239,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1804,Calamona - SS113 - Pineta,38.290237,15.516465,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1805,Calamona - SS113 - Km 24 -500,38.289088,15.515977,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1806,Calamona - SS113 - Km 25 -300,38.288925,15.508379,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1807,S. Saba - SS113 - Km 25 -600,38.2876,15.5068,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1808,S. Saba - SS113 - Km 25 -800,38.286378,15.505537,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1809,S.Saba - SS113 - disc. mare,38.284475,15.503548,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),181,S.Fil  S.Giovannello,38.169269,15.519079,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1810,S.Saba - SS113 - disc. paese,38.2826,15.5002,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1811,S. Saba - SS113 - cont. Musarra,38.2806,15.4965,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1812,Ponte Mella,38.279218,15.494482,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1813,S. Saba - SS113 - Km 27 -350,38.2776,15.492,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1815,Rodia - SS113 - Km 27 -800,38.2751,15.4887,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1817,Rodia - SS113 - Km 28 -300,38.271685,15.484531,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1818,Rodia - SS113 - Km 28 -500,38.2706,15.4832,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1819,Rodia - SS113 - Km 28 -850 - farmacia,38.267836,15.480841,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),182,S.Filip-Bvio Stella,38.1663,15.5159,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1820,Rodia - SS113 - Km 29 -200,38.266826,15.477973,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1821,Marmora - SS113 - P.tedi Marmora,38.265415,15.474356,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),1828,Ganzirri -SP46 n.127,38.2607,15.6293,bus,5,109,56
+mdb-3779,Azienda Trasporti Messina (ATM),1829,T Faro ex Motel Faro,38.261325,15.632709,bus,5,109,56
+mdb-3779,Azienda Trasporti Messina (ATM),183,SFilippo Stella f.1,38.166368,15.51785,bus,2,27,16
+mdb-3779,Azienda Trasporti Messina (ATM),1830,T. Faro Circuito 170,38.262752,15.635325,bus,5,109,56
+mdb-3779,Azienda Trasporti Messina (ATM),1831,Tor Faro Circuito177,38.2643,15.6374,bus,5,109,56
+mdb-3779,Azienda Trasporti Messina (ATM),1832,Torr. Faro,38.265488,15.638977,bus,2,6,0
+mdb-3779,Azienda Trasporti Messina (ATM),184,S. Filippo-Stella f2,38.1665,15.5188,bus,2,27,16
+mdb-3779,Azienda Trasporti Messina (ATM),1844,Aqualadrone - V. Lungomare n. 189,38.2977,15.5538,bus,2,10,6
+mdb-3779,Azienda Trasporti Messina (ATM),1847,St. Panoramica dello Stretto - v.le dei Tigli,38.219641,15.563694,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1848,St. Panoramica dello Stretto- Eden Park,38.223133,15.564571,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1849,St. Panoramica dello Stretto - 574,38.2253,15.5646,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),185,P.no Stella f3,38.166691,15.518548,bus,2,27,16
+mdb-3779,Azienda Trasporti Messina (ATM),1850,St. Panoramica dello Stretto - Parnaso,38.226411,15.565597,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1851,St. Panoramica dello Stretto-  Linea Verde 1,38.227561,15.56649,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1852,St. Panoramica dello Stretto - Linea Verde 2,38.229296,15.568169,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1853,St. Panoramica dello Stretto - Rialto Azzurro,38.230965,15.568256,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1854,St. Panoramica dello Stretto - Km 2 -200,38.2329,15.5697,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1855,St. Panoramica dello Stretto - Km 2 -500,38.23658,15.571948,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1856,St. Panoramica dello Stretto - Cimitero,38.239176,15.575439,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1857,St. Panoramica dello Stretto - Parcheggio,38.2417,15.5782,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1858,St. Panoramica dello Stretto Km 4 -400,38.248453,15.582867,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),1859,St. Panoramica dello Stretto Km 6-300,38.258074,15.598441,bus,3,46,2
+mdb-3779,Azienda Trasporti Messina (ATM),186,S.Filip-f1 Cimitero,38.165957,15.513881,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1860,St. Panoramica dello Stretto Km 8 -100,38.266624,15.615684,bus,2,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),1861,St. Panoramica dello Stretto Km 8 -700,38.266619,15.622603,bus,2,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),1863,D'Alcon-V. Archimede,38.2611,15.5996,bus,6,134,38
+mdb-3779,Azienda Trasporti Messina (ATM),1864,S D'Alcont- Eliporto,38.2617,15.598,bus,6,102,38
+mdb-3779,Azienda Trasporti Messina (ATM),1866,V.le Stagno D'Alcontres - P.teSP,38.2602,15.6013,bus,7,150,29
+mdb-3779,Azienda Trasporti Messina (ATM),1867,Stagno D'Alcontres,38.259312,15.602368,bus,9,165,33
+mdb-3779,Azienda Trasporti Messina (ATM),1868,S. D'Alcontres - 327,38.257002,15.603545,bus,9,133,33
+mdb-3779,Azienda Trasporti Messina (ATM),1869,Faro Sup.re - V. Belvedere- 40,38.2669,15.5818,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),187,S Filip-f.2 Cimitero,38.165912,15.512736,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1870,Faro Sup.re - V.le Regina Elena,38.2694,15.5816,bus,3,36,6
+mdb-3779,Azienda Trasporti Messina (ATM),1871,Str. Prov.le 49,38.2715,15.5817,bus,3,36,12
+mdb-3779,Azienda Trasporti Messina (ATM),1872,Str. Prov.le 49,38.2749,15.5766,bus,2,20,12
+mdb-3779,Azienda Trasporti Messina (ATM),1873,Str. Prov.le 49,38.2757,15.5758,bus,2,20,12
+mdb-3779,Azienda Trasporti Messina (ATM),1877,C.da Marotta - 47,38.2559,15.566,bus,2,15,6
+mdb-3779,Azienda Trasporti Messina (ATM),1878,C.da Marotta - Str. Comunale Bianchi,38.258383,15.566983,bus,2,15,6
+mdb-3779,Azienda Trasporti Messina (ATM),1879,V. S.Raineri - fer.1,38.1852,15.5642,bus,2,13,0
+mdb-3779,Azienda Trasporti Messina (ATM),188,S. Filippo Sup.,38.16607,15.505735,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1880,V. S. Raineri - fer. 2,38.1899,15.5687,bus,2,13,0
+mdb-3779,Azienda Trasporti Messina (ATM),1886,V. Garibaldi- Catalani,38.191585,15.55678,bus,19,146,24
+mdb-3779,Azienda Trasporti Messina (ATM),189,S. Filippo Sup.-,38.1658,15.5039,bus,3,18,8
+mdb-3779,Azienda Trasporti Messina (ATM),1891,V.le Europa- 22,38.178645,15.551368,bus,4,4,16
+mdb-3779,Azienda Trasporti Messina (ATM),1892,V.le S. Martino- 347,38.178453,15.549464,bus,2,0,16
+mdb-3779,Azienda Trasporti Messina (ATM),1893,V.le S. Matino- D. Orione,38.176463,15.547674,bus,2,0,16
+mdb-3779,Azienda Trasporti Messina (ATM),1894,Ganzirri -L.go Gr.de,38.2631,15.6264,bus,5,109,56
+mdb-3779,Azienda Trasporti Messina (ATM),1895,V. Archimede- 15,38.261625,15.60008,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),1896,V. Archimede - 28,38.2635,15.6004,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),1897,V. Archimede- 37,38.265216,15.601262,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),1898,Serri- Str. Comunale n.32,38.266346,15.602872,bus,2,25,18
+mdb-3779,Azienda Trasporti Messina (ATM),1899,Serri- Str. Comunale- Gr.atari-Masse,38.268122,15.606425,bus,2,25,18
+mdb-3779,Azienda Trasporti Messina (ATM),190,S. Filippo Sup.,38.1661,15.5012,bus,3,36,16
+mdb-3779,Azienda Trasporti Messina (ATM),1902,C.se Sperone- 2,38.266139,15.601601,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),1903,V. Sperone Alto - Ch. dei Miracoli,38.266754,15.599715,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),1904,V. Sperone Alto - V. S. Caterina,38.267893,15.595682,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),1905,V. Sperone Alto- 39,38.268716,15.593398,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),1906,C.a Badessa,38.271674,15.585164,bus,2,24,9
+mdb-3779,Azienda Trasporti Messina (ATM),1907,C.da Badessa - coop. Solemar,38.27,15.5848,bus,2,24,9
+mdb-3779,Azienda Trasporti Messina (ATM),1911,V. Carlo Malatesta,38.160431,15.535183,bus,1,3,0
+mdb-3779,Azienda Trasporti Messina (ATM),1912,V. N. Piccinino,38.1613,15.5345,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),1913,M. Chiesa Evangelica,38.162379,15.533265,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),1914,Min. coop. Opter,38.162302,15.53205,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),1915,M. campo di Calcetto,38.163516,15.529499,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),1916,"M, coop. Valle Verde",38.1652,15.528717,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),192,Gazzi-V. del Ciclo,38.167957,15.534367,bus,3,48,0
+mdb-3779,Azienda Trasporti Messina (ATM),193,Largo Diogene n5,38.171,15.5331,bus,1,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),194,F Fucile-inc. V.38B,38.1724,15.5333,bus,1,33,0
+mdb-3779,Azienda Trasporti Messina (ATM),195,FFuci-Sc. A.Luciani,38.1722,15.5316,bus,1,33,0
+mdb-3779,Azienda Trasporti Messina (ATM),197,V. Socrate,38.171143,15.530523,bus,1,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),198,VSocrate-Sc Minutoli,38.172294,15.52866,bus,1,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),1981,Citt.lla Universitaria,38.229914,15.552388,bus,6,92,22
+mdb-3779,Azienda Trasporti Messina (ATM),199,Case Gialle Chiesa,38.1737,15.524,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),1992,"Larderia Sup., SP39 Km 5,000",38.132406,15.489709,bus,2,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),1993,V. Leonardi,38.224639,15.556389,bus,2,10,0
+mdb-3779,Azienda Trasporti Messina (ATM),1995,V. degli Agrumi- PalaRescifina,38.157036,15.523552,bus,1,18,0
+mdb-3779,Azienda Trasporti Messina (ATM),2001,Inc. d'Imprese,38.258538,15.597819,bus,1,20,10
+mdb-3779,Azienda Trasporti Messina (ATM),2003,Torri Morandi,38.268964,15.645914,bus,1,102,102
+mdb-3779,Azienda Trasporti Messina (ATM),2004,Pilone,38.265917,15.650113,bus,1,27,27
+mdb-3779,Azienda Trasporti Messina (ATM),2005,Horcynus Orca,38.268096,15.65161,bus,1,27,27
+mdb-3779,Azienda Trasporti Messina (ATM),2007,Ch. S. Caterina,38.188014,15.556177,bus,4,79,2
+mdb-3779,Azienda Trasporti Messina (ATM),2008,Dip. di Civiltà Antiche e Moderne,38.230608,15.551351,bus,1,1,0
+mdb-3779,Azienda Trasporti Messina (ATM),2009,V. Luigi Einaudi  - Campi da Tennis UniMe,38.229827,15.551746,bus,1,1,0
+mdb-3779,Azienda Trasporti Messina (ATM),201,Bordonaro-V Comu n58,38.176525,15.521631,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),2010,V. Luigi Einaudi- 14 - Campo di Calcio UniMe,38.228588,15.551644,bus,1,1,0
+mdb-3779,Azienda Trasporti Messina (ATM),2011,V.le Giovanni Palatucci- 13  - Palasport UniMe,38.227367,15.551124,bus,1,1,0
+mdb-3779,Azienda Trasporti Messina (ATM),2012,V.le Giovanni Palatucci - Piscina UniMe,38.226538,15.550561,bus,1,1,0
+mdb-3779,Azienda Trasporti Messina (ATM),2013,Dip. di Scienze,38.260669,15.599165,bus,1,40,20
+mdb-3779,Azienda Trasporti Messina (ATM),2014,Dip. di Scienze,38.260825,15.597889,bus,1,40,20
+mdb-3779,Azienda Trasporti Messina (ATM),2015,Resid.ze universitarie,38.227945,15.550309,bus,1,1,0
+mdb-3779,Azienda Trasporti Messina (ATM),2016,ERSU Papardo,38.258575,15.596834,bus,1,5,0
+mdb-3779,Azienda Trasporti Messina (ATM),203,V. inc Oglio Vecchio,38.175925,15.517173,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),204,Bord-V.Cianciolo n90,38.17641,15.513544,bus,3,26,8
+mdb-3779,Azienda Trasporti Messina (ATM),205,Bor-V Cianciolo n120,38.177,15.5124,bus,3,19,16
+mdb-3779,Azienda Trasporti Messina (ATM),206,Bor-V Cianciolo n178,38.177801,15.510851,bus,3,19,16
+mdb-3779,Azienda Trasporti Messina (ATM),207,Bord-V.Cianciolo n73,38.1798,15.5103,bus,3,17,16
+mdb-3779,Azienda Trasporti Messina (ATM),208,Bordonaro Sup.,38.1815,15.5076,bus,3,33,16
+mdb-3779,Azienda Trasporti Messina (ATM),209,V. Sardegna- 11,38.1787,15.5464,bus,2,24,8
+mdb-3779,Azienda Trasporti Messina (ATM),210,V. del Santo- 56,38.1782,15.5451,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),212,V. del Santo- 152,38.1783,15.5419,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),213,V.co Baglio,38.1779,15.5435,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),214,V. del Santo- 244,38.1777,15.5389,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),215,V.co Torr.nte Baglio,38.1769,15.5393,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),216,V. del Santo- 257,38.1765,15.5365,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),217,V. del Santo- 20,38.1759,15.5351,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),218,V. del Santo- 57,38.1753,15.5334,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),219,Viacolo S. Cosimo,38.1749,15.5335,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),220,V. del Santo- 105,38.173895,15.53062,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),221,V. del Santo- 222,38.173378,15.529052,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),222,V. del Santo- 288,38.173157,15.52723,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),223,V. del Santo- 312,38.173589,15.526974,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),224,V. del Santo- 384,38.174996,15.525909,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),227,V. del Santo- 406,38.1757,15.5239,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),228,V. del Santo- 442,38.176117,15.52271,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),230,V. Comunale Bord 84,38.176947,15.519692,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),232,V. Cumia- 23,38.1767,15.5125,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),233,V. Cumia Km 1-000,38.173196,15.508095,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),234,V. Cumia Km 1-500,38.173935,15.504027,bus,2,24,8
+mdb-3779,Azienda Trasporti Messina (ATM),235,VCumia-p.z Cumia Inf,38.1749,15.5031,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),236,V. Cumia Km 1-900,38.1741,15.5026,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),237,V. Cumia Km 2-600,38.171994,15.502356,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),238,V. Cumia Km 3-000,38.171377,15.501644,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),239,V. Cumia Km 3-200,38.172525,15.501583,bus,2,24,8
+mdb-3779,Azienda Trasporti Messina (ATM),240,V. Cumia Km 3-350,38.1727,15.5,bus,2,12,8
+mdb-3779,Azienda Trasporti Messina (ATM),241,Cumia Sup.,38.1733,15.4983,bus,2,24,16
+mdb-3779,Azienda Trasporti Messina (ATM),242,V.Ces. Battisti-375,38.1814,15.5483,bus,12,201,43
+mdb-3779,Azienda Trasporti Messina (ATM),243,V.Ces. Battisti- 309,38.1826,15.5492,bus,12,201,43
+mdb-3779,Azienda Trasporti Messina (ATM),245,V. C Battisti- 215,38.1873,15.5528,bus,12,201,43
+mdb-3779,Azienda Trasporti Messina (ATM),246,Cannizzaro- Centonze,38.187582,15.554677,bus,25,321,114
+mdb-3779,Azienda Trasporti Messina (ATM),247,Cannizzaro-Ugo Bassi,38.1854,15.558,bus,29,400,116
+mdb-3779,Azienda Trasporti Messina (ATM),248,V. Catania- 70,38.177728,15.546421,bus,6,80,0
+mdb-3779,Azienda Trasporti Messina (ATM),249,V.le Europa- 110,38.1813,15.5468,bus,9,107,35
+mdb-3779,Azienda Trasporti Messina (ATM),250,Tribunale Minori,38.1812,15.5466,bus,8,137,35
+mdb-3779,Azienda Trasporti Messina (ATM),251,V Europa- O Piemonte,38.1823,15.5449,bus,9,107,35
+mdb-3779,Azienda Trasporti Messina (ATM),2517,V.le Giostra (interno)- M.to S. Orsola,38.207115,15.557556,bus,2,0,16
+mdb-3779,Azienda Trasporti Messina (ATM),2518,V.le Giostra (interno)- V. G. Alibrandi,38.208531,15.555039,bus,2,0,16
+mdb-3779,Azienda Trasporti Messina (ATM),252,Pronto Socc Piemonte,38.1826,15.544,bus,9,140,35
+mdb-3779,Azienda Trasporti Messina (ATM),2524,"Via L. Sciascia, 10",38.215302,15.555798,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),253,V.Europa-Carabinieri,38.1835,15.5429,bus,9,107,35
+mdb-3779,Azienda Trasporti Messina (ATM),254,V.le Europa- 205,38.1833,15.5427,bus,8,93,29
+mdb-3779,Azienda Trasporti Messina (ATM),255,V.Comunale Camaro-49,38.18625,15.538879,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),256,V.Comunale Camaro-89,38.186942,15.536716,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),257,VComunale Camaro-111,38.187232,15.535408,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),258,VComunale Camaro-139,38.1876,15.5323,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),259,Camaro-V. Polveriera,38.188108,15.530027,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),260,Camaro-S. Elementare,38.1886,15.5271,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),2601,"Ch. di S. Matteo, Giostra",38.21222,15.547424,bus,1,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),2604,Ist. Antonello,38.213782,15.539516,bus,1,40,0
+mdb-3779,Azienda Trasporti Messina (ATM),261,CamSup  F. Fazio,38.1896,15.5244,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),262,CamaroSup. - 13,38.1896,15.5216,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),263,CamaroSup.-res Archi,38.1906,15.5201,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),264,CamaroSup.-c.da Luce,38.1912,15.5183,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),265,c.da Luce n. 10,38.1909,15.5162,bus,3,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),266,Camaro Sup.,38.1884,15.5177,bus,3,67,16
+mdb-3779,Azienda Trasporti Messina (ATM),267,V. Gerobino Pilli-13,38.184124,15.541128,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),268,V.Gerobino Pilli-45,38.184744,15.539958,bus,2,26,12
+mdb-3779,Azienda Trasporti Messina (ATM),269,V.Gerobino Pilli-73,38.1856,15.5385,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),270,Ger Pilli-Empetocle,38.1862,15.5373,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),271,Ger Pilli-La Badessa,38.1863,15.5356,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),272,V.Tommaso Fazello-11,38.185508,15.534566,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),273,comp. Parco Serro,38.1843,15.5344,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),274,comp. Alma Mater,38.183269,15.535342,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),275,Cont. Petrazza n. 6,38.1833,15.5365,bus,2,26,12
+mdb-3779,Azienda Trasporti Messina (ATM),276,V.lla Contino,38.1815,15.5361,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),277,Petrazza-L.tto F  2,38.181057,15.538839,bus,2,13,6
+mdb-3779,Azienda Trasporti Messina (ATM),278,Messina Due,38.1814,15.5403,bus,2,26,12
+mdb-3779,Azienda Trasporti Messina (ATM),279,Bisconte- ang Europa,38.18639,15.539044,bus,2,38,16
+mdb-3779,Azienda Trasporti Messina (ATM),280,Bisconte-Artiglieria,38.1897,15.5374,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),281,Bisc-V.Caltanissetta,38.192235,15.533355,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),282,Bisconte-ferrovia,38.193136,15.532346,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),283,Catarrat-V.Militare,38.193681,15.531694,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),284,V. Com Catarratti-12,38.193967,15.528017,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),2849,Str. Panoramica dello Stretto,38.264952,15.609471,bus,1,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),285,V. Catarratti- 7,38.194133,15.526113,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),2850,Str. Panoramica dello Stretto,38.265015,15.608189,bus,1,0,0
+mdb-3779,Azienda Trasporti Messina (ATM),2851,Str. Panoramica dello Stretto,38.263773,15.604988,bus,1,0,0
+mdb-3779,Azienda Trasporti Messina (ATM),2852,Str. Panoramica dello Stretto,38.263619,15.605289,bus,1,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),2853,Str. Panoramica dello Stretto,38.261141,15.603003,bus,1,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),2854,Str. Panoramica dello Stretto,38.255802,15.597219,bus,2,32,0
+mdb-3779,Azienda Trasporti Messina (ATM),2855,Str. Panoramica dello Stretto,38.255697,15.59742,bus,2,42,0
+mdb-3779,Azienda Trasporti Messina (ATM),2856,Str. Panoramica dello Stretto,38.252587,15.593356,bus,2,42,0
+mdb-3779,Azienda Trasporti Messina (ATM),2857,Str. Panoramica dello Stretto,38.25201,15.59051,bus,2,32,0
+mdb-3779,Azienda Trasporti Messina (ATM),2858,Str. Panoramica dello Stretto,38.251749,15.590411,bus,2,42,0
+mdb-3779,Azienda Trasporti Messina (ATM),286,Catarratti- 46,38.1954,15.5246,bus,2,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),287,Catarratti,38.1962,15.5239,bus,2,38,16
+mdb-3779,Azienda Trasporti Messina (ATM),288,V.le Italia- 19,38.184866,15.542259,bus,3,41,13
+mdb-3779,Azienda Trasporti Messina (ATM),289,V.le Italia- 53,38.185655,15.544132,bus,3,41,13
+mdb-3779,Azienda Trasporti Messina (ATM),290,V.le Italia-V. Iceta,38.186188,15.546322,bus,3,41,13
+mdb-3779,Azienda Trasporti Messina (ATM),291,V.le Italia- 129,38.187502,15.548482,bus,3,41,13
+mdb-3779,Azienda Trasporti Messina (ATM),292,V.le Italia 44b,38.189591,15.545984,bus,3,41,13
+mdb-3779,Azienda Trasporti Messina (ATM),293,V.le Italia- 113 COT,38.190659,15.545519,bus,3,41,13
+mdb-3779,Azienda Trasporti Messina (ATM),295,P Cast-Orto Botanico,38.192,15.5456,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),296,P.Castelli-V.Turiano,38.1929,15.5438,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),297,V. P. Castelli- 134,38.193729,15.542254,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),298,Città del Ragazzo,38.194757,15.54081,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),299,S.Maria delle Grazie,38.195925,15.539326,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),300,ZIR,38.163338,15.539787,bus,19,448,0
+mdb-3779,Azienda Trasporti Messina (ATM),3001,S. Nicola,38.18153,15.552326,bus,1,30,0
+mdb-3779,Azienda Trasporti Messina (ATM),3002,Palazzo Garifi,38.181617,15.552151,bus,1,30,0
+mdb-3779,Azienda Trasporti Messina (ATM),301,Policlinico,38.1626,15.5387,bus,10,159,65
+mdb-3779,Azienda Trasporti Messina (ATM),3010,V. Inetrdonato,38.21934,15.555346,bus,1,17,0
+mdb-3779,Azienda Trasporti Messina (ATM),3011,"SS 113 , Madonnina",38.243265,15.447689,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),3012,"V. Naz,1 V.T.",38.24209,15.446405,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),3013,Via Naz via Marina,38.24088,15.442008,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),3014,"Via Naz., via Zizzo",38.240478,15.438856,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),3015,Via Naz. UNICEF,38.237121,15.434979,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),3016,Via Nazi. v. Stur,38.236066,15.432215,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),3017,Capolinea V.T.,38.235977,15.430971,bus,4,144,0
+mdb-3779,Azienda Trasporti Messina (ATM),3018,SP. 42 fer. 1,38.194004,15.53464,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),3019,SP. 42 fer.2,38.195642,15.527939,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),302,Taormina- C Ainis,38.1611,15.5373,bus,17,212,71
+mdb-3779,Azienda Trasporti Messina (ATM),3020,sp. 42 fer. 4,38.200064,15.528039,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),3021,SP. 42 fermata 5,38.200662,15.528435,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),3022,Via Castellana,38.267621,15.581607,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),3023,SP. 42 fermata 3,38.198217,15.526238,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),3024,"V. Nazionale, 267",38.23929,15.436609,bus,1,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),303,"Via Adolfo Celi, 41",38.1596,15.5352,bus,14,151,61
+mdb-3779,Azienda Trasporti Messina (ATM),304,"Via Adolfo Celi, 30",38.1586,15.5344,bus,16,178,71
+mdb-3779,Azienda Trasporti Messina (ATM),306,"Via Adolfo Celi, 45",38.155142,15.531793,bus,16,178,71
+mdb-3779,Azienda Trasporti Messina (ATM),308,"Via Adolfo Celi, 100",38.1532,15.5309,bus,16,178,71
+mdb-3779,Azienda Trasporti Messina (ATM),310,"Via Adolfo Celi, 116",38.1515,15.5299,bus,15,164,71
+mdb-3779,Azienda Trasporti Messina (ATM),312,SS114 Km 4-800,38.147712,15.527474,bus,13,137,61
+mdb-3779,Azienda Trasporti Messina (ATM),313,Isola Ecologica,38.1464,15.5265,bus,13,137,61
+mdb-3779,Azienda Trasporti Messina (ATM),314,Pist.nia- Poste,38.143522,15.524975,bus,12,120,61
+mdb-3779,Azienda Trasporti Messina (ATM),316,SS114 Km 5-500,38.1408,15.524,bus,12,120,61
+mdb-3779,Azienda Trasporti Messina (ATM),317,SS114 Km 6000,38.138501,15.523163,bus,10,103,55
+mdb-3779,Azienda Trasporti Messina (ATM),318,Trem.- ARD Discount,38.135815,15.522229,bus,11,104,55
+mdb-3779,Azienda Trasporti Messina (ATM),320,Port. Trem.ri,38.131102,15.521541,bus,12,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),321,SS114 Km 7-200,38.127968,15.519812,bus,12,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),322,SS114 Km 7-600,38.125753,15.518677,bus,12,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),323,Mili SS114 Km 7-900,38.123678,15.51672,bus,12,124,55
+mdb-3779,Azienda Trasporti Messina (ATM),324,M.li  SS114 Km 8-300,38.121161,15.514582,bus,12,124,55
+mdb-3779,Azienda Trasporti Messina (ATM),325,B.vio  M.li Marina,38.119502,15.513825,bus,12,124,55
+mdb-3779,Azienda Trasporti Messina (ATM),326,M.li- SS114 Km 8-900,38.1186,15.5131,bus,11,109,55
+mdb-3779,Azienda Trasporti Messina (ATM),327,M.li Mar-Depuratore,38.1157,15.5112,bus,11,109,55
+mdb-3779,Azienda Trasporti Messina (ATM),328,Moleti SS114 Km9550,38.1105,15.5096,bus,11,98,55
+mdb-3779,Azienda Trasporti Messina (ATM),329,Moleti-Galati S Anna,38.1085,15.5083,bus,10,96,55
+mdb-3779,Azienda Trasporti Messina (ATM),330,Staz. FFSS Galati,38.1053,15.5063,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),331,S.Marg SS114 Km10900,38.0977,15.5049,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),332,S.Marg SS114 Km11200,38.095003,15.503767,bus,11,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),333,S Marg SS114 Km12000,38.088813,15.50127,bus,8,112,53
+mdb-3779,Azienda Trasporti Messina (ATM),334,SMarg SS114 Km12-400,38.0859,15.4988,bus,9,126,57
+mdb-3779,Azienda Trasporti Messina (ATM),335,S.Marg SS114 Km12800,38.084,15.497149,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),336,S.Marg-SS114 Km13000,38.081015,15.495235,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),337,B.Mar- SS114 Km13300,38.078924,15.494507,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),338,B.Mar SS114 Km13550,38.076518,15.49364,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),339,B.Mar SS114 Km 13900,38.074535,15.492622,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),340,B.Mar SS114 Km 14100,38.072537,15.491037,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),341,G.Mar. SS114 Km14300,38.0694,15.4863,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),342,GiampM SS114 Km14800,38.068421,15.484965,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),343,G Mar  SS114 Km15000,38.067155,15.483131,bus,7,97,53
+mdb-3779,Azienda Trasporti Messina (ATM),344,Giamp Bv Giamp. Sup.,38.0653,15.4811,bus,7,96,53
+mdb-3779,Azienda Trasporti Messina (ATM),345,Giamp.- Staz. FFSS,38.064017,15.479311,bus,6,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),346,Giam SP33 Km 0-500,38.0614,15.4782,bus,6,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),347,Giamp SP33 Km 0-700,38.062039,15.47655,bus,6,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),348,Giamp  SP33 Km 0-900,38.0632,15.4746,bus,6,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),349,Giamp  SP33 Km 1-050,38.0675,15.4715,bus,6,101,53
+mdb-3779,Azienda Trasporti Messina (ATM),350,GSup-Ufficio Postale,38.0684,15.4703,bus,6,102,53
+mdb-3779,Azienda Trasporti Messina (ATM),351,G Sup.-SP33 Km 1-800,38.0697,15.4681,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),352,G Sup.-SP33 Km 2500,38.0722,15.4612,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),353,G. Sup.-SP33 Km 2900,38.0719,15.4644,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),354,G. Sup.-SP33 Km 3100,38.0718,15.4665,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),355,Giamp. Sup.-Cimitero,38.0745,15.4603,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),356,B.vio  Molino,38.0756,15.4588,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),357,Molino,38.075214,15.454984,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),358,SP33 Km 4600,38.07456,15.453477,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),359,SP33 Km 5000,38.075976,15.448692,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),360,SP33 Km 5350,38.076874,15.446254,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),361,Altolia,38.07555,15.445983,bus,3,32,12
+mdb-3779,Azienda Trasporti Messina (ATM),362,S Prov.le 34- fer. 1,38.0721,15.4841,bus,3,16,6
+mdb-3779,Azienda Trasporti Messina (ATM),363,S Prov.le 34- fer. 2,38.0747,15.4825,bus,3,16,6
+mdb-3779,Azienda Trasporti Messina (ATM),364,S Prov.le 34- fer. 3,38.0766,15.4814,bus,3,16,6
+mdb-3779,Azienda Trasporti Messina (ATM),366,BrigaSup.,38.0778,15.4738,bus,3,16,6
+mdb-3779,Azienda Trasporti Messina (ATM),367,Brig. Sup.,38.0785,15.4723,bus,3,16,6
+mdb-3779,Azienda Trasporti Messina (ATM),368,C.da Runci,38.0836,15.496,bus,4,25,4
+mdb-3779,Azienda Trasporti Messina (ATM),369,Sc Agraria Calonero,38.081294,15.494732,bus,4,25,4
+mdb-3779,Azienda Trasporti Messina (ATM),370,P.teSchia-SP35 Km200,38.0809,15.4928,bus,4,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),371,P.teSch-SP35 Km 550,38.0819,15.4884,bus,4,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),372,P.Schiavo-SP35 Km650,38.082,15.4873,bus,4,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),373,PSchiavo-SP35 Km1300,38.0799,15.4913,bus,4,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),374,PSchiavo-SP35 Km2050,38.0764,15.4887,bus,4,42,8
+mdb-3779,Azienda Trasporti Messina (ATM),375,Cuppari-SP35 Km2630,38.078,15.4881,bus,4,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),376,PSchiavo-SP35 Km3000,38.0796,15.4852,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),377,P.teSc-SP35 Km 3200,38.0795,15.4826,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),378,P.teSc-SP35 Km 4800,38.0814,15.4758,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),379,P.teSchiavo-  SP35 Km 5-100,38.083,15.4742,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),380,P.teSc-SP35 Km 5500,38.083402,15.471289,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),381,P.teSch-SP35 Km 6000,38.0849,15.4658,bus,3,36,8
+mdb-3779,Azienda Trasporti Messina (ATM),382,P.teSch-SP35 Km 6200,38.0845,15.4638,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),383,P.teSch-SP35 Km 6450,38.0849,15.4621,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),384,P.teSchi-SP35 Km6750,38.0867,15.4609,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),385,P.teSch-SP35 Km6900,38.0867,15.4599,bus,3,18,4
+mdb-3779,Azienda Trasporti Messina (ATM),386,Pezzolo,38.0849,15.4597,bus,3,36,8
+mdb-3779,Azienda Trasporti Messina (ATM),387,Via M. Rizzo,38.069139,15.469145,bus,2,4,0
+mdb-3779,Azienda Trasporti Messina (ATM),388,S.Margh-V Nazionale,38.0951,15.503,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),389,S. Margh-SP36 Km 140,38.0962,15.5017,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),390,S. Marghe-SP36 Km450,38.0978,15.4989,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),391,S. Margh-SP36 Km630,38.0988,15.4972,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),392,S. Margh-SP36 Km800,38.0994,15.4956,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),393,S.Stef M-SP36 KM900,38.1,15.4949,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),394,S.Stef M-SP36 Km1000,38.1011,15.4933,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),395,S.Stef M-SP36 Km1300,38.1017,15.491,bus,3,26,6
+mdb-3779,Azienda Trasporti Messina (ATM),396,S.Stef M-SP36 Km1550,38.1013,15.4882,bus,3,26,6
+mdb-3779,Azienda Trasporti Messina (ATM),397,S.Stef M-SP36 Km1800,38.1021,15.486,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),398,S.Stef M-SP36 Km2000,38.102,15.4838,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),399,SS Briga-SP36 Km2150,38.1011,15.4828,bus,3,23,6
+mdb-3779,Azienda Trasporti Messina (ATM),400,S. Stefano Briga,38.1001,15.4811,bus,3,47,12
+mdb-3779,Azienda Trasporti Messina (ATM),401,GS Anna- V.Comunale,38.1088,15.5066,bus,2,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),4011,"SS 113, 88  V. T.",38.243189,15.447787,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),4012,V. Naz. Vil. Tir.,38.241965,15.446409,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),4013,Via Naz. via Marina,38.240806,15.442109,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),4014,Via Naz. via Zizzo,38.240384,15.438914,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),4015,Via Naz. ENI,38.237631,15.435549,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),4016,Via Naz. Stu,38.235976,15.432289,bus,4,72,0
+mdb-3779,Azienda Trasporti Messina (ATM),4018,SP. 42 fer. 1,38.193919,15.534542,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),4019,SP. 42 fer.2,38.195582,15.527903,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),402,GS Anna-V Comunale18,38.1093,15.5044,bus,2,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),4020,SP. 42 fer. 4,38.200029,15.52797,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),4021,SP. 42 fermata 5,38.200624,15.52838,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),4023,SP. 42 fermata 3,38.198219,15.526165,bus,1,8,0
+mdb-3779,Azienda Trasporti Messina (ATM),4024,"Via Nazionale, 276",38.239295,15.43675,bus,1,23,0
+mdb-3779,Azienda Trasporti Messina (ATM),403,GS Anna- V. Comunale,38.1102,15.503,bus,2,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),404,GS.Anna- V. Comunale,38.1111,15.4996,bus,2,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),405,GS Anna-V Comunale82,38.1124,15.4981,bus,2,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),406,Galati S. Lucia,38.112,15.4963,bus,2,29,0
+mdb-3779,Azienda Trasporti Messina (ATM),407,MS. Marco-SP38 Km150,38.1194,15.5117,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),408,MS. Marco-SP38 Km390,38.1199,15.5093,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),409,MS. Marco-SP38 Km600,38.1211,15.5075,bus,2,15,12
+mdb-3779,Azienda Trasporti Messina (ATM),410,MS. Marco-SP38 Km930,38.120701,15.50542,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),411,MS Marco-SP38 Km1100,38.121447,15.504966,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),412,MS Marco-SP38 Km1200,38.122515,15.503061,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),413,MS Marco-SP38 Km1500,38.1219,15.5015,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),414,MS Marco-SP38 Km2200,38.123387,15.495689,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),415,MS Marco-SP38 Km2400,38.1238,15.4937,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),416,MS Pietr-SP38 Km2600,38.1245,15.4912,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),417,MS Pietr-SP38 Km2700,38.1246,15.4905,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),418,MSPietro-SP38 Km2900,38.1262,15.4892,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),419,MSPietro-SP38 Km3000,38.1265,15.4884,bus,2,15,8
+mdb-3779,Azienda Trasporti Messina (ATM),420,M.li S. Pietro,38.1267,15.4874,bus,2,30,8
+mdb-3779,Azienda Trasporti Messina (ATM),421,Larder Inf-SP39 Km50,38.1396,15.5228,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),422,Lard Inf-SP39 Km360,38.1399,15.5193,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),423,Lard Inf-SP39 Km800,38.1415,15.5163,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),424,Lard Inf-SP39 Km1470,38.141493,15.51188,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),425,Lard Inf-SP39 Km1600,38.1411,15.5069,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),426,Lard Inf-SP39 Km1800,38.141017,15.504408,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),427,Lard Inf-SP39 Km2100,38.1418,15.5034,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),428,Lard Inf-SP39 Km2300,38.1412,15.502,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),429,Lard Inf-SP39 Km2500,38.141823,15.500461,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),430,Lard Inf-SP39 Km2700,38.1433,15.4997,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),431,Lard Sup-SP39 Km3000,38.14206,15.497364,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),432,Larderia Sup.- SP39 Km 3-300,38.141681,15.495252,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),433,LardSup- SP39 Km3500,38.1398,15.4959,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),434,Lard Sup-SP39 Km3700,38.1391,15.494962,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),435,Lard Sup-SP39 Km3800,38.1382,15.495,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),436,Lar Sup-SP39 Km4000,38.1371,15.494,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),437,Lard Sup-SP39 Km4500,38.1359,15.4915,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),438,Lard Sup-SP39 Km4900,38.1338,15.4906,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),439,Lard Sup-SP39 Km5100,38.133373,15.489424,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),440,Tipoldo- SP39 Km5700,38.131928,15.486046,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),441,Tipoldo,38.1316,15.4849,bus,2,35,12
+mdb-3779,Azienda Trasporti Messina (ATM),442,V. Comunale Km 150,38.1449,15.5238,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),443,V. Comunale Km 460,38.1464,15.5209,bus,2,34,11
+mdb-3779,Azienda Trasporti Messina (ATM),444,V. Comunale Km 650,38.1473,15.519,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),445,V. Comunale Km 840,38.1477,15.517,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),446,V. Comunale Km 980,38.148031,15.515146,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),447,V. Comunale Km 1400,38.150017,15.511763,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),448,Zafferia  1800,38.1526,15.5087,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),449,Zafferia Case Pop,38.15348,15.509621,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),450,Zafferia Km 2-000,38.1529,15.5072,bus,2,17,11
+mdb-3779,Azienda Trasporti Messina (ATM),451,Zafferia,38.1523,15.5064,bus,2,34,11
+mdb-3779,Azienda Trasporti Messina (ATM),452,St Com SLucia Km140,38.1498,15.5273,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),453,S.Com. S.Lucia Km400,38.1512,15.5252,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),454,St.Com S.Lucia Km550,38.1525,15.5251,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),455,St. Com SLucia Km800,38.1542,15.5242,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),456,S. Lucia-Scuola Elem,38.155,15.523,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),457,St.Com SLucia Km1100,38.1562,15.522,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),458,S. Lucia Km300,38.1503,15.5256,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),459,C.se Arcobaleno,38.155194,15.519129,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),460,Case Arcobaleno 173,38.155,15.5162,bus,2,24,10
+mdb-3779,Azienda Trasporti Messina (ATM),462,Case Arcobaleno fine,38.156025,15.5143,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),463,St. Militare-S Lucia,38.1582,15.5161,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),464,SCom S.Lucia Km2000,38.1605,15.5154,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),465,S.Com S.Lucia Km2300,38.1619,15.5128,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),466,SFilippo i.-VLibertà,38.1625,15.5123,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),467,SFili-V.Libertà n37,38.1628,15.5111,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),468,SFil - VLibertà n69,38.163128,15.509938,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),469,S. Filippo inf.,38.1636,15.509,bus,2,25,10
+mdb-3779,Azienda Trasporti Messina (ATM),470,Ch. S. Lucia,38.1568,15.5202,bus,1,15,10
+mdb-3779,Azienda Trasporti Messina (ATM),471,V. S. Lucia- 1,38.157,15.5187,bus,1,15,10
+mdb-3779,Azienda Trasporti Messina (ATM),472,V. S. Lucia- 2,38.1581,15.5174,bus,1,15,10
+mdb-3779,Azienda Trasporti Messina (ATM),474,Militare-Città Sole,38.1533,15.5131,bus,2,27,10
+mdb-3779,Azienda Trasporti Messina (ATM),475,P.no di Zona,38.1528,15.5151,bus,2,54,20
+mdb-3779,Azienda Trasporti Messina (ATM),478,fratelli Di Mari-f 1,38.204122,15.555684,bus,2,57,0
+mdb-3779,Azienda Trasporti Messina (ATM),479,fratelli Di Mari-f 2,38.203838,15.553527,bus,2,57,0
+mdb-3779,Azienda Trasporti Messina (ATM),480,Torrente Trapani- 6,38.204744,15.550633,bus,2,20,8
+mdb-3779,Azienda Trasporti Messina (ATM),481,Torrente Trapani 16,38.205,15.5491,bus,2,20,8
+mdb-3779,Azienda Trasporti Messina (ATM),482,T Trap-34 Cappuccini,38.2054,15.5474,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),483,Torrente Trapani- 40,38.205898,15.545587,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),484,Città Nuova fer.1,38.2064,15.5432,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),485,Città Nuova fer.2,38.2068,15.5402,bus,2,20,16
+mdb-3779,Azienda Trasporti Messina (ATM),486,Città Nuova,38.2064,15.5347,bus,2,40,16
+mdb-3779,Azienda Trasporti Messina (ATM),487,R. Livatino- V. 1A,38.1526,15.5296,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),488,R. Livatino- V. 17R,38.1533,15.5288,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),489,Livatino-V Gelsomini,38.154758,15.528496,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),490,CEP,38.1554,15.5267,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),491,V. degli Agrumi,38.153007,15.526874,bus,1,9,0
+mdb-3779,Azienda Trasporti Messina (ATM),493,V. Contesse- 20,38.1534,15.5326,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),494,V. Calispera- 2,38.1524,15.5333,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),495,scuola S. D'Acquisto,38.151182,15.53229,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),496,V. Calispera- 41,38.1501,15.5316,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),497,V. Beatrice- 55,38.1491,15.533,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),498,V. Beatrice- 22,38.1503,15.5334,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),499,Vill. UNRA,38.151311,15.534291,bus,1,28,0
+mdb-3779,Azienda Trasporti Messina (ATM),500,P.Castelli-G.Versaci,38.1963,15.5372,bus,4,30,6
+mdb-3779,Azienda Trasporti Messina (ATM),501,V. Pietra Santa,38.1927,15.5383,bus,1,3,0
+mdb-3779,Azienda Trasporti Messina (ATM),502,Sp. 42- fer. 1,38.1916,15.5389,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),503,piazza Gonzaga,38.1869,15.5415,bus,3,36,12
+mdb-3779,Azienda Trasporti Messina (ATM),504,V. N. Casazza- 69,38.187,15.5434,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),505,V. N. Casazza- V. Gelone,38.1865,15.5444,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),506,V. Gelone- 9,38.1881,15.5429,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),507,chiesa del Rosario,38.1887,15.5418,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),508,V. Montepiselli- 33,38.1902,15.5409,bus,3,18,6
+mdb-3779,Azienda Trasporti Messina (ATM),510,C.so Cavour- 28,38.19026,15.5521,bus,17,230,78
+mdb-3779,Azienda Trasporti Messina (ATM),511,C. Cavour-Maurolico,38.1918,15.5531,bus,17,230,78
+mdb-3779,Azienda Trasporti Messina (ATM),512,C Cavour-p.zza Anton,38.194047,15.554483,bus,17,230,78
+mdb-3779,Azienda Trasporti Messina (ATM),513,C.Cavour T. V. Emanu,38.195792,15.555538,bus,17,230,78
+mdb-3779,Azienda Trasporti Messina (ATM),514,V.Gar-V.lla Mazzini,38.197992,15.557467,bus,31,304,94
+mdb-3779,Azienda Trasporti Messina (ATM),515,V. Gari- S. Giuliano,38.201181,15.557815,bus,31,304,94
+mdb-3779,Azienda Trasporti Messina (ATM),516,V. Gar- V. P. Salvo,38.204091,15.558074,bus,31,304,94
+mdb-3779,Azienda Trasporti Messina (ATM),517,Giostra-M S.Orsola,38.207,15.5575,bus,8,64,4
+mdb-3779,Azienda Trasporti Messina (ATM),518,Giostra-V. Alibrandi,38.20846,15.554934,bus,8,64,4
+mdb-3779,Azienda Trasporti Messina (ATM),519,Regina Elena 51,38.209412,15.555238,bus,5,57,21
+mdb-3779,Azienda Trasporti Messina (ATM),520,Reg Elena-Ogliastri,38.209043,15.55776,bus,5,57,21
+mdb-3779,Azienda Trasporti Messina (ATM),521,Regina Elena- 38,38.2108,15.56,bus,5,57,21
+mdb-3779,Azienda Trasporti Messina (ATM),522,Regina Elena- 117,38.212321,15.55952,bus,5,57,21
+mdb-3779,Azienda Trasporti Messina (ATM),523,"Via L. Sciascia, 4",38.213842,15.557781,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),524,"Via L. Sciascia, 10",38.215367,15.555975,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),525,Piazza XXV Aprile,38.2164,15.5537,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),526,P.zza XXV Aprile,38.216608,15.554052,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),527,"Via L. Sciascia, 31",38.218511,15.553477,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),528,Sciascia- V. Olimpia,38.219732,15.553261,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),529,V Olimpia-c Iride 83,38.217756,15.555052,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),530,V. Olimpia,38.217127,15.557531,bus,2,9,8
+mdb-3779,Azienda Trasporti Messina (ATM),531,Cappellani-V Olimpia,38.216677,15.558492,bus,2,9,8
+mdb-3779,Azienda Trasporti Messina (ATM),532,V Cappellani-Grifone,38.217512,15.559525,bus,2,9,8
+mdb-3779,Azienda Trasporti Messina (ATM),533,V.co Anastasi,38.2196,15.5574,bus,3,19,8
+mdb-3779,Azienda Trasporti Messina (ATM),534,Leonardi-scuola elem,38.221,15.5578,bus,3,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),535,V. Leonardi- 42,38.222074,15.557065,bus,3,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),536,V Fiore- ist. Basile,38.224814,15.556672,bus,3,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),537,V. G. A. Bosurgi- 7,38.226457,15.555348,bus,3,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),538,Bosurgi- comp. Eolo,38.2273,15.5565,bus,3,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),539,Bosurgi-largo Citola,38.2285,15.5566,bus,3,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),540,C.da Citola- 20,38.2293,15.5555,bus,4,38,14
+mdb-3779,Azienda Trasporti Messina (ATM),541,SP44- C.da Citola,38.230816,15.555728,bus,4,38,14
+mdb-3779,Azienda Trasporti Messina (ATM),542,C.da Sorba,38.232754,15.554879,bus,4,38,14
+mdb-3779,Azienda Trasporti Messina (ATM),543,SP44- rif. La Sterza,38.2348,15.5538,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),544,Campoita-Aldebaran,38.2366,15.5533,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),545,Camp Italia Le Tuie,38.2368,15.5538,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),546,Campo Italia. Athena,38.237173,15.554477,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),547,Cam Italia c Italia,38.238702,15.5544,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),548,SP44- 16,38.2374,15.5565,bus,1,16,0
+mdb-3779,Azienda Trasporti Messina (ATM),549,Portella Arena,38.2428,15.5555,bus,1,32,0
+mdb-3779,Azienda Trasporti Messina (ATM),550,Garib. torr. Trapani,38.2049,15.558,bus,29,283,94
+mdb-3779,Azienda Trasporti Messina (ATM),551,Garibaldi-P. Juvarra,38.203209,15.557777,bus,30,303,94
+mdb-3779,Azienda Trasporti Messina (ATM),552,Garibaldi- F. Crispi,38.2003,15.5575,bus,29,294,94
+mdb-3779,Azienda Trasporti Messina (ATM),553,V.le Giostra,38.206443,15.558971,bus,23,223,74
+mdb-3779,Azienda Trasporti Messina (ATM),554,Liberta'-S.Francesco,38.208,15.5613,bus,23,223,74
+mdb-3779,Azienda Trasporti Messina (ATM),555,Libertà- Caronte,38.2109,15.5613,bus,23,223,74
+mdb-3779,Azienda Trasporti Messina (ATM),556,V.le Libertà- Ringo,38.213473,15.562482,bus,23,223,74
+mdb-3779,Azienda Trasporti Messina (ATM),557,Museo,38.217172,15.565485,bus,21,195,67
+mdb-3779,Azienda Trasporti Messina (ATM),558,Annunziata-Vlla Luce,38.218221,15.564859,bus,10,156,50
+mdb-3779,Azienda Trasporti Messina (ATM),559,annunziata- S. Elena,38.218636,15.562922,bus,10,156,50
+mdb-3779,Azienda Trasporti Messina (ATM),560,V.le Annunziata- 14,38.2189,15.5612,bus,7,56,26
+mdb-3779,Azienda Trasporti Messina (ATM),561,V.le Annunziata- 29,38.2191,15.5591,bus,7,56,26
+mdb-3779,Azienda Trasporti Messina (ATM),562,V.le Annunziata- 44,38.2196,15.5579,bus,6,56,12
+mdb-3779,Azienda Trasporti Messina (ATM),564,V. Fiore,38.221182,15.558513,bus,3,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),565,V. Fiore-Padre Pio,38.222894,15.559723,bus,3,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),566,V. Fiore- I Falchi,38.2239,15.559,bus,3,19,14
+mdb-3779,Azienda Trasporti Messina (ATM),567,Militare C Italia 1,38.228402,15.55538,bus,2,28,0
+mdb-3779,Azienda Trasporti Messina (ATM),568,Militare Ca Italia 2,38.2281,15.5541,bus,2,28,0
+mdb-3779,Azienda Trasporti Messina (ATM),569,Militare c Italia 3,38.226997,15.55433,bus,2,28,0
+mdb-3779,Azienda Trasporti Messina (ATM),570,SP44- V. A. Giuffrè,38.225702,15.553568,bus,2,27,0
+mdb-3779,Azienda Trasporti Messina (ATM),571,Annunziata-Vittorini,38.223803,15.553506,bus,4,32,4
+mdb-3779,Azienda Trasporti Messina (ATM),572,SS. Annunziata- 414,38.2237,15.553,bus,4,42,22
+mdb-3779,Azienda Trasporti Messina (ATM),573,Annunziata-cda Conte,38.2245,15.5516,bus,4,42,22
+mdb-3779,Azienda Trasporti Messina (ATM),574,Idelson-piano Greci,38.2249,15.5475,bus,4,42,22
+mdb-3779,Azienda Trasporti Messina (ATM),575,S Idelson-Sperone,38.224,15.5498,bus,4,42,22
+mdb-3779,Azienda Trasporti Messina (ATM),576,ann 101a-Elementare,38.222227,15.554082,bus,4,32,4
+mdb-3779,Azienda Trasporti Messina (ATM),577,85Chiesa Annunziata,38.22096,15.555856,bus,4,32,4
+mdb-3779,Azienda Trasporti Messina (ATM),578,V. Annunziata 69,38.219965,15.557361,bus,4,32,4
+mdb-3779,Azienda Trasporti Messina (ATM),582,R Elena-S. Licandro,38.213769,15.558748,bus,2,38,13
+mdb-3779,Azienda Trasporti Messina (ATM),583,RElena- Cappellani,38.214289,15.561538,bus,2,38,13
+mdb-3779,Azienda Trasporti Messina (ATM),584,V.le Regina Elena363,38.215981,15.562089,bus,2,38,13
+mdb-3779,Azienda Trasporti Messina (ATM),585,Regina Elena-S Elena,38.217984,15.561937,bus,2,38,13
+mdb-3779,Azienda Trasporti Messina (ATM),587,R Margh-Osservatorio,38.2008,15.553,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),588,R Margherita-Lourdes,38.2026,15.552,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),589,Regina Margherita-63,38.204,15.5512,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),590,R Margh-Ignatianum,38.205386,15.552735,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),592,Regina Margherita-87,38.205155,15.554567,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),593,Reg Margherita- 87a,38.2063,15.5531,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),594,R Elena10-S Domenico,38.20745,15.553097,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),596,Regina Elena- 61,38.208021,15.553618,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),597,V.le Giostra- 10,38.209214,15.553727,bus,10,64,14
+mdb-3779,Azienda Trasporti Messina (ATM),598,Giostra 50-F. Basile,38.21,15.5517,bus,10,64,14
+mdb-3779,Azienda Trasporti Messina (ATM),599,Giostra-V M. Scuderi,38.210401,15.55015,bus,10,64,14
+mdb-3779,Azienda Trasporti Messina (ATM),600,V.le Giostra- 18,38.210988,15.548092,bus,9,49,14
+mdb-3779,Azienda Trasporti Messina (ATM),601,Giostra- V. Adamello,38.2116,15.5466,bus,9,49,14
+mdb-3779,Azienda Trasporti Messina (ATM),602,V.le Giostra- 73,38.2123,15.545,bus,10,64,14
+mdb-3779,Azienda Trasporti Messina (ATM),603,Giostra-Curcuruto,38.213084,15.542267,bus,10,64,14
+mdb-3779,Azienda Trasporti Messina (ATM),604,Ch. Maria di Gesù,38.2139,15.5396,bus,10,64,14
+mdb-3779,Azienda Trasporti Messina (ATM),605,Giostra- S Jachiddu,38.214676,15.537866,bus,9,53,18
+mdb-3779,Azienda Trasporti Messina (ATM),606,V.le Giostra- 84,38.216519,15.534925,bus,9,53,18
+mdb-3779,Azienda Trasporti Messina (ATM),607,Giostra-  Ritiro,38.219476,15.532104,bus,9,53,18
+mdb-3779,Azienda Trasporti Messina (ATM),608,Giostra- Autostrada,38.221135,15.53006,bus,9,53,18
+mdb-3779,Azienda Trasporti Messina (ATM),609,Ch. di S. Michele,38.221897,15.52795,bus,9,62,18
+mdb-3779,Azienda Trasporti Messina (ATM),610,torrente S. Michele,38.223493,15.527006,bus,6,42,12
+mdb-3779,Azienda Trasporti Messina (ATM),611,S. Michele,38.226502,15.526519,bus,6,57,12
+mdb-3779,Azienda Trasporti Messina (ATM),612,Reg Marg-V.lla Salus,38.199428,15.549278,bus,6,77,21
+mdb-3779,Azienda Trasporti Messina (ATM),613,Sal. Ogliastri- 8,38.2094,15.5542,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),614,Sal. Ogliastri- 51,38.2111,15.5556,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),615,Forte Ogliastri,38.2111,15.5542,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),618,coop. C.sa Nostra,38.2143,15.5397,bus,1,30,0
+mdb-3779,Azienda Trasporti Messina (ATM),619,C.sa Nostra,38.2164,15.5418,bus,1,15,0
+mdb-3779,Azienda Trasporti Messina (ATM),620,V. S. Jachiddu- 19,38.2153,15.5377,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),621,V. S. Jachiddu- 33,38.217,15.5358,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),622,res. S. Jachiddu,38.2176,15.5363,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),623,V. S. Jachiddu- 90,38.2174,15.5382,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),624,Jachiddu- Azalea 73,38.2184,15.5392,bus,1,0,6
+mdb-3779,Azienda Trasporti Messina (ATM),625,V. S. Jachiddu- 61,38.218,15.5414,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),626,Jachiddu-S Francesco,38.2195,15.5441,bus,1,0,6
+mdb-3779,Azienda Trasporti Messina (ATM),627,Sal. Tremonti- 40,38.2188,15.5458,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),628,Sal. Tremonti- 39,38.2169,15.5481,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),629,Tremonti-Città Giard,38.2159,15.5496,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),630,Sal. Tremonti- 18,38.215,15.5517,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),631,Sal. Tremonti- 1,38.2141,15.5538,bus,2,20,6
+mdb-3779,Azienda Trasporti Messina (ATM),632,V.lla De Gregorio,38.2104,15.5496,bus,11,83,18
+mdb-3779,Azienda Trasporti Messina (ATM),633,Giostra-V Eduardo,38.2101,15.5508,bus,11,83,18
+mdb-3779,Azienda Trasporti Messina (ATM),634,Giostra-V Principe T,38.209647,15.552364,bus,11,83,18
+mdb-3779,Azienda Trasporti Messina (ATM),636,V. Palermo- 690,38.2131,15.5375,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),637,V. Palermo- 587,38.213471,15.535492,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),638,V. Palermo- 754,38.213186,15.532054,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),639,V. Palermo- 731,38.212355,15.528322,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),640,V. Palermo- 846,38.211193,15.526447,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),641,SS113- 1,38.209503,15.525933,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),642,SS113- 906,38.207593,15.5246,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),643,Noviziato Casazza,38.2033,15.5228,bus,3,19,2
+mdb-3779,Azienda Trasporti Messina (ATM),644,SS113-Centro Neurol,38.206612,15.520029,bus,3,19,2
+mdb-3779,Azienda Trasporti Messina (ATM),645,SS113- Centro Neurolesi Ospes,38.207709,15.51765,bus,3,19,2
+mdb-3779,Azienda Trasporti Messina (ATM),646,SS113-Quattro Strade,38.2157,15.506,bus,3,27,2
+mdb-3779,Azienda Trasporti Messina (ATM),647,SS113- Loc.nda 1,38.229496,15.497805,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),648,SS113- Loc.nda 2,38.230017,15.495907,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),649,SS113- Loc.nda 3,38.230646,15.493353,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),650,SS113- Loc.nda 4,38.2305,15.4893,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),651,SS113- Loc.nda 5,38.2307,15.4847,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),652,SS113- Loc.nda 6,38.230582,15.481198,bus,2,11,2
+mdb-3779,Azienda Trasporti Messina (ATM),653,Vill. Gesso-Cimitero,38.232092,15.477098,bus,2,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),654,Vill. Gesso-Castello,38.232686,15.475001,bus,2,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),655,Vill. Gesso-Castello,38.233605,15.471704,bus,2,22,4
+mdb-3779,Azienda Trasporti Messina (ATM),656,Vill Gesso-Belvedere,38.234115,15.46933,bus,1,22,0
+mdb-3779,Azienda Trasporti Messina (ATM),657,Vill. Gesso- 37,38.235104,15.46862,bus,1,22,0
+mdb-3779,Azienda Trasporti Messina (ATM),658,Gesso,38.2364,15.468,bus,1,22,0
+mdb-3779,Azienda Trasporti Messina (ATM),659,SP50-loc Reginella,38.228,15.5242,bus,4,27,6
+mdb-3779,Azienda Trasporti Messina (ATM),660,SP50-  Reginella 2,38.2281,15.5232,bus,4,27,6
+mdb-3779,Azienda Trasporti Messina (ATM),661,SP50- M.te Bandiera,38.2269,15.5204,bus,4,27,6
+mdb-3779,Azienda Trasporti Messina (ATM),662,Cast-Bivio Salice,38.2365,15.5254,bus,4,27,6
+mdb-3779,Azienda Trasporti Messina (ATM),663,SP51- Padre Pio,38.2377,15.5154,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),664,SP51- fer. 2,38.2378,15.5131,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),665,SP51-fer. 3 - chiesa,38.2382,15.511,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),666,SP51- fer. 4,38.2411,15.5111,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),667,SP51- fer. 5,38.2431,15.5039,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),668,SP51- fer. 6,38.244698,15.502937,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),669,SP51- fer 7 Cimitero,38.2439,15.4989,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),670,fer 8-dopo Cimitero,38.2452,15.4959,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),671,SP51- fer. 9,38.2467,15.496,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),672,fer. 10 - Madonnina,38.248,15.496,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),673,Salice-V. Pr Umberto,38.2491,15.4971,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),674,Pri Umberto19 salice,38.2497,15.4968,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),675,Salice-V Umb-Bar,38.250268,15.49548,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),676,salice chiesa,38.250776,15.493787,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),677,Salice-Umberto 209,38.251614,15.491718,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),678,Salice-V.Umberto 239,38.2527,15.4892,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),679,SP51- 12,38.256908,15.48413,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),680,SP51- V.lla Romeo,38.2585,15.4817,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),681,SP51- V.lla Ferraù,38.259526,15.480076,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),682,SP51-Torr Marmora,38.264803,15.473972,bus,2,12,2
+mdb-3779,Azienda Trasporti Messina (ATM),683,SS113- Km 30-300,38.264303,15.472891,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),684,SS113- Km 30-700,38.262205,15.46919,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),685,SS113- Km 31-100,38.259501,15.465981,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),686,SS113- Campanella,38.255812,15.461875,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),687,SS113- Ortoliuzzo,38.2522,15.4578,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),688,SS113-Pontegallo 23,38.249532,15.454656,bus,3,40,11
+mdb-3779,Azienda Trasporti Messina (ATM),689,SS113- Pontegallo 44,38.248038,15.453223,bus,3,68,20
+mdb-3779,Azienda Trasporti Messina (ATM),690,P.teGallo,38.2455,15.4503,bus,3,68,26
+mdb-3779,Azienda Trasporti Messina (ATM),691,Paradiso-V Pomp n.17,38.219394,15.565851,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),692,Paradiso-V.Pompea 45,38.221481,15.565689,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),693,V. C. Pompea 245,38.223974,15.566755,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),694,Paradiso-  Poste,38.2266,15.5685,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),695,Contem- C.Pompea 239,38.2292,15.5698,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),696,Contem- V.Pompea419,38.2323,15.571,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),697,Cont.- V.lla Bosurgi,38.2343,15.5721,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),698,Pace-V.C Pompea Pace,38.236622,15.575359,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),699,Pace- Trocadero,38.2382,15.5778,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),700,Grotte- Pompea n.836,38.2419,15.58,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),701,Grotte- c.da Fortino,38.244201,15.580882,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),702,Grotte-Pompea n.1129,38.2464,15.5828,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),703,Grotte-Pompea n 1279,38.2479,15.5847,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),704,Grotte-Pompea n.1349,38.2494,15.5877,bus,14,190,67
+mdb-3779,Azienda Trasporti Messina (ATM),705,Torrente Guardia-f 1,38.2513,15.5875,bus,3,25,9
+mdb-3779,Azienda Trasporti Messina (ATM),706,Torrente Guardia-f 2,38.251424,15.586756,bus,4,23,15
+mdb-3779,Azienda Trasporti Messina (ATM),707,SP45- Faro Sup 85,38.25699,15.596856,bus,3,24,2
+mdb-3779,Azienda Trasporti Messina (ATM),708,SP45- Faro Sup n. 33,38.2576,15.593,bus,3,24,2
+mdb-3779,Azienda Trasporti Messina (ATM),709,Faro Sup.re Km 2200,38.2589,15.5872,bus,3,24,2
+mdb-3779,Azienda Trasporti Messina (ATM),710,FaroSup-V. Messina 4,38.2607,15.5842,bus,3,24,2
+mdb-3779,Azienda Trasporti Messina (ATM),711,FaroSup- Messina n16,38.2626,15.5835,bus,3,34,2
+mdb-3779,Azienda Trasporti Messina (ATM),712,FaroSup-Pzza S Rocco,38.264814,15.58324,bus,4,34,8
+mdb-3779,Azienda Trasporti Messina (ATM),713,V. Lecce n. 46,38.2634,15.5818,bus,3,14,8
+mdb-3779,Azienda Trasporti Messina (ATM),714,FaroSup. - V. Lecce,38.262786,15.580085,bus,3,14,8
+mdb-3779,Azienda Trasporti Messina (ATM),715,FaroSup. - Cimitero,38.2617,15.5804,bus,3,14,8
+mdb-3779,Azienda Trasporti Messina (ATM),716,Curcuraci-C Sardella,38.261823,15.577553,bus,3,14,8
+mdb-3779,Azienda Trasporti Messina (ATM),717,SP45 Curcuraci,38.262375,15.575494,bus,3,14,8
+mdb-3779,Azienda Trasporti Messina (ATM),718,Curcuraci-c Sicim 8,38.2623,15.5722,bus,3,14,8
+mdb-3779,Azienda Trasporti Messina (ATM),719,Curcuraci-B Marotta,38.2609,15.569,bus,3,14,8
+mdb-3779,Azienda Trasporti Messina (ATM),720,Curcuraci- B Marotta,38.2616,15.5676,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),721,Curcuraci-comp. More,38.2639,15.5664,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),722,Curcuraci Km 6200,38.2617,15.5614,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),723,Curcuraci Km 6500,38.260988,15.559024,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),724,Massa S Giov 7700,38.259301,15.548888,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),725,Massa S.Giov Km 9700,38.25939,15.543799,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),726,Massa S Giov Km 9900,38.259862,15.542298,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),727,Massa SGiov Km 10000,38.262093,15.542414,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),728,Massa SGiov Km 10200,38.263619,15.542879,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),729,Massa SGiov-Chiesa,38.264886,15.543828,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),730,Massa-Pzza SGiovanni,38.2659,15.545,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),731,Massa SGiov Km10800,38.267875,15.545963,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),732,Massa SLucia Km11000,38.268787,15.547377,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),733,Massa S. Lucia 5,38.2686,15.5482,bus,2,14,2
+mdb-3779,Azienda Trasporti Messina (ATM),734,Massa SLucia-sc elem,38.2703,15.5481,bus,3,29,2
+mdb-3779,Azienda Trasporti Messina (ATM),735,M SNicola Km12000,38.271031,15.543139,bus,2,15,2
+mdb-3779,Azienda Trasporti Messina (ATM),736,Mas S.Giorgio inizio,38.2739,15.537148,bus,2,15,2
+mdb-3779,Azienda Trasporti Messina (ATM),737,SP50 Massa S.Giorgio,38.275225,15.537007,bus,3,29,6
+mdb-3779,Azienda Trasporti Messina (ATM),738,Massa S. Giorgio 41,38.273689,15.536878,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),739,SGiorgio-Vigna Gr.de,38.272354,15.535839,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),740,SP50 Castanea-inizio,38.2698,15.531,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),741,Castanea-Camarda C,38.2684,15.5285,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),742,SP50 Castanea,38.2675,15.5254,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),743,Castanea-C. vinicola,38.2659,15.5234,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),744,Castanea-p Rosario,38.2634,15.5217,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),745,SP50 Castanea- 5a,38.263243,15.523127,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),746,SP50 Castanea- C.sa Popolari,38.261865,15.524468,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),747,SP50 Castanea,38.26027,15.52388,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),748,SP50 Castanea,38.259795,15.523825,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),749,S Cosimo-Carabinieri,38.256996,15.522123,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),750,SP50 S. Cosimo- 117,38.2546,15.5233,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),751,SP50 S. Cosimo- 125,38.2521,15.5243,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),752,Cosimo-C.sa Riposo,38.2511,15.5269,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),753,SP50 C.da Orbo,38.2481,15.5278,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),754,SP50,38.2411,15.5254,bus,2,15,4
+mdb-3779,Azienda Trasporti Messina (ATM),755,F Guardia-Autodromo,38.250531,15.591061,bus,13,165,76
+mdb-3779,Azienda Trasporti Messina (ATM),756,Guardia-Pompea 52-62,38.2519,15.5946,bus,13,165,76
+mdb-3779,Azienda Trasporti Messina (ATM),757,S.Agata-Pompea n1553,38.2525,15.5966,bus,13,165,76
+mdb-3779,Azienda Trasporti Messina (ATM),758,S.Agata Pompea n1647,38.254036,15.599922,bus,13,165,76
+mdb-3779,Azienda Trasporti Messina (ATM),759,S.Agata-Pompea n1681,38.255727,15.602784,bus,13,165,76
+mdb-3779,Azienda Trasporti Messina (ATM),760,Ganzirri- V. Papardo,38.256625,15.605167,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),761,Ganzirri-S Petrarca,38.2577,15.6067,bus,7,144,65
+mdb-3779,Azienda Trasporti Messina (ATM),762,Ganzirri- V. Petraro,38.2596,15.6096,bus,4,111,55
+mdb-3779,Azienda Trasporti Messina (ATM),763,Ganz.-Pompea n1861,38.2607,15.6124,bus,4,111,55
+mdb-3779,Azienda Trasporti Messina (ATM),764,Ganzirri- Ortopedico,38.261256,15.615126,bus,4,111,55
+mdb-3779,Azienda Trasporti Messina (ATM),765,Ganzir.-Pompea n1929,38.2622,15.6181,bus,4,111,55
+mdb-3779,Azienda Trasporti Messina (ATM),766,Ganzirri-Pompea 1955,38.2628,15.6215,bus,4,111,55
+mdb-3779,Azienda Trasporti Messina (ATM),767,Ganzirri-Pompea- 382,38.2644,15.6271,bus,4,111,55
+mdb-3779,Azienda Trasporti Messina (ATM),768,Ganzirri-Pompea 2055,38.2659,15.6308,bus,5,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),769,Ganzirri-Pompea 2095,38.2665,15.6324,bus,5,112,55
+mdb-3779,Azienda Trasporti Messina (ATM),770,Mortelle- Km. 11-200,38.269194,15.633451,bus,3,90,28
+mdb-3779,Azienda Trasporti Messina (ATM),771,Mortelle-V.la Regina,38.27064,15.632945,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),772,Mort- Lido Mortelle,38.271303,15.6293,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),773,Mortelle-  n. 33,38.271401,15.627301,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),774,Mortel-Lido Delfino,38.27123,15.623793,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),775,Mortelle-  n. 75a,38.2711,15.6212,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),776,Mortelle-n. 42,38.271006,15.618599,bus,1,56,18
+mdb-3779,Azienda Trasporti Messina (ATM),777,Mort-Spiaggia D'Oro,38.27085,15.614589,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),778,Timpazzi- Km 13-400,38.270825,15.611208,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),779,Timpazzi-Km 13-900,38.271614,15.605004,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),780,Timpazzi- Km 14000,38.272172,15.601593,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),781,Timpazzi-Km 14600,38.273375,15.59679,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),782,Timpazzi- Km 14900,38.274853,15.592776,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),783,C.sa Bianca-Km 15150,38.277096,15.588599,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),784,C.sa Bianca-Km 15500,38.2781,15.5853,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),785,Tono- Km 15950,38.2803,15.5805,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),786,Tono-Km 16600,38.282303,15.576505,bus,1,56,18
+mdb-3779,Azienda Trasporti Messina (ATM),787,Tono-Km 16900,38.2842,15.5742,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),788,Tono- B  Faro Sup.,38.283966,15.57083,bus,3,38,15
+mdb-3779,Azienda Trasporti Messina (ATM),789,Tono-Km 17200,38.285896,15.569098,bus,3,38,15
+mdb-3779,Azienda Trasporti Messina (ATM),790,Tono-Torr. Mezzana,38.2904,15.5632,bus,3,38,15
+mdb-3779,Azienda Trasporti Messina (ATM),791,P Rocca-Acqualadrone,38.291549,15.555249,bus,3,38,15
+mdb-3779,Azienda Trasporti Messina (ATM),792,P.no Rocca- 20100,38.2939,15.5543,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),793,P.no Rocca-Km 20300,38.2943,15.552,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),794,P.no Rocca-Km 20500,38.294902,15.548532,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),795,Spartà-113- Km 20800,38.293355,15.546262,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),796,Spartà Km 21-300,38.294411,15.541897,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),797,Spartà -  Km 21800,38.293714,15.536796,bus,1,56,18
+mdb-3779,Azienda Trasporti Messina (ATM),798,P. Torre-Mezzacampa,38.293191,15.532979,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),799,P Torre-Km 22500,38.292624,15.528793,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),800,Mus.,38.217379,15.566031,bus,13,278,93
+mdb-3779,Azienda Trasporti Messina (ATM),801,P.no Torre-Km 23000,38.293,15.524,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),802,P.no Torre-km 23-400,38.292206,15.519067,bus,1,56,18
+mdb-3779,Azienda Trasporti Messina (ATM),803,P.no Torre-Km 23-700,38.291703,15.516604,bus,1,56,18
+mdb-3779,Azienda Trasporti Messina (ATM),804,Calamona- Pineta,38.290169,15.516464,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),805,Calamona-Km 24500,38.28909,15.516096,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),806,Calamona- Km 25300,38.289007,15.508386,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),807,S. Saba-Km 25600,38.2877,15.5068,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),808,S. Saba-Km 25800,38.286475,15.505533,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),809,S.Saba- disc. mare,38.28461,15.503598,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),810,S.Saba- disc. paese,38.282671,15.500213,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),811,S. Saba-cd. Musarra,38.2807,15.4965,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),812,Ponte Mella,38.2793,15.494479,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),813,S. Saba-Km 27350,38.2777,15.492,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),814,S. Saba- Km 27-500,38.276813,15.490966,bus,1,56,18
+mdb-3779,Azienda Trasporti Messina (ATM),815,Rodia-Km 27800,38.2752,15.4887,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),816,Rodia-Km 28000,38.27381,15.486972,bus,1,56,18
+mdb-3779,Azienda Trasporti Messina (ATM),817,Rodia-Km 28300,38.271773,15.484533,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),818,Rodia-Km 28500,38.2707,15.4832,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),819,Rodia-km 28850,38.267806,15.480764,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),820,Rodia-Km 29200,38.266897,15.478014,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),821,Marmora-P. Marmora,38.26551,15.474392,bus,1,28,9
+mdb-3779,Azienda Trasporti Messina (ATM),822,Ganz-Lago Gr.de n. 2,38.259,15.6087,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),823,Lago Gr.de n.41,38.2577,15.6104,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),824,Lago Gr.de n.70,38.2583,15.6129,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),825,Lago Gr.de n. 87,38.2589,15.6151,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),826,Lago Gr.de n.98,38.2603,15.6181,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),827,Lago Gr.de n. 106,38.2609,15.625,bus,3,38,20
+mdb-3779,Azienda Trasporti Messina (ATM),828,Ganz- SP46 n.127,38.260694,15.629763,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),829,T Faro-ex Motel Faro,38.261318,15.633016,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),830,Faro-V.Circuito 170,38.262715,15.635487,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),831,Faro-Circuito n.177,38.2642,15.6375,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),832,Torr. Faro,38.265526,15.638849,bus,6,253,122
+mdb-3779,Azienda Trasporti Messina (ATM),833,T Faro-V. Nuova 41,38.265,15.6414,bus,3,33,10
+mdb-3779,Azienda Trasporti Messina (ATM),834,T. Faro-p.zza Chiesa,38.2648,15.6429,bus,3,55,10
+mdb-3779,Azienda Trasporti Messina (ATM),835,T Faro-V. Pal n. 89,38.266,15.6462,bus,3,34,10
+mdb-3779,Azienda Trasporti Messina (ATM),836,V. Area Torr. n. 28,38.2668,15.649,bus,4,58,34
+mdb-3779,Azienda Trasporti Messina (ATM),837,T Faro-Circ Tirr 63,38.268881,15.650808,bus,4,85,61
+mdb-3779,Azienda Trasporti Messina (ATM),838,T Faro-Tor Bianca 33,38.271096,15.646923,bus,4,85,61
+mdb-3779,Azienda Trasporti Messina (ATM),839,T Faro-T Bianca 17a,38.271582,15.644063,bus,4,85,61
+mdb-3779,Azienda Trasporti Messina (ATM),840,T. Faro-T Bianca 2,38.271,15.6415,bus,4,85,61
+mdb-3779,Azienda Trasporti Messina (ATM),841,Torr. Faro- Poste,38.2709,15.6391,bus,3,34,10
+mdb-3779,Azienda Trasporti Messina (ATM),842,Ist. Marino,38.270911,15.633903,bus,3,34,10
+mdb-3779,Azienda Trasporti Messina (ATM),843,ACQUAL- Lungomare 13,38.2963,15.5555,bus,2,20,12
+mdb-3779,Azienda Trasporti Messina (ATM),844,Aquala-Lungomare 189,38.2978,15.5538,bus,2,10,6
+mdb-3779,Azienda Trasporti Messina (ATM),845,Aqual-Lungomare  249,38.2988,15.5521,bus,2,20,12
+mdb-3779,Azienda Trasporti Messina (ATM),846,Acqualadrone,38.2998,15.5501,bus,2,20,12
+mdb-3779,Azienda Trasporti Messina (ATM),847,Panoramica-vle Tigli,38.2196,15.5638,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),848,Panoramica-Eden Park,38.223094,15.564641,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),849,Panoramica  574,38.225304,15.564712,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),850,Panoramica - Parnaso,38.226358,15.565699,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),851,Panoramica-L Verde 1,38.227495,15.566557,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),852,Panoramica-L Verde 2,38.229295,15.56824,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),853,Panoramica-Rialto A,38.231003,15.56831,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),854,Panoramica-Km 2200,38.232876,15.569956,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),855,Panoramica - Km 2500,38.236481,15.572116,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),856,Panoramica-Cimitero,38.239073,15.575619,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),857,Panoramica-Parcheg,38.241679,15.57844,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),858,Panoramica  Km 4400,38.248321,15.582992,bus,2,32,15
+mdb-3779,Azienda Trasporti Messina (ATM),859,Panoramica  Km 6300,38.258022,15.598634,bus,3,47,4
+mdb-3779,Azienda Trasporti Messina (ATM),860,Panoramica Km 8100,38.266536,15.61587,bus,1,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),861,Panoramica Km 8700,38.266437,15.622791,bus,1,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),862,Frantinaro,38.2689,15.6252,bus,2,31,0
+mdb-3779,Azienda Trasporti Messina (ATM),863,D'Alcon-V. Archimede,38.261264,15.599643,bus,6,134,38
+mdb-3779,Azienda Trasporti Messina (ATM),864,D'Alcon- Eliporto,38.2619,15.5981,bus,6,134,38
+mdb-3779,Azienda Trasporti Messina (ATM),865,VD'Alcontres-Papardo,38.262292,15.596203,bus,6,142,38
+mdb-3779,Azienda Trasporti Messina (ATM),866,D'Alcontres- ponte,38.260237,15.601504,bus,6,94,29
+mdb-3779,Azienda Trasporti Messina (ATM),867,Stagno D'Alcontres,38.259353,15.602552,bus,9,132,31
+mdb-3779,Azienda Trasporti Messina (ATM),868,S. D'Alcontres- 327,38.257112,15.60369,bus,9,132,31
+mdb-3779,Azienda Trasporti Messina (ATM),875,Guardia- fer. 2,38.2523,15.5698,bus,1,0,12
+mdb-3779,Azienda Trasporti Messina (ATM),876,Marotta,38.2546,15.5656,bus,2,30,12
+mdb-3779,Azienda Trasporti Messina (ATM),877,C.da Marotta - 47,38.255929,15.566093,bus,1,0,6
+mdb-3779,Azienda Trasporti Messina (ATM),878,Marotta-Comunale B,38.258408,15.567038,bus,1,0,6
+mdb-3779,Azienda Trasporti Messina (ATM),879,Raineri- fer. 1,38.1853,15.5642,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),880,Raineri- fer. 2,38.19,15.5687,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),881,Raineri-B Militare,38.1928,15.5717,bus,2,13,0
+mdb-3779,Azienda Trasporti Messina (ATM),884,V. Garibaldi-Teatro,38.1956,15.5572,bus,20,149,24
+mdb-3779,Azienda Trasporti Messina (ATM),885,V. Garibaldi-Catasto,38.193,15.5569,bus,20,149,24
+mdb-3779,Azienda Trasporti Messina (ATM),886,V Garibaldi-Catalani,38.191596,15.556566,bus,21,174,37
+mdb-3779,Azienda Trasporti Messina (ATM),887,V. I Settembre- 105,38.189382,15.556972,bus,20,141,35
+mdb-3779,Azienda Trasporti Messina (ATM),888,Camera di Commercio,38.187277,15.558872,bus,19,132,35
+mdb-3779,Azienda Trasporti Messina (ATM),889,Farina- V Maddalena,38.182823,15.557044,bus,11,190,47
+mdb-3779,Azienda Trasporti Messina (ATM),890,Farina-V. S. Cecilia,38.180628,15.555041,bus,11,190,47
+mdb-3779,Azienda Trasporti Messina (ATM),891,V.le Europa 17,38.178855,15.551575,bus,5,57,0
+mdb-3779,Azienda Trasporti Messina (ATM),892,V.le S. Martino- 347,38.1785,15.5494,bus,2,40,0
+mdb-3779,Azienda Trasporti Messina (ATM),893,S. Martino-D.Orione,38.1766,15.5475,bus,2,40,0
+mdb-3779,Azienda Trasporti Messina (ATM),895,V. Archimede- 15,38.261594,15.600121,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),896,V. Archimede- 28,38.2635,15.6005,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),897,V. Archimede- 37,38.265162,15.601252,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),898,Serri- S Com n.32,38.2663,15.6029,bus,2,25,18
+mdb-3779,Azienda Trasporti Messina (ATM),899,Serri-Granatari,38.268097,15.6065,bus,2,25,18
+mdb-3779,Azienda Trasporti Messina (ATM),900,C.da Serri- 22,38.268,15.609,bus,2,50,27
+mdb-3779,Azienda Trasporti Messina (ATM),901,Serri,38.2681,15.6107,bus,2,25,18
+mdb-3779,Azienda Trasporti Messina (ATM),902,C.se Sperone- 2,38.266117,15.601722,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),903,Sper-Chiesa Miracoli,38.266803,15.599794,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),904,Sperone-S. Caterina,38.267904,15.595804,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),905,V. Sperone Alto- 39,38.268709,15.593512,bus,3,32,9
+mdb-3779,Azienda Trasporti Messina (ATM),906,C.a Badessa,38.271709,15.585126,bus,2,24,9
+mdb-3779,Azienda Trasporti Messina (ATM),907,Badessa-coop Solemar,38.270106,15.584774,bus,2,24,9
+mdb-3779,Azienda Trasporti Messina (ATM),908,C.da Badessa,38.268422,15.584332,bus,2,48,18
+mdb-3779,Azienda Trasporti Messina (ATM),909,Giamp. Sup,38.0681,15.4699,bus,6,190,100
+mdb-3779,Azienda Trasporti Messina (ATM),910,Giamp. S. La Sorgiva,38.0657,15.472,bus,6,102,53
+mdb-3779,Azienda Trasporti Messina (ATM),911,Min-Carlo Malatesta,38.160539,15.535214,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),912,Minissale- Piccinino,38.1613,15.5346,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),913,Chiesa Evangelica,38.162425,15.533313,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),914,Minissale-coop Opter,38.1623,15.532,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),915,Minissale-Calcetto,38.163548,15.529602,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),916,Miniss-Valle Verde,38.165132,15.528837,bus,2,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),917,Minissale,38.1663,15.5275,bus,2,42,0
+mdb-3779,Azienda Trasporti Messina (ATM),925,V. Aristotele,38.1718,15.5346,bus,1,33,0
+mdb-3779,Azienda Trasporti Messina (ATM),927,V. Anassagora,38.1729,15.5348,bus,1,33,0
+mdb-3779,Azienda Trasporti Messina (ATM),928,V. 38F,38.1732,15.5326,bus,1,33,0
+mdb-3779,Azienda Trasporti Messina (ATM),929,V. 38F,38.1731,15.5309,bus,1,33,0
+mdb-3779,Azienda Trasporti Messina (ATM),930,C.da Baglio,38.167249,15.519782,bus,1,32,0
+mdb-3779,Azienda Trasporti Messina (ATM),950,P.zza Cairoli,38.186388,15.556506,bus,1,80,0
+mdb-3779,Azienda Trasporti Messina (ATM),951,"V. Trieste, 268",38.180553,15.551022,bus,2,70,0
+mdb-3779,Azienda Trasporti Messina (ATM),952,"V.le Europa, 64",38.179837,15.549708,bus,4,74,0
+mdb-3779,Azienda Trasporti Messina (ATM),957,V. Marco Polo- 346,38.1544,15.5337,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),958,V. Marco Polo- 335,38.1551,15.534,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),959,V. Marco Polo- 293,38.1559,15.5344,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),960,V. Marco Polo- 215,38.1578,15.5354,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),961,V. Marco Polo- 125,38.1596,15.5364,bus,1,14,0
+mdb-3779,Azienda Trasporti Messina (ATM),962,V. Naz 216-Briga Mar,38.069134,15.486996,bus,2,23,0
+mdb-3779,Azienda Trasporti Messina (ATM),963,V. Naz 21 Briga Mar,38.0674,15.4847,bus,2,23,0
+mdb-3779,Azienda Trasporti Messina (ATM),964,Naz 67-Briga Marina,38.066002,15.48263,bus,2,9,0
+mdb-3779,Azienda Trasporti Messina (ATM),965,V.Naz 151 Briga Mar,38.0647,15.4814,bus,2,23,0
+mdb-3779,Azienda Trasporti Messina (ATM),966,V Naz.-203 Briga M,38.063449,15.48042,bus,1,21,0
+mdb-3779,Azienda Trasporti Messina (ATM),967,V.Naz-285- S.Mauro,38.061447,15.478881,bus,1,21,0
+mdb-3779,Azienda Trasporti Messina (ATM),968,Nazionale-192,38.0712,15.4886,bus,1,3,0
+mdb-3779,Azienda Trasporti Messina (ATM),969,Nazionale 201,38.0716,15.4894,bus,1,3,0
+mdb-3779,Azienda Trasporti Messina (ATM),970,V. Nazionale- 82,38.0744,15.4922,bus,1,3,0
+mdb-3779,Azienda Trasporti Messina (ATM),971,V. Nazionale- 41C,38.077,15.4933,bus,1,3,0
+mdb-3779,Azienda Trasporti Messina (ATM),972,V. Nazionale- 56 - S. Margherita,38.0782,15.4937,bus,1,3,0
+mdb-3779,Azienda Trasporti Messina (ATM),974,V. Nazionale 323,38.115213,15.513464,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),975,V.Naz-151-159 S.Marg,38.085193,15.497212,bus,5,61,4
+mdb-3779,Azienda Trasporti Messina (ATM),976,V. Naz 222-S. Margh,38.087676,15.498922,bus,5,61,4
+mdb-3779,Azienda Trasporti Messina (ATM),977,V. Nazi-140 S. Margh,38.0905,15.5005,bus,5,61,4
+mdb-3779,Azienda Trasporti Messina (ATM),978,V. Nazionale- 85,38.0916,15.5011,bus,3,44,0
+mdb-3779,Azienda Trasporti Messina (ATM),979,V Nazion 77 S Margh,38.093,15.502,bus,5,61,4
+mdb-3779,Azienda Trasporti Messina (ATM),980,Giamp. Mar. S. Paolo,38.0698,15.4873,bus,3,32,12
+mdb-3779,Azienda Trasporti Messina (ATM),982,V. Nazionale- 238,38.1029,15.5067,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),983,V. Nazionale- 113,38.105,15.5083,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),984,V. Nazionale- 50,38.1081,15.5101,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),985,V. Nazionale- 40,38.1095,15.5109,bus,1,11,0
+mdb-3779,Azienda Trasporti Messina (ATM),986,V. Nazionale- 464,38.1115,15.5115,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),987,V. Nazionale- 217,38.1196,15.5159,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),988,V. Nazionale 123,38.1211,15.5166,bus,1,12,0
+mdb-3779,Azienda Trasporti Messina (ATM),992,Larderia Sup Km 5000,38.132438,15.48962,bus,2,17,6
+mdb-3779,Azienda Trasporti Messina (ATM),993,V. Leonardi,38.224547,15.556491,bus,3,24,0
+mdb-3779,Azienda Trasporti Messina (ATM),996,Stad. F. Scoglio,38.160574,15.519733,bus,1,9,0
+mdb-3779,Azienda Trasporti Messina (ATM),999,V. Pietro Nenni,38.2361,15.5549,bus,4,44,28

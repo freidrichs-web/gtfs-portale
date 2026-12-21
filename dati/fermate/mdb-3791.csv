@@ -1,0 +1,1400 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3791,AMTS Catania S.p.A.,1,Martiri Libertà Saitta,37.507556,15.096582,bus,6,179,110
+mdb-3791,AMTS Catania S.p.A.,10,Colombo Aretusa,37.498025,15.089815,bus,10,277,158
+mdb-3791,AMTS Catania S.p.A.,100,Regina Bianca Licciardi,37.524941,15.098901,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,1000,Orto Limoni Calatabiano,37.519134,15.078932,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1001,Orto Limoni Rodi,37.519285,15.081252,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1002,Cavour Sud,37.517057,15.083603,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1003,Androne Basile,37.509722,15.081603,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1004,S.M. Gesù Morosoli,37.512076,15.078992,bus,2,49,13
+mdb-3791,AMTS Catania S.p.A.,1005,Lavaggi Rapisardi,37.512097,15.074726,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1006,MILO,37.520252,15.077801,bus,2,140,76
+mdb-3791,AMTS Catania S.p.A.,1007,FLEMING,37.522831,15.076183,bus,6,281,94
+mdb-3791,AMTS Catania S.p.A.,1008,Gioeni Etnea,37.526325,15.081146,bus,2,63,13
+mdb-3791,AMTS Catania S.p.A.,1009,Leucatia Conti,37.532714,15.083224,bus,2,38,23
+mdb-3791,AMTS Catania S.p.A.,101,Regina Bianca Lavoro,37.524129,15.100191,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,1010,Leucatia De Logu,37.534382,15.083192,bus,2,38,23
+mdb-3791,AMTS Catania S.p.A.,1011,Leucatia Vicere Est,37.536767,15.082478,bus,2,38,23
+mdb-3791,AMTS Catania S.p.A.,1012,Leucatia Novelli,37.538069,15.082121,bus,2,38,23
+mdb-3791,AMTS Catania S.p.A.,1013,Leucatia Manzella,37.53962,15.081738,bus,3,47,23
+mdb-3791,AMTS Catania S.p.A.,1014,Manzella,37.540501,15.084512,bus,1,42,26
+mdb-3791,AMTS Catania S.p.A.,1015,Manzella Leucatia,37.540845,15.082962,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1017,Lojacono Einaudi,37.541325,15.079487,bus,2,26,10
+mdb-3791,AMTS Catania S.p.A.,1018,Passo Gravina Gioeni,37.525353,15.079561,bus,2,41,28
+mdb-3791,AMTS Catania S.p.A.,1019,Passo Gravina Biancavilla,37.524099,15.080465,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,102,Regina Bianca Spoto,37.523335,15.1014,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,1020,Ingegnere Passo Gravina,37.523018,15.079762,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1021,Fleming Bronte,37.522362,15.076242,bus,4,75,31
+mdb-3791,AMTS Catania S.p.A.,1022,Bummacaro Asse Attrezzato (3),37.480409,15.048579,bus,3,110,43
+mdb-3791,AMTS Catania S.p.A.,1024,Vigo Castagnola Sud (1),37.478147,15.048238,bus,2,33,0
+mdb-3791,AMTS Catania S.p.A.,1025,Vigo Castagnola Sud (2),37.477515,15.050601,bus,2,33,0
+mdb-3791,AMTS Catania S.p.A.,1026,Vigo Castagnola,37.477901,15.053667,bus,2,33,0
+mdb-3791,AMTS Catania S.p.A.,1028,Passo Cavaliere Ovest,37.46341,15.045899,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1029,Zona Industriale Strada 13 Sud,37.460172,15.048858,bus,2,36,19
+mdb-3791,AMTS Catania S.p.A.,103,Regina Bianca Re Martino,37.521864,15.103435,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,1030,Zona Industriale Sede AMTS,37.455513,15.049478,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1031,Zona Industriale Strada 6 Strada 11,37.458083,15.046789,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1032,Zona Industriale Strada 4 Vaccarizzo,37.456174,15.04101,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1033,Zona Industriale Strada 13,37.454449,15.050688,bus,2,36,19
+mdb-3791,AMTS Catania S.p.A.,1034,Zona Industriale Strada 13 Nord,37.460435,15.048916,bus,2,36,19
+mdb-3791,AMTS Catania S.p.A.,1037,Zona Industriale Strada 20 Passo Cavaliere (1),37.452095,15.037041,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1039,Passo Cavaliere Sud,37.441839,15.029442,bus,1,32,0
+mdb-3791,AMTS Catania S.p.A.,104,Duca Abruzzi Principe Nicola,37.51997,15.104327,bus,2,39,17
+mdb-3791,AMTS Catania S.p.A.,1043,Zona Industriale Strada 20 Passo Cavaliere (2),37.45184,15.037424,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1044,Zona Industriale Strada 20 Mimosa,37.454606,15.039483,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1045,Penitenziario Bicocca (3),37.459329,15.028029,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1046,Valdisavoia Chisari,37.517813,15.072661,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1047,Valdisavoia Bonadies,37.518157,15.069267,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1048,Santa Sofia Est (1),37.520933,15.070027,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1049,Santa Sofia Varese,37.522033,15.06987,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,105,Vecchia Ognina Livorno,37.518258,15.104279,bus,2,39,17
+mdb-3791,AMTS Catania S.p.A.,1052,Kennedy Ovest (1),37.486717,15.084044,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1053,Kennedy Ovest (3),37.482174,15.083474,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1054,Kennedy Ovest (4),37.480949,15.083371,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1055,Kennedy Ovest (5),37.479415,15.083187,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1056,Kennedy Ovest (6),37.477046,15.083389,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1057,Kennedy Ovest (7),37.475892,15.083501,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1058,Kennedy Ovest (9),37.471268,15.083416,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1059,Kennedy Ovest (10),37.467735,15.083401,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,106,Italia Aquileia,37.51615,15.102273,bus,4,104,54
+mdb-3791,AMTS Catania S.p.A.,1060,Kennedy Ovest (11),37.465643,15.083557,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1061,Kennedy Ovest (12),37.464354,15.083669,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1062,Kennedy Ovest (13),37.461118,15.083937,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1063,Kennedy Ovest (15),37.457395,15.084238,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1064,Kennedy Ovest (16),37.45589,15.084349,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1065,Kennedy Ovest (17),37.453708,15.084573,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1066,Kennedy Ovest (18),37.447452,15.085074,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1067,Kennedy Ovest (19),37.444967,15.08168,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1068,S.F. La Rena (1) andata,37.44388,15.076772,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1069,S.F. La Rena (3) andata,37.439147,15.077322,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,107,Italia Pasubio Nord,37.515774,15.099953,bus,4,104,54
+mdb-3791,AMTS Catania S.p.A.,1070,S.F. La Rena (4) andata,37.436461,15.077647,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1071,S.F. La Rena (5) andata,37.435343,15.077758,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1072,S.F. La Rena (6) andata,37.431042,15.079393,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1073,S.F. La Rena (7) andata,37.428149,15.079514,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1074,S.F. La Rena P.le di manovra,37.424552,15.080109,bus,1,36,30
+mdb-3791,AMTS Catania S.p.A.,1075,S.F. La Rena (1) ritorno,37.428068,15.079605,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1076,S.F. La Rena (2) ritorno,37.431304,15.079382,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1077,S.F. La Rena (3) ritorno,37.435028,15.078061,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1078,S.F. La Rena (4) ritorno,37.436713,15.077805,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1079,S.F. La Rena (5) ritorno,37.439345,15.077378,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,108,Italia Vittorio Veneto,37.515236,15.096467,bus,5,229,157
+mdb-3791,AMTS Catania S.p.A.,1080,S.F. La Rena (7) ritorno,37.444015,15.076773,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1085,Zona Industriale Strada 7 Strada 16,37.442344,15.063778,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1086,Zona Industriale Strada 18 (1),37.440128,15.065408,bus,2,35,32
+mdb-3791,AMTS Catania S.p.A.,1088,Deposito Protezione Civile  f/te,37.43227,15.060687,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1089,Zona Industriale Strada 1 Primosole,37.438254,15.062363,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,109,Verga Nord,37.514554,15.09246,bus,5,229,157
+mdb-3791,AMTS Catania S.p.A.,1090,Zona Industriale Strada 18 (2),37.439957,15.065419,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1091,Zona Industriale Strada 8 Gorgone,37.44245,15.058139,bus,1,40,38
+mdb-3791,AMTS Catania S.p.A.,1092,Zona Industriale Villa Gerani,37.442788,15.053778,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1093,Zona Industriale Strada 3 Mimosa,37.447197,15.055251,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1094,Zona Industriale Strada 15 Strada 3,37.446714,15.058738,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1095,Zona Industriale Strada 15 Gorgone (1),37.448568,15.058824,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,11,Tempio Stella Polare Ovest,37.495347,15.090253,bus,10,277,158
+mdb-3791,AMTS Catania S.p.A.,110,Trento Nord,37.514088,15.089348,bus,5,229,157
+mdb-3791,AMTS Catania S.p.A.,1100,Zona Industriale Agnelli Sud,37.433437,15.045338,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1104,Zona Industriale Agnelli Nord,37.433625,15.045946,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,111,XX Settembre Imbriani,37.513581,15.086334,bus,4,169,97
+mdb-3791,AMTS Catania S.p.A.,1113,Passo Martino,37.429673,15.042793,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1114,Galermo Est,37.525388,15.06624,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,1115,Zona Industriale Strada 5 Strada 13,37.453313,15.050031,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1116,Kennedy Est (1),37.444736,15.077192,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1117,Kennedy Est (2),37.444894,15.082471,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1118,Kennedy Est (3),37.44775,15.085176,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1119,Kennedy Est (4),37.451752,15.084842,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,112,VIALE,37.512549,15.084888,bus,10,424,243
+mdb-3791,AMTS Catania S.p.A.,1120,Kennedy Est (5),37.455736,15.084485,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1121,Kennedy Est (6),37.457945,15.084317,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1122,Kennedy Est (8),37.461452,15.084016,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1123,Kennedy Est (9),37.464075,15.083793,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1124,Kennedy Est (10),37.466076,15.083614,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1125,Kennedy Est (11),37.467807,15.083469,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1126,Kennedy Est (12),37.471809,15.083564,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1127,Kennedy Est (13),37.474738,15.083816,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1128,Kennedy Est (15),37.47691,15.083637,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1129,Kennedy Est (17),37.48066,15.083506,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,113,Etnea Poste,37.510124,15.085496,bus,8,217,137
+mdb-3791,AMTS Catania S.p.A.,1131,Kennedy Est (18),37.482873,15.083879,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1132,Kennedy Est (20),37.487276,15.08426,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1134,Vagliasindi Patanè Romeo,37.524743,15.094766,bus,2,45,16
+mdb-3791,AMTS Catania S.p.A.,1136,Scammacca Cagliari,37.521375,15.094959,bus,2,102,56
+mdb-3791,AMTS Catania S.p.A.,1137,Scammacca Vicenza,37.519807,15.095183,bus,1,14,13
+mdb-3791,AMTS Catania S.p.A.,1138,Scammacca D'Annunzio,37.517995,15.095509,bus,2,102,56
+mdb-3791,AMTS Catania S.p.A.,1139,Cravone Olmi Nord,37.500002,15.03178,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,114,STESICORO,37.508186,15.085958,bus,10,543,306
+mdb-3791,AMTS Catania S.p.A.,1140,Cravone Finocchiaro Aprile,37.503914,15.02996,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,1142,Zona Industriale Strada 5 (1),37.452042,15.052009,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1143,Zona Industriale Strada 5 (2),37.450165,15.055942,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1144,Cardinale San Giorgio,37.491589,15.041889,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,1145,Cardinale Giulio,37.491364,15.040611,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,1146,Cardinale Pecorino,37.490851,15.038755,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,1151,Pecorino San Teodoro Est,37.491978,15.038281,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,1153,Zona Industriale Strada 18 Mimosa,37.446059,15.065402,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,1154,Zona Industriale Strada 18 Ovest,37.443328,15.065388,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,1159,Monterosso,37.517424,15.057192,bus,2,32,23
+mdb-3791,AMTS Catania S.p.A.,116,Vittorio Emanuele II Tineo,37.502374,15.083304,bus,3,57,39
+mdb-3791,AMTS Catania S.p.A.,1160,Paradiso Monterosso,37.516562,15.055904,bus,2,32,23
+mdb-3791,AMTS Catania S.p.A.,1161,Etnea Minoriti,37.506356,15.086488,bus,1,26,20
+mdb-3791,AMTS Catania S.p.A.,1162,Filocomo Cavour,37.518327,15.082959,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1163,Bummacaro Circonvallazione Librino Ovest,37.479247,15.046056,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1165,Lineri,37.515449,15.038372,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,1166,Gaudioso Milano,37.518198,15.037955,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,1168,Bummacaro Asse Attrezzato (1),37.482778,15.051917,bus,3,110,43
+mdb-3791,AMTS Catania S.p.A.,1169,Bummacaro Asse Attrezzato (2),37.481788,15.050412,bus,3,110,43
+mdb-3791,AMTS Catania S.p.A.,117,Vittorio Emanuele II Quartarone,37.501989,15.080215,bus,3,57,39
+mdb-3791,AMTS Catania S.p.A.,1170,San Giacomo Catania,37.520435,15.057103,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1171,Nitta Bonaventura,37.483242,15.062414,bus,3,121,69
+mdb-3791,AMTS Catania S.p.A.,1172,Bonaventura Nitta,37.48308,15.062549,bus,3,121,70
+mdb-3791,AMTS Catania S.p.A.,1173,Passo Cavaliere Est,37.463501,15.04608,bus,2,36,19
+mdb-3791,AMTS Catania S.p.A.,1174,Zona Industriale Strada 2 Strada 11,37.451288,15.042036,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1175,Zona Industriale Strada 2 Mimosa,37.45026,15.043969,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1176,Verrazzano Roccaverdina,37.488631,15.064647,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1177,Primosole Strada 5 Ovest,37.450466,15.065711,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,118,Vittorio Emanuele II Ospedale Vecchio,37.50181,15.07811,bus,3,57,39
+mdb-3791,AMTS Catania S.p.A.,119,Vittorio Emanuele II Sardo,37.501613,15.076481,bus,3,57,39
+mdb-3791,AMTS Catania S.p.A.,1194,Dell'Ova Est (2),37.545758,15.09319,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1195,San Giacomo (1),37.519913,15.055903,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1196,Costituzione Sud,37.536059,15.093924,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1197,Kennedy Ovest (2),37.484851,15.083759,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1198,Kennedy Ovest (8),37.474756,15.083579,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,12,Tempio Principe Ovest,37.493869,15.089957,bus,10,277,158
+mdb-3791,AMTS Catania S.p.A.,120,Vittorio Emanuele II Plebiscito,37.50138,15.074365,bus,3,43,31
+mdb-3791,AMTS Catania S.p.A.,1201,Kennedy Ovest (14),37.459739,15.084048,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1206,Parcheggio Famà (1),37.522566,15.094134,bus,2,102,56
+mdb-3791,AMTS Catania S.p.A.,1209,Kennedy Est (7),37.460072,15.084139,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,121,Vittorio Emanuele II Risorgimento,37.501102,15.071672,bus,3,43,31
+mdb-3791,AMTS Catania S.p.A.,1213,Kennedy Est (14),37.476144,15.083727,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1214,Kennedy Est (16),37.479029,15.083493,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1215,Kennedy Est (19),37.485004,15.083941,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1217,San Giacomo (2),37.51931,15.052961,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1218,Pecorino,37.494457,15.036857,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,1219,San Giacomo Selvaggi,37.518437,15.050165,bus,3,45,31
+mdb-3791,AMTS Catania S.p.A.,122,Risorgimento,37.50141,15.069692,bus,5,92,43
+mdb-3791,AMTS Catania S.p.A.,1220,Salomone Marino Monte Po,37.505896,15.032359,bus,4,118,65
+mdb-3791,AMTS Catania S.p.A.,1221,Roma Villa Bellini,37.512903,15.082761,bus,2,63,37
+mdb-3791,AMTS Catania S.p.A.,1222,Vittorio Veneto Province Ovest,37.516416,15.09717,bus,3,116,56
+mdb-3791,AMTS Catania S.p.A.,1223,Rapisardi Forlanini,37.511304,15.073436,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,1224,Rapisardi Filzi,37.511708,15.075857,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,1225,Messina Guardia,37.518437,15.104981,bus,1,16,17
+mdb-3791,AMTS Catania S.p.A.,1226,Faraci Wrzì,37.527931,15.098093,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,1229,Mercurio Marelli,37.516141,15.043498,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,123,Aurora Risorgimento Ovest,37.500075,15.070336,bus,5,92,43
+mdb-3791,AMTS Catania S.p.A.,1234,Arezzo San Giacomo Est,37.519024,15.048196,bus,3,45,31
+mdb-3791,AMTS Catania S.p.A.,1235,Borgese,37.520935,15.047654,bus,4,89,58
+mdb-3791,AMTS Catania S.p.A.,1239,Aurora Risorgimento Est,37.500033,15.070588,bus,2,54,37
+mdb-3791,AMTS Catania S.p.A.,1243,Vescovo Maurizio Nord,37.534899,15.104923,bus,1,88,43
+mdb-3791,AMTS Catania S.p.A.,1247,Olimpiadi Combi,37.541161,15.114465,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,1248,Olimpiadi,37.54257,15.113236,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,1249,Sgroppillo Olimpiadi,37.543527,15.109691,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,125,Acquicella Palestro Ovest,37.498803,15.072597,bus,4,97,47
+mdb-3791,AMTS Catania S.p.A.,1250,Sgroppillo,37.540863,15.105522,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,1251,Sgroppillo Magellano,37.540417,15.104219,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,1253,Canalicchio Nord,37.538278,15.09206,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1254,Arezzo San Giacomo Ovest,37.519132,15.047947,bus,3,68,44
+mdb-3791,AMTS Catania S.p.A.,1256,Italia Europa,37.516545,15.104718,bus,4,104,54
+mdb-3791,AMTS Catania S.p.A.,1257,San Giacomo Amari,37.518392,15.050018,bus,3,68,44
+mdb-3791,AMTS Catania S.p.A.,1259,Nitta Librino (1),37.484127,15.059858,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,126,Acquicella Abate Ovest,37.496793,15.072822,bus,4,97,47
+mdb-3791,AMTS Catania S.p.A.,1260,Zona Industriale Strada 15 Gorgone (2),37.442396,15.059758,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1265,Girolamo Gravina Grande,37.550282,15.051466,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1266,Girolamo Gravina Belvedere,37.550384,15.052673,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1267,Galermo Coccio,37.55156,15.055452,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1268,Badia Galermo,37.552722,15.056863,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1269,Galermo Badia,37.552136,15.056054,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,127,Acquicella Concordia Ovest,37.4949,15.073001,bus,4,97,47
+mdb-3791,AMTS Catania S.p.A.,1270,Girolamo Gravina Guardia,37.551299,15.054931,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1271,Girolamo Gravina La Scala,37.550434,15.052745,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1272,Chiesa Madre Calvario,37.551733,15.050391,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1273,Calvario Guardia,37.553049,15.050584,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1274,Macello Calvario,37.553771,15.050019,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1275,Macello Allegria,37.554528,15.049872,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1276,Macello,37.555528,15.049669,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1277,Macello Venere,37.556726,15.049495,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1278,Macello Acquario,37.557755,15.049025,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1279,Balatelle Orsa Minore Est,37.558342,15.047384,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,128,Acquicella Regione,37.493043,15.073282,bus,5,102,49
+mdb-3791,AMTS Catania S.p.A.,1280,Balatelle,37.558882,15.045496,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1281,Balatelle Orsa Minore Ovest,37.558224,15.04744,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1282,Orsa Minore Mariani,37.55763,15.045504,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1284,San Matteo,37.556549,15.044088,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1285,Verrazzano Est,37.489803,15.064094,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1286,Verrazzano Ovest,37.489794,15.063879,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1287,Vescovo Maurizio Sud,37.534707,15.105162,bus,3,139,75
+mdb-3791,AMTS Catania S.p.A.,1288,Orlando Colnago,37.533422,15.10584,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,1289,Vivante Impallomeni,37.513636,15.077851,bus,2,35,13
+mdb-3791,AMTS Catania S.p.A.,129,Acquicella Ovest,37.490844,15.07294,bus,5,102,49
+mdb-3791,AMTS Catania S.p.A.,1292,Croce Catania,37.523636,15.054548,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1295,Susanna Medina,37.515373,15.067329,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1296,Nitta Librino (2),37.485047,15.057427,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1297,Bosco Due Obelischi,37.542508,15.076092,bus,1,84,0
+mdb-3791,AMTS Catania S.p.A.,1298,Largo Barriera Parcheggio due obelischi,37.542752,15.077179,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1299,Perlasca,37.545336,15.079854,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,13,Tempio Assunta Ovest,37.492905,15.089798,bus,10,277,158
+mdb-3791,AMTS Catania S.p.A.,130,Acquicella Zia Lisa Ovest,37.489465,15.072441,bus,4,92,44
+mdb-3791,AMTS Catania S.p.A.,1301,Bosco (2),37.549507,15.082066,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1302,Umberto Moncada,37.552862,15.07993,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,131,Divino Amore,37.488258,15.070155,bus,3,62,31
+mdb-3791,AMTS Catania S.p.A.,1312,Roma Leopardi,37.55935,15.082246,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1313,Umberto Bellini,37.558513,15.081268,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1314,Umberto De Felice,37.555504,15.081094,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1315,Umberto Francica Nava,37.55279,15.079839,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1317,Bosco Balatelle,37.547317,15.082663,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1318,Bosco Corsaro,37.545777,15.079956,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1319,Largo Barriera,37.543223,15.076897,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,132,Verrazzano Divino Amore Ovest,37.487423,15.064872,bus,2,46,31
+mdb-3791,AMTS Catania S.p.A.,1320,Ingegnere Calatabiano,37.522704,15.077623,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1321,Misericordia San Luca,37.544161,15.051744,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,1322,Bummacaro Elefante Nord,37.483563,15.051963,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1323,Bummacaro San Teodoro Nord (1),37.484717,15.050403,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1324,Bummacaro San Teodoro Nord (2),37.485169,15.048356,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1325,Bummacaro Moncada Nord,37.485097,15.046942,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1326,Moncada (4),37.486361,15.040099,bus,2,94,59
+mdb-3791,AMTS Catania S.p.A.,1327,Moncada San Teodoro (1),37.486286,15.041885,bus,2,94,59
+mdb-3791,AMTS Catania S.p.A.,1328,Moncada San Teodoro (2),37.48632,15.043318,bus,2,94,59
+mdb-3791,AMTS Catania S.p.A.,1329,Moncada San Teodoro (3),37.4859,15.045121,bus,2,94,59
+mdb-3791,AMTS Catania S.p.A.,133,Verrazzano Nitta,37.486188,15.065165,bus,2,46,31
+mdb-3791,AMTS Catania S.p.A.,1330,Bummacaro Moncada Sud,37.484962,15.046851,bus,2,94,59
+mdb-3791,AMTS Catania S.p.A.,1331,Bummacaro San Teodoro Sud (1),37.485015,15.048163,bus,2,94,59
+mdb-3791,AMTS Catania S.p.A.,1332,Bummacaro San Teodoro Sud (2),37.484681,15.050301,bus,2,94,59
+mdb-3791,AMTS Catania S.p.A.,1333,Bummacaro Elefante Sud,37.483716,15.05151,bus,2,94,59
+mdb-3791,AMTS Catania S.p.A.,1334,Castagnola Librino Sud (4),37.48109,15.05901,bus,2,92,56
+mdb-3791,AMTS Catania S.p.A.,1335,Bummacaro Circonvallazione Librino Est,37.479725,15.045819,bus,2,93,59
+mdb-3791,AMTS Catania S.p.A.,1336,Bummacaro Nord San Marco,37.480699,15.044541,bus,2,93,59
+mdb-3791,AMTS Catania S.p.A.,1337,Bummacaro Moncada Est (1),37.481862,15.044349,bus,1,77,43
+mdb-3791,AMTS Catania S.p.A.,1338,Bummacaro Moncada Est (2),37.484223,15.045697,bus,1,77,43
+mdb-3791,AMTS Catania S.p.A.,1339,Moncada Bummacaro (1),37.483511,15.044622,bus,2,94,43
+mdb-3791,AMTS Catania S.p.A.,134,San Jacopo Verrazzano Sud,37.485917,15.066126,bus,1,31,18
+mdb-3791,AMTS Catania S.p.A.,1340,Moncada Bummacaro (2),37.482051,15.044236,bus,2,94,43
+mdb-3791,AMTS Catania S.p.A.,1341,Moncada,37.48235,15.041364,bus,2,93,59
+mdb-3791,AMTS Catania S.p.A.,1342,Moncada (1),37.483712,15.038752,bus,2,93,59
+mdb-3791,AMTS Catania S.p.A.,1343,Moncada (2),37.485188,15.038008,bus,2,93,59
+mdb-3791,AMTS Catania S.p.A.,1344,Moncada (3),37.487137,15.038652,bus,2,187,118
+mdb-3791,AMTS Catania S.p.A.,1346,Bummacaro Sud San Marco,37.480636,15.044247,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,135,San Jacopo Sud,37.48629,15.067246,bus,1,31,18
+mdb-3791,AMTS Catania S.p.A.,1352,Libertà Gorizia,37.512359,15.097878,bus,3,51,12
+mdb-3791,AMTS Catania S.p.A.,1354,Grimaldi Colonna (2),37.493783,15.054368,bus,2,30,0
+mdb-3791,AMTS Catania S.p.A.,1355,Adone Meli,37.554981,15.043498,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1356,Adone,37.555243,15.041812,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1358,Sisinna,37.478514,15.055024,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1359,Sisinna Castagnola Est (1),37.479486,15.05671,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,136,Nitta Verrazzano,37.485636,15.064598,bus,1,31,18
+mdb-3791,AMTS Catania S.p.A.,1360,Sisinna Castagnola Est (2),37.480188,15.058962,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1361,Grimaldi Borgo Librino,37.487528,15.052825,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1362,Grimaldi (2),37.489052,15.05131,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1363,Grimaldi (3),37.490134,15.0507,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1364,Grimaldi San Giorgio,37.491153,15.049321,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1365,Grimaldi Colonna (1),37.493947,15.050907,bus,2,30,0
+mdb-3791,AMTS Catania S.p.A.,1366,Grimaldi Colonna (3),37.492183,15.055143,bus,2,30,0
+mdb-3791,AMTS Catania S.p.A.,1367,Giuffrida Savio,37.525813,15.090913,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1368,Grimaldi (1),37.488259,15.051887,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1370,Santa Sofia Est (2),37.526257,15.069701,bus,2,35,23
+mdb-3791,AMTS Catania S.p.A.,1372,Comuni Macello,37.560604,15.047816,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1373,Comuni,37.560686,15.044657,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1374,Cisternazza,37.561966,15.04408,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1375,Comunità Europea (1),37.56229,15.045088,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1376,Comunità Europea (2),37.562037,15.046741,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1378,Dante,37.503439,15.080873,bus,1,52,40
+mdb-3791,AMTS Catania S.p.A.,1379,Bonaventura Castagnola,37.482423,15.060377,bus,3,108,57
+mdb-3791,AMTS Catania S.p.A.,1382,Castagnola Bummacaro (3),37.481238,15.050706,bus,3,110,43
+mdb-3791,AMTS Catania S.p.A.,1383,Castagnola Librino Est,37.482472,15.052686,bus,3,110,43
+mdb-3791,AMTS Catania S.p.A.,1384,Clarenza Nord,37.553657,15.039863,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1385,Clarenza Santa Margherita,37.555326,15.036434,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1386,Roma Catania Nord,37.556228,15.032449,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1387,Roma Santa Margherita,37.55787,15.029132,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1388,Roma Monteverde,37.55952,15.027774,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1389,Regione Siciliana Messina,37.559466,15.025996,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1390,Italia,37.557206,15.023297,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1391,Regione Siciliana,37.558688,15.024637,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1392,Palermo Cefalù,37.560719,15.022702,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1393,Palermo Messina,37.562658,15.020981,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1394,Palermo (1),37.565578,15.019839,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1395,Umberto Navarria,37.572116,15.02447,bus,1,30,16
+mdb-3791,AMTS Catania S.p.A.,1396,Navarria Risorgimento,37.571139,15.024313,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1397,Navarria,37.570027,15.023619,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1398,Roma,37.567894,15.02318,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1399,Roma San Giovanni,37.56656,15.02361,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,14,Tempio Faro Biscari Ovest,37.489816,15.08648,bus,7,218,119
+mdb-3791,AMTS Catania S.p.A.,1400,Roma Reitano,37.563775,15.02422,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1401,Roma Regione Siciliana,37.559754,15.027502,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1402,Roma Sant'Antonio,37.557554,15.029392,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1403,Roma Catania Sud,37.556156,15.032437,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1404,Clarenza Vigne Nuove,37.55501,15.036966,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1405,Clarenza Sud,37.553603,15.039954,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1407,Secchi Moro,37.54015,15.063091,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1408,Bandiera (1),37.541707,15.063357,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1409,Bandiera (2),37.542612,15.064015,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1410,Bandiera (3),37.542793,15.066807,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1411,Sanfilippo Maiorana,37.543981,15.067321,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1412,San Paolo Trieste,37.548991,15.071623,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1413,Quasimodo San Paolo Nord,37.549927,15.070567,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1414,Centro Commerciale Nord,37.55137,15.068038,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1415,Gramsci Quasimodo,37.551326,15.06398,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1416,Etnea Giusti,37.552635,15.06136,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1417,Etnea,37.554361,15.060712,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1418,Etnea Badia,37.556198,15.060828,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1419,Etnea Tomaselli,37.558299,15.060966,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,142,Verrazzano Nord,37.4914,15.06121,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1420,Etnea Sella,37.560626,15.061048,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1421,Carabiniere,37.553146,15.063102,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1422,Etnea I Maggio,37.56405,15.06006,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1423,Giotto Monti,37.565142,15.060144,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1424,Gramsci Napoli,37.558348,15.06644,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1425,Centro Commerciale Sud,37.551192,15.068082,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1426,Gramsci Roma,37.562657,15.067112,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1427,Quasimodo San Paolo Sud,37.549798,15.07042,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1428,Gramsci Vittorio Emanuele II,37.560015,15.067522,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1429,Carrubella Orsi,37.538685,15.068252,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,143,Verrazzano San Teodoro,37.491933,15.059186,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1430,San Paolo Mongibello,37.545051,15.068415,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1431,Gramsci Marinetti,37.555476,15.066037,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1432,Gramsci Carabiniere,37.552333,15.064655,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1433,Carrubella Pacinotti,37.538532,15.065197,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1434,Gramsci Monti,37.566048,15.061946,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1436,Policlinico Ovest,37.529661,15.068348,bus,4,144,23
+mdb-3791,AMTS Catania S.p.A.,1437,Cittadella (1),37.525912,15.072675,bus,3,124,8
+mdb-3791,AMTS Catania S.p.A.,1438,Cittadella (2),37.527008,15.075782,bus,3,124,8
+mdb-3791,AMTS Catania S.p.A.,145,VI Aprile Sangiuliano,37.504951,15.096918,bus,12,303,170
+mdb-3791,AMTS Catania S.p.A.,1454,San Paolo Savio,37.547998,15.070917,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1456,San Paolo Etnea,37.545158,15.068304,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,146,Vittorio Emanuele II Cutelli,37.503493,15.093748,bus,13,363,230
+mdb-3791,AMTS Catania S.p.A.,1460,Mercurio Eredia,37.516745,15.042956,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,1461,Pecorino San Teodoro Nord,37.491354,15.043722,bus,3,47,16
+mdb-3791,AMTS Catania S.p.A.,1462,Plebiscito Ferrara,37.4986,15.080302,bus,3,40,34
+mdb-3791,AMTS Catania S.p.A.,1463,Etnea Ingegnere Est,37.523034,15.082444,bus,3,83,28
+mdb-3791,AMTS Catania S.p.A.,1465,Santa Sofia Est Policlinico (1),37.52754,15.069785,bus,2,35,23
+mdb-3791,AMTS Catania S.p.A.,1468,POLICLINICO NORD,37.531129,15.067637,bus,5,283,101
+mdb-3791,AMTS Catania S.p.A.,147,Vittorio Emanuele II Platamone,37.503207,15.091202,bus,12,287,187
+mdb-3791,AMTS Catania S.p.A.,1470,SANTA SOFIA,37.535374,15.067472,bus,3,161,78
+mdb-3791,AMTS Catania S.p.A.,1475,Pecorino San Teodoro Sud,37.491228,15.043552,bus,2,34,16
+mdb-3791,AMTS Catania S.p.A.,1479,Barriera Fasano Sud,37.54443,15.056182,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,148,VILLA BELLINI,37.511422,15.085294,bus,7,253,125
+mdb-3791,AMTS Catania S.p.A.,1480,Fasano,37.546941,15.053713,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1483,Teseo Caruso,37.535702,15.12041,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1484,Bosco Castelluccio,37.530526,15.079396,bus,3,84,26
+mdb-3791,AMTS Catania S.p.A.,1488,Fondaco Canfora,37.517039,15.084373,bus,2,33,11
+mdb-3791,AMTS Catania S.p.A.,1489,Rapisardi Marconi Sud,37.507009,15.047431,bus,2,28,14
+mdb-3791,AMTS Catania S.p.A.,149,Etnea XX Settembre,37.514244,15.084596,bus,4,102,39
+mdb-3791,AMTS Catania S.p.A.,1491,S.F. La Rena Ovest,37.442609,15.077099,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1495,Etnea Empedocle,37.519437,15.0833,bus,4,97,40
+mdb-3791,AMTS Catania S.p.A.,1496,BORGO METRO,37.521511,15.082725,bus,4,202,91
+mdb-3791,AMTS Catania S.p.A.,1498,Penitenziario Bicocca (2),37.456637,15.02976,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1499,Cravone San Giorgio,37.492147,15.042493,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,15,Faro Biscari,37.488717,15.084691,bus,7,218,119
+mdb-3791,AMTS Catania S.p.A.,150,Etnea Cordaro,37.515263,15.084325,bus,4,102,39
+mdb-3791,AMTS Catania S.p.A.,1500,Borgo Metro Est,37.521763,15.082748,bus,3,83,28
+mdb-3791,AMTS Catania S.p.A.,1501,Nitta Asse Attrezzato (1),37.486409,15.05624,bus,2,33,16
+mdb-3791,AMTS Catania S.p.A.,1502,Cravone Ippocastano Est,37.496281,15.037008,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,1503,Croce,37.52343,15.053043,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1504,Cataudella Morano,37.522176,15.053404,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1505,Cataudella Catania,37.521589,15.056063,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1506,San Teodoro Grimaldi (2),37.490468,15.049977,bus,1,17,16
+mdb-3791,AMTS Catania S.p.A.,1507,San Teodoro Grimaldi (1),37.487997,15.051955,bus,1,17,16
+mdb-3791,AMTS Catania S.p.A.,1509,Zona Industriale Strada ASI,37.42621,15.047289,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,151,Cavour Est,37.517616,15.083762,bus,4,97,40
+mdb-3791,AMTS Catania S.p.A.,1519,S.F. La Rena (2) andata,37.44186,15.077064,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,152,Etnea Passo Gravina,37.520916,15.082928,bus,3,83,28
+mdb-3791,AMTS Catania S.p.A.,1520,S.F. La Rena (6) ritorno,37.441617,15.077166,bus,1,18,15
+mdb-3791,AMTS Catania S.p.A.,1521,Novelli Marchesi,37.538454,15.085653,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,153,Etnea Fimia,37.524558,15.082072,bus,3,83,28
+mdb-3791,AMTS Catania S.p.A.,1535,Zona Industriale Strada 2,37.44906,15.04632,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1541,Santa Sofia Valdisavoia,37.51914,15.069098,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1543,San Matteo Mariani,37.557234,15.044632,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,155,Bosco Petraro,37.527696,15.079767,bus,3,84,26
+mdb-3791,AMTS Catania S.p.A.,156,Bosco Est,37.529499,15.078728,bus,3,84,26
+mdb-3791,AMTS Catania S.p.A.,1562,Forcile,37.482785,15.073826,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1564,Polo Pordenone,37.528002,15.092443,bus,3,122,71
+mdb-3791,AMTS Catania S.p.A.,157,Bosco Nava,37.531364,15.080371,bus,3,84,26
+mdb-3791,AMTS Catania S.p.A.,1570,Pecorino Ovest,37.493091,15.050069,bus,2,30,16
+mdb-3791,AMTS Catania S.p.A.,1571,Pecorino Grimaldi Nord,37.49146,15.047579,bus,3,47,16
+mdb-3791,AMTS Catania S.p.A.,1572,Pecorino Grimaldi Sud,37.491352,15.047522,bus,2,34,16
+mdb-3791,AMTS Catania S.p.A.,1573,Grimaldi Maggiolino (1),37.489834,15.056175,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,1574,Grimaldi Maggiolino (2),37.48997,15.054659,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,1575,Grimaldi Maggiolino (3),37.490421,15.05501,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,1576,Grimaldi Nitta,37.490871,15.05638,bus,2,30,0
+mdb-3791,AMTS Catania S.p.A.,1577,Unione Europea,37.552938,15.058442,bus,1,38,0
+mdb-3791,AMTS Catania S.p.A.,158,Bosco Castello,37.532662,15.080157,bus,1,42,0
+mdb-3791,AMTS Catania S.p.A.,1581,Lago di Nicito S.M. Gesù,37.511066,15.079014,bus,1,26,20
+mdb-3791,AMTS Catania S.p.A.,1582,Clemente Minoritelli,37.504871,15.082854,bus,1,26,20
+mdb-3791,AMTS Catania S.p.A.,159,Bosco Zacco,37.53406,15.079808,bus,1,42,0
+mdb-3791,AMTS Catania S.p.A.,16,S.G. La Rena Priolo,37.48753,15.081432,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,160,Bosco Messina,37.535721,15.079398,bus,1,42,0
+mdb-3791,AMTS Catania S.p.A.,1602,Palermo Ungaretti (1),37.500479,15.057281,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,1607,Messina Policastro,37.526183,15.111307,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,1609,Rapisardi Gambetta,37.508987,15.05903,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,161,Bosco Romano,37.536575,15.079165,bus,1,42,0
+mdb-3791,AMTS Catania S.p.A.,1610,Caracciolo Saffi,37.508496,15.067572,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,1612,Pacinotti Timmonieri Ovest,37.509875,15.047512,bus,3,69,31
+mdb-3791,AMTS Catania S.p.A.,162,Bosco Zangri,37.538045,15.077718,bus,1,42,0
+mdb-3791,AMTS Catania S.p.A.,163,Bosco Novelli,37.539182,15.076191,bus,1,42,0
+mdb-3791,AMTS Catania S.p.A.,164,Bosco Laurana,37.541192,15.075853,bus,1,42,0
+mdb-3791,AMTS Catania S.p.A.,1643,Comunità Europea Macello,37.561613,15.047658,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1648,Taormina Eredia,37.519261,15.041327,bus,2,54,32
+mdb-3791,AMTS Catania S.p.A.,165,Etnea Barriera,37.543031,15.075923,bus,3,50,0
+mdb-3791,AMTS Catania S.p.A.,1650,Taormina Arezzo,37.519945,15.043195,bus,2,31,19
+mdb-3791,AMTS Catania S.p.A.,1651,Taormina Lenin,37.51936,15.041305,bus,2,31,19
+mdb-3791,AMTS Catania S.p.A.,1654,Castagnola Librino Sud (3),37.481884,15.057169,bus,1,77,43
+mdb-3791,AMTS Catania S.p.A.,1655,Re Martino Brancati,37.553862,15.145879,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1656,Re Martino Vittorio Veneto,37.555475,15.146822,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1657,Re Martino Torrente Est,37.557546,15.148456,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1658,Re Martino XXI Aprile,37.558561,15.15113,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1659,Livorno Provinciale,37.559836,15.154779,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,166,Etnea Due Obelischi,37.543509,15.074214,bus,3,50,0
+mdb-3791,AMTS Catania S.p.A.,1660,Provinciale Sud,37.560653,15.157623,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1661,Terminal Aci Trezza,37.561064,15.159797,bus,1,42,20
+mdb-3791,AMTS Catania S.p.A.,1662,Provinciale Nord,37.560652,15.158042,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1663,Re Martino,37.558435,15.150677,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1664,Re Martino Torrente Ovest,37.557267,15.148082,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1665,Dietro Le Mura Vittorio Veneto,37.555777,15.145421,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,1666,Privitera,37.553917,15.14503,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,167,Ferro Fabiani Pedara,37.536541,15.088877,bus,2,30,13
+mdb-3791,AMTS Catania S.p.A.,1671,Parco Est,37.537037,15.100015,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,1673,Librino Asse attrezzato Nitta,37.485499,15.055686,bus,3,63,29
+mdb-3791,AMTS Catania S.p.A.,1675,Ulisse Colnago Nord,37.531958,15.104853,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,1676,Braille Gaifami,37.528288,15.084261,bus,2,26,10
+mdb-3791,AMTS Catania S.p.A.,1678,Etnea San Paolo,37.544555,15.068742,bus,3,50,0
+mdb-3791,AMTS Catania S.p.A.,168,Passo Gravina Simili,37.541791,15.06939,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1681,Coviello Guttuso,37.545227,15.066371,bus,2,28,0
+mdb-3791,AMTS Catania S.p.A.,1682,Coviello Gozzano Nord,37.544714,15.064661,bus,2,28,0
+mdb-3791,AMTS Catania S.p.A.,1683,Coviello Martoglio,37.544977,15.062341,bus,2,28,0
+mdb-3791,AMTS Catania S.p.A.,1695,Pacinotti Timmonieri Est,37.510416,15.047501,bus,3,45,32
+mdb-3791,AMTS Catania S.p.A.,1696,Palermo Garibaldi (3),37.511338,15.041697,bus,2,51,27
+mdb-3791,AMTS Catania S.p.A.,1697,Palermo Garibaldi (4),37.511221,15.04181,bus,3,41,14
+mdb-3791,AMTS Catania S.p.A.,1698,Plebiscito Platania,37.498527,15.080494,bus,2,26,24
+mdb-3791,AMTS Catania S.p.A.,1699,Leucatia Barletta,37.535554,15.082945,bus,2,38,23
+mdb-3791,AMTS Catania S.p.A.,17,S.G. La Rena Ovest (1),37.48608,15.079406,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1700,Palermo (2),37.566958,15.019035,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1701,Palermo Le Rose,37.567436,15.016963,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1702,Umberto Le Magnolie,37.569347,15.015287,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1703,Umberto La Madonnina,37.570338,15.017835,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1704,Umberto Calvario,37.571311,15.019047,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1705,Umberto,37.571662,15.020565,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1706,Umberto Roma,37.572105,15.022803,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1708,Terminal Repubblica,37.507406,15.091722,bus,6,260,144
+mdb-3791,AMTS Catania S.p.A.,1709,Lavaggi Lombroso,37.514116,15.074196,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,171,Passo Gravina Fasano,37.539005,15.071063,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1710,Librino Bonaventura,37.482683,15.060107,bus,4,138,85
+mdb-3791,AMTS Catania S.p.A.,1711,Librino Nitta (1),37.485074,15.05728,bus,2,47,29
+mdb-3791,AMTS Catania S.p.A.,1712,Librino Nitta (2),37.483395,15.060581,bus,2,47,29
+mdb-3791,AMTS Catania S.p.A.,1713,Leucatia Lo Jacono,37.53962,15.081557,bus,3,80,23
+mdb-3791,AMTS Catania S.p.A.,1714,Olimpiadi Sgroppillo,37.543554,15.110988,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,1715,San Giorgio Manna,37.49311,15.04672,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,1716,Cravone Ippocastano Ovest,37.49616,15.037208,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,172,Passo Gravina Pantano,37.535235,15.074206,bus,2,29,15
+mdb-3791,AMTS Catania S.p.A.,1720,Parcheggio Santa Sofia,37.537171,15.065428,bus,1,174,0
+mdb-3791,AMTS Catania S.p.A.,1724,Verrazzano Grimaldi (1),37.492268,15.055295,bus,1,17,16
+mdb-3791,AMTS Catania S.p.A.,1725,Tirreno Est,37.533062,15.060022,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,1726,Tirreno Galermo Ovest,37.532972,15.059886,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,1727,Barriera Fasano Nord,37.544589,15.056191,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,1728,Barriera Galermo,37.54407,15.054518,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,173,Passo Gravina Ovest,37.533629,15.076536,bus,2,29,15
+mdb-3791,AMTS Catania S.p.A.,1731,Dell'Ova Copernico,37.546704,15.094277,bus,1,42,26
+mdb-3791,AMTS Catania S.p.A.,1732,San Gregorio Nebrodi,37.543976,15.090459,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1739,Poggio del Lupo ingresso Misterbianco,37.525662,15.050625,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,174,Passo Gravina Lazzaro,37.531538,15.0771,bus,2,29,15
+mdb-3791,AMTS Catania S.p.A.,1740,"Poggio del Lupo Aristotele, Est",37.528053,15.048315,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1741,Zona Industriale Strada 13 Maristaeli,37.456912,15.064778,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1742,"Nicolosoto, Stesìcoro",37.531586,15.046864,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1743,San Giorgio Zappetta,37.494521,15.056371,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,1744,San Giorgio Ruscello,37.494504,15.054301,bus,1,40,24
+mdb-3791,AMTS Catania S.p.A.,1745,San Giorgio Farfalla,37.494217,15.051099,bus,1,40,24
+mdb-3791,AMTS Catania S.p.A.,1746,Dell'Ova Nebrodi,37.545119,15.091943,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,1747,Miceli La Malfa,37.514884,15.053376,bus,5,65,32
+mdb-3791,AMTS Catania S.p.A.,1748,Miceli San Pio X,37.515074,15.053026,bus,4,83,44
+mdb-3791,AMTS Catania S.p.A.,1749,Rosano Potatore,37.495575,15.050053,bus,1,82,48
+mdb-3791,AMTS Catania S.p.A.,175,Passo Gravina Tomaselli,37.529185,15.076871,bus,2,29,15
+mdb-3791,AMTS Catania S.p.A.,1750,Missori Palestro,37.498902,15.072224,bus,7,119,55
+mdb-3791,AMTS Catania S.p.A.,1753,Giovanni XXIII Metro Ovest,37.508436,15.100226,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,1754,Librino Asse attrezzato Librino,37.483679,15.054146,bus,3,63,29
+mdb-3791,AMTS Catania S.p.A.,1756,"Rose, Poggio del Lupo",37.532698,15.043823,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1757,"Poggio del Lupo, Narcisi",37.531846,15.04411,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1758,"Poggio del Lupo Aristotele, Ovest",37.528187,15.048101,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1760,Poggio del Lupo uscita Misterbianco,37.525601,15.050632,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1761,"Stesìcoro, Empedocle",37.52973,15.047824,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1762,"Rose, Chiarenza",37.532597,15.045889,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1763,Poggio Lupo,37.529406,15.046809,bus,2,35,30
+mdb-3791,AMTS Catania S.p.A.,1765,Capricorno,37.550765,15.042079,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,1766,Bello Flaminia,37.549852,15.043258,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,1768,Ospedale Cannizzaro,37.540532,15.121097,bus,2,195,97
+mdb-3791,AMTS Catania S.p.A.,1769,Motta Tornabene Sud,37.535838,15.109946,bus,2,109,59
+mdb-3791,AMTS Catania S.p.A.,177,Gioeni,37.525026,15.081869,bus,4,202,91
+mdb-3791,AMTS Catania S.p.A.,1770,Lainò Sud,37.53778,15.114992,bus,1,88,43
+mdb-3791,AMTS Catania S.p.A.,1772,Divino Amore Cimitero,37.488115,15.069047,bus,3,63,32
+mdb-3791,AMTS Catania S.p.A.,1773,Sgroppillo Scuola,37.541861,15.108022,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,1774,Indipendenza Pensabene,37.501347,15.067882,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,1775,Passo Cavaliere Nord,37.44763,15.034519,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,1776,Centro commerciale (1),37.469662,15.048866,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,1777,Centro commerciale (2),37.47347,15.051357,bus,1,62,26
+mdb-3791,AMTS Catania S.p.A.,1778,Arezzo Borgese,37.520371,15.045371,bus,2,54,32
+mdb-3791,AMTS Catania S.p.A.,178,Etnea Ingegnere Ovest,37.523269,15.082297,bus,3,83,28
+mdb-3791,AMTS Catania S.p.A.,1780,Borsellino,37.501898,15.089356,bus,12,248,132
+mdb-3791,AMTS Catania S.p.A.,1781,Gelso Bianco Agrumi,37.474148,15.050984,bus,3,66,29
+mdb-3791,AMTS Catania S.p.A.,1782,Indipendenza Battaglia Nord,37.501566,15.063877,bus,2,35,27
+mdb-3791,AMTS Catania S.p.A.,1783,Vittorio Emanuele II San Placido,37.503018,15.089787,bus,12,303,170
+mdb-3791,AMTS Catania S.p.A.,1784,Mezzocampo Fontana,37.51251,15.038071,bus,2,65,41
+mdb-3791,AMTS Catania S.p.A.,179,Etnea Badiella,37.520303,15.083007,bus,3,83,28
+mdb-3791,AMTS Catania S.p.A.,18,S.G. La Rena Alberione,37.484675,15.078613,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,180,CAVOUR,37.517237,15.083841,bus,4,202,91
+mdb-3791,AMTS Catania S.p.A.,181,Etnea Orto Botanico,37.515732,15.084145,bus,4,102,39
+mdb-3791,AMTS Catania S.p.A.,1832,Parcheggio Due Obelischi,37.541142,15.078545,bus,3,294,126
+mdb-3791,AMTS Catania S.p.A.,1833,BOSCO,37.542796,15.076625,bus,1,119,63
+mdb-3791,AMTS Catania S.p.A.,1834,Ota,37.521378,15.049566,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,1835,PASSO GRAVINA,37.533441,15.076692,bus,1,119,63
+mdb-3791,AMTS Catania S.p.A.,1836,CITTADELLA EST,37.527697,15.077549,bus,1,119,63
+mdb-3791,AMTS Catania S.p.A.,1838,LANZA,37.513894,15.079363,bus,1,119,63
+mdb-3791,AMTS Catania S.p.A.,1839,Giovanni XXIII Sturzo,37.506916,15.098532,bus,3,92,91
+mdb-3791,AMTS Catania S.p.A.,1840,Santa Sofia Cittadella (1),37.524642,15.069732,bus,5,263,86
+mdb-3791,AMTS Catania S.p.A.,1841,POLICLINICO SUD,37.529264,15.068744,bus,5,283,101
+mdb-3791,AMTS Catania S.p.A.,1842,Dusmet Borsellino,37.501279,15.091038,bus,12,248,132
+mdb-3791,AMTS Catania S.p.A.,1843,FASANO NORD,37.540757,15.070831,bus,1,119,63
+mdb-3791,AMTS Catania S.p.A.,1844,BOSCO,37.542789,15.076529,bus,2,138,63
+mdb-3791,AMTS Catania S.p.A.,1845,Parcheggio Nesima,37.517028,15.049946,bus,9,317,177
+mdb-3791,AMTS Catania S.p.A.,1846,San Martino Vittorio Emanuele II,37.502517,15.085918,bus,3,88,58
+mdb-3791,AMTS Catania S.p.A.,1847,Martiri Dusmet,37.502791,15.095832,bus,12,309,170
+mdb-3791,AMTS Catania S.p.A.,1848,VI Aprile Passiatore,37.504794,15.097017,bus,12,309,170
+mdb-3791,AMTS Catania S.p.A.,1852,Adriatico Kertèsz,37.52993,15.057759,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,1853,Zona Industriale Torre Allegra,37.423623,15.059843,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,1854,Nocciolo Fresia,37.374876,15.068269,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1855,Nocciolo Lentisco,37.376018,15.06523,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1856,Valeriana Nocciolo (2),37.37598,15.063451,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1857,Vischio (3),37.373372,15.064898,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1858,Valeriana Vischio,37.372873,15.067755,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1859,Valeriana Nocciolo (1),37.373661,15.070576,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1860,Borsellino,37.501986,15.089024,bus,12,349,230
+mdb-3791,AMTS Catania S.p.A.,1861,Porto,37.501379,15.093959,bus,2,121,98
+mdb-3791,AMTS Catania S.p.A.,1862,Aeroporto Terminal A,37.470631,15.06648,bus,2,381,381
+mdb-3791,AMTS Catania S.p.A.,1867,Parcheggio Fontanarossa Librino,37.47909,15.06837,bus,5,422,336
+mdb-3791,AMTS Catania S.p.A.,1868,Parcheggio Fontanarossa Stazione,37.479067,15.06825,bus,1,77,43
+mdb-3791,AMTS Catania S.p.A.,1869,Adriatico Galermo,37.531585,15.058252,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,1870,Ambrosoli La Marmora,37.500633,15.063049,bus,1,24,24
+mdb-3791,AMTS Catania S.p.A.,1875,Tremestieri,37.572669,15.05475,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1877,De Gasperi San Vito,37.574021,15.05784,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1881,San Vito,37.574582,15.05662,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1883,Municipio,37.572805,15.052553,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1884,Etnea Cimitero,37.57122,15.053876,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1889,Monumento ai Caduti,37.572378,15.053,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1893,Nitta,37.484575,15.064899,bus,2,91,57
+mdb-3791,AMTS Catania S.p.A.,1898,Passero,37.493541,15.044851,bus,1,40,24
+mdb-3791,AMTS Catania S.p.A.,1899,Calici Gemme,37.492891,15.043071,bus,1,40,24
+mdb-3791,AMTS Catania S.p.A.,19,S.G. La Rena Vespucci,37.483296,15.077469,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,1900,Parcheggio R1 Plebiscito,37.506026,15.077697,bus,2,80,84
+mdb-3791,AMTS Catania S.p.A.,1901,Coviello Gozzano Sud,37.544703,15.064688,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1902,Coviello Bramante,37.545027,15.06582,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1903,Valeriana (1),37.376916,15.061909,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1904,Valeriana (2),37.377735,15.060678,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1905,Vischio (1),37.377165,15.059451,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1906,Vischio (2),37.37528,15.06211,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1907,San Nullo Metro Nord,37.5192,15.059392,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1908,San Nullo Metro Sud,37.51904,15.059571,bus,2,28,25
+mdb-3791,AMTS Catania S.p.A.,1909,Ospedale San Marco,37.479186,15.038122,bus,1,76,43
+mdb-3791,AMTS Catania S.p.A.,191,Dell'Ova Cecchi,37.533397,15.086938,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,1910,Mollica Pitagora,37.544036,15.131421,bus,1,0,10
+mdb-3791,AMTS Catania S.p.A.,1911,Mollica,37.543804,15.131581,bus,1,1,10
+mdb-3791,AMTS Catania S.p.A.,1913,MILO METRO,37.52223,15.076598,bus,5,260,81
+mdb-3791,AMTS Catania S.p.A.,1914,FASANO NORD,37.540653,15.070493,bus,1,119,63
+mdb-3791,AMTS Catania S.p.A.,1915,FASANO SUD,37.538107,15.071299,bus,1,119,63
+mdb-3791,AMTS Catania S.p.A.,1916,Lainò Nord,37.538111,15.114924,bus,1,88,43
+mdb-3791,AMTS Catania S.p.A.,1917,Motta Tornabene Nord,37.536064,15.109695,bus,1,88,43
+mdb-3791,AMTS Catania S.p.A.,1918,Stazione Fontanarossa direzione Aeroporto,37.475263,15.062155,bus,1,131,131
+mdb-3791,AMTS Catania S.p.A.,1919,Stazione Fontanarossa direzione Parcheggio,37.475163,15.062007,bus,1,130,130
+mdb-3791,AMTS Catania S.p.A.,192,Dell'Ova Barletta,37.534703,15.087267,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,1920,Oasi del Simeto Ovest,37.414188,15.065255,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,1921,Oasi del Simeto Est,37.41504,15.065289,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,1922,Cimitero Mascalucia,37.569301,15.052316,bus,2,72,0
+mdb-3791,AMTS Catania S.p.A.,1924,Badia Gravina,37.554625,15.057848,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,1925,Etnea Sanzio,37.566524,15.058,bus,1,22,0
+mdb-3791,AMTS Catania S.p.A.,1927,Ursino Svevia,37.500334,15.083865,bus,1,28,44
+mdb-3791,AMTS Catania S.p.A.,1928,Stazione Milo,37.521062,15.075738,bus,1,174,0
+mdb-3791,AMTS Catania S.p.A.,1929,Svevia Alaimo,37.498615,15.083888,bus,1,14,22
+mdb-3791,AMTS Catania S.p.A.,193,Dell'Ova Morelli,37.535424,15.087619,bus,2,30,13
+mdb-3791,AMTS Catania S.p.A.,1930,Nicolosoto Viole,37.533567,15.049934,bus,1,21,18
+mdb-3791,AMTS Catania S.p.A.,1931,Europa,37.536214,15.0546,bus,1,42,36
+mdb-3791,AMTS Catania S.p.A.,1932,Mandorlo,37.538334,15.05304,bus,1,21,18
+mdb-3791,AMTS Catania S.p.A.,1933,Mandorlo Currolo,37.538787,15.049823,bus,1,21,18
+mdb-3791,AMTS Catania S.p.A.,1934,Zagara,37.537759,15.051431,bus,1,21,18
+mdb-3791,AMTS Catania S.p.A.,1935,Zagara Galermo,37.537085,15.054728,bus,1,21,18
+mdb-3791,AMTS Catania S.p.A.,1936,Ginestra,37.536249,15.052796,bus,1,21,18
+mdb-3791,AMTS Catania S.p.A.,1937,Gerani,37.534819,15.050989,bus,1,21,18
+mdb-3791,AMTS Catania S.p.A.,1938,Rose Viole,37.534444,15.049641,bus,1,21,18
+mdb-3791,AMTS Catania S.p.A.,1939,De Gasperi Cairoli,37.577915,15.056489,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,194,Ferro Fabiani Cirinnà,37.537604,15.089727,bus,2,30,13
+mdb-3791,AMTS Catania S.p.A.,1940,De Gasperi Cavour,37.581758,15.053885,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1941,San Giovanni Siracusa,37.583804,15.047261,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1942,Meli,37.595447,15.034256,bus,1,28,0
+mdb-3791,AMTS Catania S.p.A.,1943,Bosco Mompilieri,37.591083,15.038802,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1944,Etnea Santuario dell'Addolorata,37.584421,15.042436,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1945,San Giovanni,37.583924,15.048955,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1946,De Gasperi,37.581584,15.0536,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1947,De Gasperi Caracciolo,37.57773,15.056393,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1948,Stazione Metro Milo,37.521138,15.076347,bus,3,108,36
+mdb-3791,AMTS Catania S.p.A.,1949,Bosco (1),37.547218,15.082746,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,195,Montelauro,37.53997,15.094937,bus,2,42,29
+mdb-3791,AMTS Catania S.p.A.,1950,Etnea Garibaldi,37.561855,15.080266,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1951,Parco Cristallo,37.562862,15.079327,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1952,Carducci,37.567166,15.077127,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1953,Calcutta,37.570039,15.077101,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1954,Chiesa Madre Santa Maria della Pace,37.575654,15.07414,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1955,Le Ginestre,37.573745,15.065279,bus,1,34,20
+mdb-3791,AMTS Catania S.p.A.,1956,Cavour Marconi,37.574619,15.070049,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1957,Cavour Nociazze,37.571326,15.071124,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1958,Etnea Gravina,37.567038,15.075021,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1959,Etnea San Vito,37.564554,15.076708,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,196,Novelli Dell'Ova,37.538209,15.087815,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,1960,Etnea Moro,37.561833,15.079978,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1961,Verga,37.557105,15.082456,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1962,Falcone,37.554763,15.080054,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1963,Bosco Ovest,37.550194,15.081262,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,1964,Rimini,37.544876,15.130608,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,1965,Stazione Cannizzaro,37.547022,15.130255,bus,1,38,22
+mdb-3791,AMTS Catania S.p.A.,1966,Firenze Gemmellaro,37.544876,15.128077,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,1967,Firenze Vasta,37.543969,15.123918,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,1968,Firenze Ospedale Cannizzaro,37.54209,15.121504,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,1969,Venti Settembre San Marco,37.540808,15.102094,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,197,Novelli Foggia,37.538572,15.084487,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,1970,Cristoforo Colombo Sud (2),37.543616,15.105592,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1971,Cristoforo Colombo Sgroppillo Sud,37.544438,15.110401,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1972,Adige Sgroppillo,37.549991,15.116052,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1974,Carrubbazza Piave Sud,37.552879,15.10761,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1975,Carrubbazza Est,37.560819,15.105311,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1976,Scala,37.56344,15.10624,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1977,Umberto Municipio,37.565176,15.10893,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1978,Regina Margherita,37.566689,15.11022,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1979,Repubblica,37.568395,15.112129,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,198,Novelli Gemito,37.538727,15.082744,bus,1,9,0
+mdb-3791,AMTS Catania S.p.A.,1980,Immacolata,37.569741,15.114432,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1981,Majorana,37.573233,15.115444,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1982,Europa Carcara,37.572059,15.11053,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1983,Europa Fondo Di Gullo,37.570595,15.108822,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1984,Europa Roma,37.568195,15.106658,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1985,Europa Catira,37.565784,15.105553,bus,1,26,24
+mdb-3791,AMTS Catania S.p.A.,1986,Carrubbazza Ovest,37.560996,15.105139,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1987,Carrubbazza Piave Nord,37.552956,15.107366,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1988,Piave,37.548514,15.112144,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1989,Cristoforo Colombo Sud (1),37.543224,15.102131,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,199,Leucatia San Gregorio,37.53786,15.082007,bus,2,59,10
+mdb-3791,AMTS Catania S.p.A.,1990,Cristoforo Colombo Nord (2),37.543407,15.103418,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1991,Cristoforo Colombo Sgroppillo Nord,37.544637,15.110283,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1992,Cristoforo Colombo Nord (1),37.543783,15.105497,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,1993,Bosco San Michele,37.58915,15.040507,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,1994,Etnea Nociazze,37.569902,15.075382,bus,1,17,10
+mdb-3791,AMTS Catania S.p.A.,2,Martiri Libertà Nord,37.507476,15.094579,bus,6,179,110
+mdb-3791,AMTS Catania S.p.A.,20,S.G. La Rena Ovest (2),37.481837,15.076133,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,200,Leucatia Vicerè Ovest,37.536482,15.082504,bus,2,59,10
+mdb-3791,AMTS Catania S.p.A.,201,Leucatia Mazzaglia,37.535013,15.082763,bus,2,59,10
+mdb-3791,AMTS Catania S.p.A.,202,Leucatia Nava,37.532552,15.082975,bus,2,59,10
+mdb-3791,AMTS Catania S.p.A.,203,Nava Dell'Ova,37.531415,15.085136,bus,2,63,13
+mdb-3791,AMTS Catania S.p.A.,204,Bormida Nava,37.531197,15.086754,bus,3,84,26
+mdb-3791,AMTS Catania S.p.A.,205,Braille Da Bormida,37.530349,15.087624,bus,3,84,26
+mdb-3791,AMTS Catania S.p.A.,206,Braille Grasso,37.529414,15.085292,bus,3,84,26
+mdb-3791,AMTS Catania S.p.A.,207,Braille Pordenone,37.527783,15.083513,bus,3,84,26
+mdb-3791,AMTS Catania S.p.A.,208,Italia Pasubio Sud,37.515854,15.10087,bus,3,82,53
+mdb-3791,AMTS Catania S.p.A.,209,Italia Vecchia Ognina,37.516239,15.103281,bus,3,82,53
+mdb-3791,AMTS Catania S.p.A.,21,S.G. La Rena Ovest (3),37.480575,15.075747,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,210,Italia Africa,37.516535,15.105001,bus,2,66,36
+mdb-3791,AMTS Catania S.p.A.,211,Sciascia Europa,37.517813,15.107074,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,214,Tricolore,37.52108,15.112997,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,216,Alagona Nettuno Est,37.524159,15.116566,bus,3,56,38
+mdb-3791,AMTS Catania S.p.A.,217,Alagona Anfuso Est,37.527242,15.116062,bus,3,56,38
+mdb-3791,AMTS Catania S.p.A.,218,Alagona Parrocchia Est,37.529282,15.113281,bus,3,56,38
+mdb-3791,AMTS Catania S.p.A.,219,Mancini Battaglia,37.530761,15.112095,bus,3,56,38
+mdb-3791,AMTS Catania S.p.A.,22,S.G. La Rena Ovest (4),37.478538,15.07553,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,220,Acicastello Nenni,37.533138,15.115267,bus,4,80,38
+mdb-3791,AMTS Catania S.p.A.,221,Acicastello Medea,37.533605,15.117204,bus,4,80,38
+mdb-3791,AMTS Catania S.p.A.,222,Acicastello Villini (1),37.534448,15.121427,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,223,Acicastello Villini (2),37.534653,15.123046,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,224,Musco,37.534993,15.125808,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,225,Musco Lentini Est,37.53546,15.127416,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,226,Musco Sturzo Est,37.536143,15.129432,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,227,Musco Lampedusa Est,37.537106,15.130453,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,228,Musco Vittorini Est,37.538034,15.13093,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,229,Musco Est,37.539773,15.131827,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,23,S.G. La Rena Ovest (5),37.47724,15.075382,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,230,Antonello da Messina Mollica Est,37.540951,15.133934,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,231,Antonello da Messina Est (1),37.541876,15.136924,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,232,Antonello da Messina Est (2),37.542352,15.138499,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,233,Antonello da Messina Est (3),37.542936,15.140413,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,234,Pezzana Est (1),37.544087,15.142521,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,235,Pezzana Est (2),37.545861,15.143837,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,236,Pezzana Est (3),37.547258,15.143953,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,237,Pezzana Battisti,37.551301,15.147312,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,238,Battisti Crispi,37.551932,15.146781,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,239,Pezzana Ovest (1),37.549933,15.145464,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,24,S.G. La Rena Goretti Ovest,37.475605,15.075243,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,240,Pezzana Ovest (2),37.547168,15.143828,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,241,Pezzana Ovest (3),37.545843,15.143713,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,242,Pezzana Ovest (4),37.54406,15.142317,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,243,Antonello da Messina Ovest (1),37.542918,15.140141,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,244,Antonello da Messina Ovest (2),37.542478,15.138646,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,245,Antonello da Messina Ovest (3),37.541975,15.13706,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,246,Antonello da Messina Mollica Ovest,37.541104,15.134161,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,247,Musco Ovest,37.540025,15.13185,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,248,Musco Vittorini Ovest,37.537674,15.130657,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,249,Musco Lampedusa Ovest,37.536881,15.130214,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,25,Goretti S.G.La Rena,37.474131,15.074327,bus,2,32,14
+mdb-3791,AMTS Catania S.p.A.,250,Musco Sturzo Ovest,37.536107,15.12916,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,251,Musco Lentini Ovest,37.535379,15.126997,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,252,Acicastello Teseo,37.534967,15.125084,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,253,Teseo,37.535924,15.123195,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,254,Caruso Teseo,37.535144,15.119702,bus,3,99,45
+mdb-3791,AMTS Catania S.p.A.,255,Battello Scogliera,37.535974,15.11843,bus,3,61,27
+mdb-3791,AMTS Catania S.p.A.,256,Messina Argo,37.534588,15.116187,bus,4,80,38
+mdb-3791,AMTS Catania S.p.A.,257,Messina Feudo Grande,37.532401,15.112493,bus,4,80,38
+mdb-3791,AMTS Catania S.p.A.,258,Mancini Battaglia Messina,37.53041,15.112038,bus,3,55,28
+mdb-3791,AMTS Catania S.p.A.,259,Alagona Parrocchia Ovest,37.529093,15.113428,bus,2,45,10
+mdb-3791,AMTS Catania S.p.A.,26,Goretti Nord,37.47407,15.07116,bus,2,32,14
+mdb-3791,AMTS Catania S.p.A.,260,Alagona Anfuso Ovest,37.526963,15.11596,bus,2,45,10
+mdb-3791,AMTS Catania S.p.A.,261,Alagona Nettuno Ovest,37.524511,15.116443,bus,2,45,10
+mdb-3791,AMTS Catania S.p.A.,262,Lauria,37.521908,15.11465,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,264,Lauria De Gasperi,37.520578,15.110133,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,265,Lauria Europa,37.518245,15.106834,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,266,Regina Margherita S.M. Gesù,37.512355,15.079603,bus,2,63,37
+mdb-3791,AMTS Catania S.p.A.,267,Eredia Taormina,37.519178,15.044041,bus,2,54,32
+mdb-3791,AMTS Catania S.p.A.,27,Goretti Chiesa Nord,37.473981,15.068897,bus,2,32,14
+mdb-3791,AMTS Catania S.p.A.,273,Etnea Gioeni,37.525766,15.081768,bus,3,83,28
+mdb-3791,AMTS Catania S.p.A.,277,Michelangelo,37.523502,15.095267,bus,3,59,29
+mdb-3791,AMTS Catania S.p.A.,278,Faraci Marotta,37.529438,15.100333,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,279,Galatioto Gianni,37.528796,15.102109,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,28,Goretti Campo Nord,37.473928,15.066806,bus,2,32,14
+mdb-3791,AMTS Catania S.p.A.,280,Galatioto Villa Glori,37.527735,15.104061,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,282,Villa Glori Prati,37.52865,15.104995,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,283,Villa Glori De Amicis,37.530948,15.106992,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,285,Livorno Malavoglia,37.55963,15.15402,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,287,De Gasperi,37.523333,15.113102,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,288,Borgetti,37.522344,15.11103,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,289,Messina Galatioto,37.524624,15.110829,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,29,S.G. La Rena Istituto,37.48226,15.076495,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,290,Policastro Acireale,37.526445,15.110526,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,291,Policastro De Caro,37.5267,15.108546,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,292,Savasta Galatioto,37.52671,15.106554,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,293,Savasta Finocchiaro,37.52518,15.104934,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,294,Spoto Donizzetti,37.523641,15.101616,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,2CANC,Fermata AMTS,37.491122,15.0729,bus,1,24,24
+mdb-3791,AMTS Catania S.p.A.,3,Repubblica,37.507794,15.091592,bus,4,147,79
+mdb-3791,AMTS Catania S.p.A.,30,Forcile Vespucci,37.483605,15.074381,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,303,ROMA,37.513145,15.084006,bus,4,195,113
+mdb-3791,AMTS Catania S.p.A.,304,Regina Margherita Tomaselli,37.51275,15.081414,bus,3,76,50
+mdb-3791,AMTS Catania S.p.A.,305,S.M. Gesù Cifali,37.512301,15.078619,bus,3,76,50
+mdb-3791,AMTS Catania S.p.A.,306,Cifali Beccaria,37.513809,15.075599,bus,2,32,11
+mdb-3791,AMTS Catania S.p.A.,307,Terminal Borsa,37.507691,15.085086,bus,4,179,123
+mdb-3791,AMTS Catania S.p.A.,31,Forcile Parcheggio Fontanarossa,37.481055,15.07258,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,314,Ballo Patti Ovest,37.51673,15.058877,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,315,Ballo Paradiso,37.515928,15.057077,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,316,Paradiso La Malfa,37.514117,15.056137,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,317,Diaz La Malfa,37.512269,15.056497,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,318,Diaz Grasso,37.509763,15.057141,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,319,Rapisardi Stoppani,37.508547,15.055793,bus,2,54,32
+mdb-3791,AMTS Catania S.p.A.,320,Rapisardi Savi,37.508286,15.05422,bus,2,54,32
+mdb-3791,AMTS Catania S.p.A.,321,Rapisardi Fermi Nord,37.507864,15.05164,bus,2,54,32
+mdb-3791,AMTS Catania S.p.A.,322,Barsanti Galvani,37.509432,15.050804,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,323,Volta Pacinotti,37.509605,15.048043,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,324,Pacinotti Cantone Est,37.511714,15.047264,bus,3,45,32
+mdb-3791,AMTS Catania S.p.A.,325,Parcheggio Famà (2),37.522566,15.094111,bus,4,204,99
+mdb-3791,AMTS Catania S.p.A.,327,Pacinotti Cantone Ovest,37.51148,15.047264,bus,3,69,31
+mdb-3791,AMTS Catania S.p.A.,328,Pacinotti Galvani,37.508676,15.047681,bus,3,69,31
+mdb-3791,AMTS Catania S.p.A.,329,Rapisardi Pacinotti,37.507261,15.048517,bus,5,97,45
+mdb-3791,AMTS Catania S.p.A.,33,Goretti Campo Sud,37.473856,15.068197,bus,2,32,13
+mdb-3791,AMTS Catania S.p.A.,330,Rapisardi Fermi Sud,37.507845,15.052014,bus,2,55,31
+mdb-3791,AMTS Catania S.p.A.,331,Rapisardi Lessona,37.50825,15.054492,bus,2,55,31
+mdb-3791,AMTS Catania S.p.A.,332,Rapisardi Cannizzaro,37.508618,15.056631,bus,2,55,31
+mdb-3791,AMTS Catania S.p.A.,333,Diaz Locatelli,37.509817,15.057231,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,334,Diaz Giardino,37.512161,15.056645,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,335,Paradiso De Sanctis,37.514243,15.05625,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,336,Ballo De Sanctis,37.515955,15.057486,bus,3,42,28
+mdb-3791,AMTS Catania S.p.A.,337,Ballo Patti Est,37.516576,15.058821,bus,3,42,28
+mdb-3791,AMTS Catania S.p.A.,338,Scannapieco,37.517143,15.06139,bus,3,42,28
+mdb-3791,AMTS Catania S.p.A.,339,Cibele Maria Ausiliatrice,37.517295,15.062895,bus,3,42,28
+mdb-3791,AMTS Catania S.p.A.,34,Goretti Chiesa Sud,37.473891,15.06935,bus,2,32,13
+mdb-3791,AMTS Catania S.p.A.,340,Cibele Casagrandi,37.517511,15.06474,bus,3,42,28
+mdb-3791,AMTS Catania S.p.A.,341,Cibele Bonadies,37.51795,15.068621,bus,2,62,41
+mdb-3791,AMTS Catania S.p.A.,342,Cantone Spedini,37.515435,15.069875,bus,2,62,41
+mdb-3791,AMTS Catania S.p.A.,343,Fava Aporti,37.513992,15.071085,bus,3,76,53
+mdb-3791,AMTS Catania S.p.A.,345,Cifali Impallomeni,37.513376,15.075972,bus,2,35,25
+mdb-3791,AMTS Catania S.p.A.,346,Cifali Ficarazzi,37.512582,15.077273,bus,4,67,48
+mdb-3791,AMTS Catania S.p.A.,347,Lanza,37.51404,15.079911,bus,2,35,13
+mdb-3791,AMTS Catania S.p.A.,348,Palermo Leotta,37.498751,15.069136,bus,3,60,24
+mdb-3791,AMTS Catania S.p.A.,349,Palermo Fossa Creta Nord,37.498221,15.066284,bus,3,60,24
+mdb-3791,AMTS Catania S.p.A.,35,Goretti Sud,37.47398,15.071691,bus,2,32,13
+mdb-3791,AMTS Catania S.p.A.,350,Fossa Creta,37.497284,15.065084,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,351,Fossa Creta Calliope Ovest,37.496563,15.064043,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,352,Fossa Creta Zaccà Ovest,37.495978,15.062753,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,353,Fossa Creta Asse Attrezzato,37.495675,15.061602,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,354,Fossa Creta San Teodoro Nord,37.49543,15.059743,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,355,San Teodoro Terreforti,37.494231,15.059165,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,356,Verrazzano Grimaldi (2),37.490852,15.056651,bus,1,17,16
+mdb-3791,AMTS Catania S.p.A.,357,Colonna Grimaldi (1),37.49362,15.054945,bus,2,30,16
+mdb-3791,AMTS Catania S.p.A.,358,Colonna Grimaldi (2),37.494162,15.053656,bus,2,43,16
+mdb-3791,AMTS Catania S.p.A.,359,Colonna Grimaldi (3),37.494064,15.051042,bus,2,43,16
+mdb-3791,AMTS Catania S.p.A.,36,Goretti Berretta,37.474086,15.074202,bus,2,32,13
+mdb-3791,AMTS Catania S.p.A.,360,San Giorgio Siepe Nord,37.493578,15.048497,bus,1,40,24
+mdb-3791,AMTS Catania S.p.A.,361,San Giorgio Dell'Albero,37.493109,15.046617,bus,1,40,24
+mdb-3791,AMTS Catania S.p.A.,362,Dell'Albero,37.493285,15.046366,bus,1,40,24
+mdb-3791,AMTS Catania S.p.A.,363,Calici Airone,37.493766,15.041781,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,364,Biancospino Aratro,37.494798,15.040047,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,365,Azalea Cravone,37.495637,15.038622,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,366,Cravone Salvia,37.496999,15.035602,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,367,Cravone Mazaro Nord,37.497901,15.034075,bus,2,53,24
+mdb-3791,AMTS Catania S.p.A.,368,Cravone Mazaro Sud,37.497865,15.034087,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,369,Cravone Gela,37.497161,15.035184,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,37,S.G. La Rena Goretti Est (2),37.474933,15.075323,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,370,Cravone Azalea,37.495513,15.038463,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,371,Cravone Trebbia,37.494005,15.039798,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,372,Cravone Uva,37.492651,15.041502,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,373,San Giorgio Calici,37.492012,15.044073,bus,2,55,24
+mdb-3791,AMTS Catania S.p.A.,374,San Giorgio Est,37.492498,15.045521,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,375,San Giorgio Siepe Sud,37.493632,15.048904,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,376,San Giorgio,37.493992,15.05145,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,377,San Giorgio Municipio,37.494036,15.05492,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,378,San Giorgio Robinie,37.494422,15.056439,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,379,San Giorgio San Teodoro,37.49397,15.05869,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,38,San Giuseppe La Rena Est (1),37.477511,15.075597,bus,2,77,60
+mdb-3791,AMTS Catania S.p.A.,380,Fossa Creta San Teodoro Sud,37.495421,15.059913,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,381,Fossa Creta Nuovaluce,37.495654,15.061802,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,382,Fossa Creta Zaccà Est,37.496004,15.062888,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,383,Fossa Creta Calliope Est,37.496653,15.064212,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,384,Missori Fossa Creta,37.497662,15.066385,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,385,Missori Denaro,37.498102,15.068411,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,386,Missori Regione,37.498489,15.070391,bus,1,42,24
+mdb-3791,AMTS Catania S.p.A.,389,Sant'Euplio Spedalieri,37.509034,15.084941,bus,4,100,68
+mdb-3791,AMTS Catania S.p.A.,39,San Giuseppe La Rena Est (2),37.480291,15.075964,bus,1,17,0
+mdb-3791,AMTS Catania S.p.A.,390,Vittorio Veneto Aosta,37.519129,15.096925,bus,2,102,43
+mdb-3791,AMTS Catania S.p.A.,391,Vittorio Veneto Napoli,37.52059,15.096621,bus,2,102,43
+mdb-3791,AMTS Catania S.p.A.,392,Vittorio Veneto Michelangelo,37.523574,15.096184,bus,4,147,59
+mdb-3791,AMTS Catania S.p.A.,393,Vittorio Veneto Bramante,37.524736,15.095959,bus,3,59,16
+mdb-3791,AMTS Catania S.p.A.,394,Vittorio Veneto Duca Abruzzi,37.526521,15.095701,bus,3,59,16
+mdb-3791,AMTS Catania S.p.A.,395,Giovanni XXIII Stazione Centrale,37.506995,15.099489,bus,5,208,177
+mdb-3791,AMTS Catania S.p.A.,396,Polo Cagnoni Sud,37.530016,15.098761,bus,4,131,71
+mdb-3791,AMTS Catania S.p.A.,397,La Rocca Ulisse,37.53206,15.100851,bus,4,131,71
+mdb-3791,AMTS Catania S.p.A.,398,Altavilla Est,37.532654,15.102816,bus,2,30,16
+mdb-3791,AMTS Catania S.p.A.,399,Altavilla Vescovo Maurizio,37.533951,15.103226,bus,3,118,59
+mdb-3791,AMTS Catania S.p.A.,40,Tempio Faro Biscari Est,37.489824,15.087057,bus,10,222,108
+mdb-3791,AMTS Catania S.p.A.,400,Vescovo Maurizio Nuovalucello,37.533691,15.101392,bus,2,101,55
+mdb-3791,AMTS Catania S.p.A.,403,Nizzeti,37.538837,15.102565,bus,1,13,12
+mdb-3791,AMTS Catania S.p.A.,404,Nuovaluce Magna Grecia,37.539092,15.100312,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,405,Nuovaluce Almirante,37.538021,15.09824,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,406,Nuovaluce Montelauro,37.538843,15.095796,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,407,Nuovaluce Dell'Ova,37.539711,15.092149,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,408,Nuovaluce,37.539755,15.093646,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,409,Dell'Ova Est (1),37.540938,15.090478,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,41,Tempio Assunta Est,37.492956,15.089917,bus,10,222,108
+mdb-3791,AMTS Catania S.p.A.,410,Dell'Ova San Gregorio,37.543336,15.090402,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,411,Dell'Ova Ovest,37.542191,15.090434,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,412,Dell'Ova Carnazza,37.540325,15.090455,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,413,Carnazza Iblei,37.541926,15.095211,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,414,Carnazza Sicani,37.541287,15.093648,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,415,Carnazza,37.54045,15.092175,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,416,Carnazza Montelauro,37.542574,15.096887,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,417,Convento Carmine Carnazza,37.543969,15.099096,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,418,Convento Carmine Colombo (1),37.543625,15.100737,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,419,Convento Carmine Colombo (2),37.542582,15.101382,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,42,Tempio Principe Est,37.494318,15.090162,bus,10,222,108
+mdb-3791,AMTS Catania S.p.A.,420,Convento Carmine San Marco,37.541335,15.10164,bus,2,34,28
+mdb-3791,AMTS Catania S.p.A.,421,Nuovalucello Sgroppillo,37.538666,15.102406,bus,2,34,28
+mdb-3791,AMTS Catania S.p.A.,422,Nuovalucello,37.535828,15.10144,bus,2,34,28
+mdb-3791,AMTS Catania S.p.A.,423,Nuovalucello Vescovo Maurizio,37.53389,15.100554,bus,2,34,28
+mdb-3791,AMTS Catania S.p.A.,428,Ulisse Nord,37.53134,15.09994,bus,4,131,71
+mdb-3791,AMTS Catania S.p.A.,429,Polo Cagnoni Nord,37.529746,15.09824,bus,4,131,71
+mdb-3791,AMTS Catania S.p.A.,43,Tempio Stella Polare Est,37.495582,15.090491,bus,10,222,108
+mdb-3791,AMTS Catania S.p.A.,430,Duca Abruzzi Vittorio Veneto,37.527432,15.095306,bus,2,35,29
+mdb-3791,AMTS Catania S.p.A.,431,Vittorio Veneto Ravenna,37.526558,15.095531,bus,3,59,29
+mdb-3791,AMTS Catania S.p.A.,434,Dell'Ova Novelli,37.53774,15.088244,bus,2,42,26
+mdb-3791,AMTS Catania S.p.A.,435,D'Annunzio Vittorio Veneto Sud,37.518003,15.09638,bus,4,135,67
+mdb-3791,AMTS Catania S.p.A.,436,Nava Musco,37.53148,15.081944,bus,2,42,26
+mdb-3791,AMTS Catania S.p.A.,437,Bormida Braille Sud,37.530538,15.08844,bus,2,30,13
+mdb-3791,AMTS Catania S.p.A.,438,Bormida Caneva Sud,37.529924,15.090069,bus,2,30,13
+mdb-3791,AMTS Catania S.p.A.,439,Millo,37.531149,15.090783,bus,2,30,13
+mdb-3791,AMTS Catania S.p.A.,44,Colombo Santa Lucia,37.497908,15.089985,bus,10,222,108
+mdb-3791,AMTS Catania S.p.A.,440,La Salle Est,37.53279,15.090989,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,441,Costituzione Cristallo Est,37.534878,15.094455,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,442,Costituzione Nord,37.536185,15.093913,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,443,Costituzione Cristallo Ovest,37.534948,15.094255,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,444,Morelli Nord,37.534386,15.09004,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,445,Morelli Dell'Ova Nord,37.535027,15.088151,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,446,Aporti,37.514036,15.073189,bus,2,58,42
+mdb-3791,AMTS Catania S.p.A.,447,Terminal Villaggio Sant'Agata,37.490707,15.059038,bus,5,156,52
+mdb-3791,AMTS Catania S.p.A.,448,Dusmet Porto,37.50124,15.093315,bus,12,248,132
+mdb-3791,AMTS Catania S.p.A.,456,Albanese Vasta,37.540034,15.114871,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,458,Orlando Ulisse Ovest,37.532072,15.108656,bus,1,18,0
+mdb-3791,AMTS Catania S.p.A.,461,Canalicchio Sud,37.537565,15.093293,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,463,Canalicchio Fabiani,37.53873,15.090306,bus,2,30,13
+mdb-3791,AMTS Catania S.p.A.,464,Dell'Ova Canalicchio,37.53937,15.089729,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,465,Dell'Ova Ferro Fabiani,37.535848,15.087744,bus,2,42,26
+mdb-3791,AMTS Catania S.p.A.,466,Morelli Dell'Ova Sud,37.535027,15.087947,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,467,Morelli Sud,37.534422,15.089938,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,468,La Salle Ovest,37.532664,15.090683,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,469,Millo Caneva,37.530897,15.090885,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,470,Bormida Caneva Nord,37.530059,15.090069,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,471,Bormida Braille Nord,37.530547,15.088508,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,473,Penitenziario Bicocca (1),37.456424,15.029426,bus,1,16,0
+mdb-3791,AMTS Catania S.p.A.,474,Albanese Lainò,37.538701,15.113861,bus,1,21,16
+mdb-3791,AMTS Catania S.p.A.,475,Polo Nuovalucello,37.528371,15.093394,bus,5,145,71
+mdb-3791,AMTS Catania S.p.A.,476,Giuffrida Ovest,37.524605,15.090651,bus,2,101,55
+mdb-3791,AMTS Catania S.p.A.,477,Cimitero Sant'Agata Li Battiati,37.562711,15.08328,bus,1,34,20
+mdb-3791,AMTS Catania S.p.A.,480,D'Annunzio Province,37.51777,15.094343,bus,2,33,11
+mdb-3791,AMTS Catania S.p.A.,481,Indipendenza Grassi,37.501545,15.068968,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,482,Indipendenza Nord,37.501394,15.066185,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,484,Indipendenza La Marmora,37.501711,15.062282,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,485,Indipendenza Bainsizza,37.502334,15.060031,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,486,Indipendenza IV Novembre Nord,37.502916,15.058732,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,487,Palacatania Nord,37.503731,15.0572,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,488,Indipendenza Duca D'Aosta,37.504888,15.054885,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,489,Indipendenza Poste,37.505726,15.05351,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,49,Stesicoro Metro Sud,37.50741,15.087349,bus,10,325,199
+mdb-3791,AMTS Catania S.p.A.,490,Indipendenza Rapisardi,37.506998,15.051459,bus,3,47,39
+mdb-3791,AMTS Catania S.p.A.,491,Eroi D'Ungheria,37.507513,15.049615,bus,4,91,66
+mdb-3791,AMTS Catania S.p.A.,492,Pacinotti Righi,37.507694,15.04794,bus,2,35,27
+mdb-3791,AMTS Catania S.p.A.,493,Pacinotti Volta,37.509298,15.047681,bus,2,35,27
+mdb-3791,AMTS Catania S.p.A.,494,San Pio X La Malfa,37.514056,15.051509,bus,3,69,31
+mdb-3791,AMTS Catania S.p.A.,495,Duca Abruzzi Leoncavallo,37.526837,15.095927,bus,2,70,0
+mdb-3791,AMTS Catania S.p.A.,496,Colombo Manganelli,37.552815,15.147688,bus,1,21,10
+mdb-3791,AMTS Catania S.p.A.,498,Eredia Mercurio,37.516754,15.043612,bus,2,31,19
+mdb-3791,AMTS Catania S.p.A.,499,Eredia,37.516411,15.044958,bus,2,31,19
+mdb-3791,AMTS Catania S.p.A.,5,Stesicoro Metro Nord,37.507536,15.087338,bus,9,265,139
+mdb-3791,AMTS Catania S.p.A.,50,Sicilia Repubblica,37.507633,15.090642,bus,9,265,139
+mdb-3791,AMTS Catania S.p.A.,500,Nesima Metro Sud,37.515302,15.047379,bus,2,24,18
+mdb-3791,AMTS Catania S.p.A.,503,San Pio X Mirone,37.513607,15.048555,bus,3,69,31
+mdb-3791,AMTS Catania S.p.A.,504,Indipendenza Fanti,37.506694,15.051807,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,505,Indipendenza Sud,37.505539,15.053504,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,506,Indipendenza Umbria,37.504318,15.055809,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,507,Palacatania Sud,37.503733,15.056774,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,508,Indipendenza IV Novembre Sud,37.503038,15.058188,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,509,Indipendenza Sforzesca,37.502172,15.060178,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,51,Martiri Libertà Repubblica,37.50736,15.093402,bus,7,239,170
+mdb-3791,AMTS Catania S.p.A.,510,Indipendenza Battaglia Sud,37.501458,15.063968,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,511,Sessa Frattini,37.499617,15.065715,bus,3,42,14
+mdb-3791,AMTS Catania S.p.A.,512,D'Annunzio Vittorio Veneto Nord,37.51812,15.096437,bus,2,33,23
+mdb-3791,AMTS Catania S.p.A.,518,Giuffrida Est,37.524506,15.091092,bus,2,101,55
+mdb-3791,AMTS Catania S.p.A.,519,Duca Abruzzi Polo,37.528018,15.095046,bus,2,35,16
+mdb-3791,AMTS Catania S.p.A.,52,Martiri Libertà Sud,37.507422,15.095303,bus,5,91,67
+mdb-3791,AMTS Catania S.p.A.,520,Polo Pidatella,37.528477,15.095963,bus,6,178,71
+mdb-3791,AMTS Catania S.p.A.,524,Ulisse Fucini,37.531214,15.109605,bus,1,24,0
+mdb-3791,AMTS Catania S.p.A.,525,Salomone Marino Sorrento Sud,37.506842,15.035267,bus,4,118,65
+mdb-3791,AMTS Catania S.p.A.,526,Pitrè,37.507833,15.035868,bus,3,78,41
+mdb-3791,AMTS Catania S.p.A.,529,Vigo,37.508527,15.035608,bus,3,78,41
+mdb-3791,AMTS Catania S.p.A.,53,Martiri Libertà De Nicola,37.507537,15.09743,bus,6,179,110
+mdb-3791,AMTS Catania S.p.A.,530,Vigo Mercato Est,37.510159,15.036333,bus,3,78,41
+mdb-3791,AMTS Catania S.p.A.,531,Palermo Favara,37.511781,15.037951,bus,3,78,41
+mdb-3791,AMTS Catania S.p.A.,532,Fontana Nobili,37.513618,15.041913,bus,2,20,0
+mdb-3791,AMTS Catania S.p.A.,533,Secchi Tassoni,37.514077,15.045443,bus,2,20,0
+mdb-3791,AMTS Catania S.p.A.,534,Nobili Pacinotti,37.513157,15.046393,bus,2,20,0
+mdb-3791,AMTS Catania S.p.A.,535,Messina Regina Bianca,37.5205,15.106444,bus,1,16,17
+mdb-3791,AMTS Catania S.p.A.,536,Messina Picanello FS,37.522418,15.108212,bus,1,16,17
+mdb-3791,AMTS Catania S.p.A.,537,Messina Borgetti,37.52358,15.109741,bus,2,40,17
+mdb-3791,AMTS Catania S.p.A.,538,Rotolo Galatioto,37.524281,15.111406,bus,2,35,28
+mdb-3791,AMTS Catania S.p.A.,539,Rotolo De Gasperi,37.523999,15.114201,bus,2,35,28
+mdb-3791,AMTS Catania S.p.A.,54,Verrazzano Sud (1),37.491852,15.05922,bus,2,48,18
+mdb-3791,AMTS Catania S.p.A.,540,Acireale Fiume,37.528455,15.111027,bus,2,35,28
+mdb-3791,AMTS Catania S.p.A.,541,Acireale Policastro,37.526148,15.110187,bus,2,35,28
+mdb-3791,AMTS Catania S.p.A.,542,Camastra,37.524743,15.109709,bus,2,35,28
+mdb-3791,AMTS Catania S.p.A.,543,Principe Nicola Picanello FS,37.522663,15.107205,bus,2,35,28
+mdb-3791,AMTS Catania S.p.A.,544,Principe Nicola Regina Bianca,37.521078,15.105245,bus,2,35,28
+mdb-3791,AMTS Catania S.p.A.,545,Fontana Eredia,37.51505,15.045976,bus,4,61,24
+mdb-3791,AMTS Catania S.p.A.,547,Fontana Montepalma,37.513618,15.041381,bus,3,41,14
+mdb-3791,AMTS Catania S.p.A.,549,Vigo Mercato Ovest,37.510411,15.035676,bus,2,65,41
+mdb-3791,AMTS Catania S.p.A.,55,Verrazzano Sud (2),37.491337,15.06112,bus,2,48,18
+mdb-3791,AMTS Catania S.p.A.,550,Vigo Municipio,37.508519,15.035494,bus,2,65,41
+mdb-3791,AMTS Catania S.p.A.,551,Raccuglia (1),37.50732,15.034113,bus,3,78,41
+mdb-3791,AMTS Catania S.p.A.,552,Raccuglia (2),37.506807,15.032608,bus,3,78,41
+mdb-3791,AMTS Catania S.p.A.,553,Pitrè Raccuglia,37.507671,15.035551,bus,2,65,41
+mdb-3791,AMTS Catania S.p.A.,554,Salomone Marino Sorrento Nord,37.506788,15.035064,bus,2,65,41
+mdb-3791,AMTS Catania S.p.A.,555,Salomone Marino,37.506095,15.032574,bus,3,105,65
+mdb-3791,AMTS Catania S.p.A.,556,Medaglie D'Oro Risorgimento,37.502247,15.070395,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,557,Medaglie D'Oro Catena Est,37.503933,15.070272,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,558,Vittime del Dovere,37.505826,15.069991,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,559,Medaglie D'Oro Maravigna,37.50753,15.069732,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,56,Verrazzano Zona A (1),37.490642,15.062103,bus,1,32,18
+mdb-3791,AMTS Catania S.p.A.,560,Caracciolo Rapisardi,37.509902,15.067358,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,561,Martelli Castaldi Rapisardi Est,37.510893,15.067732,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,562,Martelli Castaldi Aspromonte Est,37.513327,15.066976,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,563,Martelli Castaldi Susanna,37.515238,15.066378,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,564,Casagrandi Fazello,37.516834,15.065712,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,565,Casagrandi Cibele Est,37.517898,15.065442,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,566,Merlino Casagrandi,37.518881,15.064548,bus,3,42,28
+mdb-3791,AMTS Catania S.p.A.,567,Merlino Torresino,37.518513,15.062081,bus,3,42,28
+mdb-3791,AMTS Catania S.p.A.,568,Ballo Monterosso,37.517928,15.060032,bus,3,42,28
+mdb-3791,AMTS Catania S.p.A.,569,San Pio X Pacinotti,37.513481,15.047955,bus,4,51,19
+mdb-3791,AMTS Catania S.p.A.,57,Verrazzano Zona A (2),37.489291,15.061152,bus,1,32,18
+mdb-3791,AMTS Catania S.p.A.,570,San Pio X Galilei,37.513939,15.051373,bus,4,51,19
+mdb-3791,AMTS Catania S.p.A.,571,Nesima Metro Nord,37.515608,15.047832,bus,3,30,5
+mdb-3791,AMTS Catania S.p.A.,572,Casagrandi Nuova,37.516528,15.065723,bus,2,24,17
+mdb-3791,AMTS Catania S.p.A.,573,Martelli Castaldi Catania,37.51522,15.066186,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,574,Martelli Castaldi Aspromonte Ovest,37.513246,15.066852,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,575,Martelli Castaldi Rapisardi Ovest,37.511046,15.067574,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,576,Caracciolo Cronato,37.509451,15.067448,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,577,Caracciolo Montenero,37.507684,15.067605,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,578,Montenero,37.505439,15.069696,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,579,Medaglie D'Oro Catena Ovest,37.503897,15.070079,bus,1,10,5
+mdb-3791,AMTS Catania S.p.A.,58,Villaggio Sant'Agata Zona D (1),37.488155,15.060687,bus,1,32,18
+mdb-3791,AMTS Catania S.p.A.,580,Cifali Vecchi,37.515144,15.073971,bus,3,76,53
+mdb-3791,AMTS Catania S.p.A.,581,Cifali Chisari,37.516208,15.072626,bus,3,76,53
+mdb-3791,AMTS Catania S.p.A.,582,Bonadies,37.517914,15.068927,bus,2,62,41
+mdb-3791,AMTS Catania S.p.A.,587,Galermo Casagrandi,37.519727,15.066326,bus,2,62,41
+mdb-3791,AMTS Catania S.p.A.,588,Galermo Varese,37.52116,15.066248,bus,2,62,41
+mdb-3791,AMTS Catania S.p.A.,589,Usodimare Galermo,37.52245,15.065264,bus,4,90,53
+mdb-3791,AMTS Catania S.p.A.,59,Villaggio Sant'Agata Zona D (2),37.486965,15.061942,bus,1,32,18
+mdb-3791,AMTS Catania S.p.A.,590,San Nullo Usodimare Nord,37.52238,15.06196,bus,2,32,23
+mdb-3791,AMTS Catania S.p.A.,591,San Nullo Lima,37.522976,15.059459,bus,2,32,23
+mdb-3791,AMTS Catania S.p.A.,592,San Nullo Impastato,37.523013,15.057569,bus,2,32,23
+mdb-3791,AMTS Catania S.p.A.,593,San Nullo Catania,37.523266,15.056098,bus,2,32,23
+mdb-3791,AMTS Catania S.p.A.,594,Catania Ulivi,37.524673,15.054481,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,595,Catania Est,37.526491,15.054264,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,6,Terminal Stazione Centrale,37.507407,15.099114,bus,4,158,53
+mdb-3791,AMTS Catania S.p.A.,60,Nitta Sud,37.485792,15.06383,bus,1,32,18
+mdb-3791,AMTS Catania S.p.A.,601,Galermo Vittorini Ovest,37.533009,15.058018,bus,2,64,45
+mdb-3791,AMTS Catania S.p.A.,603,Tirreno Scuole,37.53381,15.05966,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,604,Tirreno Egadi,37.535072,15.060329,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,605,Tirreno Ortigia,37.535531,15.06145,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,606,Tirreno Sud,37.536215,15.063035,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,607,Tirreno Boccaccio,37.53461,15.064505,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,608,Tirreno Boito,37.532997,15.064029,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,609,Tirreno Rossini,37.531158,15.063167,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,61,Verrazzano San Jacopo,37.486272,15.065436,bus,2,47,32
+mdb-3791,AMTS Catania S.p.A.,610,Tirreno Ovest,37.529895,15.06475,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,611,Tirreno Galermo,37.528652,15.063459,bus,2,38,26
+mdb-3791,AMTS Catania S.p.A.,612,Galermo Gualanti Est,37.529013,15.062237,bus,3,82,56
+mdb-3791,AMTS Catania S.p.A.,613,Galermo Don Gnocchi,37.530078,15.06097,bus,3,82,56
+mdb-3791,AMTS Catania S.p.A.,614,Galermo Silvestri,37.529789,15.061445,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,615,Galermo Gualandi Ovest,37.528806,15.062316,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,62,San Jacopo Nord,37.486231,15.068106,bus,1,32,18
+mdb-3791,AMTS Catania S.p.A.,621,Tirreno Nord,37.536341,15.063149,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,622,Tirreno Isola Bella,37.535396,15.060873,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,623,Tirreno Capo Passero,37.533648,15.059536,bus,1,15,8
+mdb-3791,AMTS Catania S.p.A.,625,Galermo Vittorini Est,37.533072,15.057996,bus,4,97,64
+mdb-3791,AMTS Catania S.p.A.,626,Catania Galermo,37.53365,15.05614,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,627,Catania Ovest (1),37.532487,15.05529,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,628,Catania Ovest (2),37.531595,15.055312,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,629,Catania Tindari,37.530603,15.055334,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,63,San Jacopo Verrazzano Nord,37.486217,15.066735,bus,1,32,18
+mdb-3791,AMTS Catania S.p.A.,630,Catania Kertèsz,37.52835,15.055004,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,631,Catania Azalee,37.5258,15.053576,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,632,Catania Croce,37.523897,15.055148,bus,2,39,29
+mdb-3791,AMTS Catania S.p.A.,634,Catania Cataudella,37.52177,15.056244,bus,2,39,29
+mdb-3791,AMTS Catania S.p.A.,635,Fiorita,37.520705,15.057715,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,636,San Nullo Fiorita,37.522959,15.057683,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,637,San Nullo Ferlita,37.522912,15.060048,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,638,San Nullo Usodimare Sud,37.522316,15.062016,bus,1,18,11
+mdb-3791,AMTS Catania S.p.A.,639,San Nullo La Lumia,37.521198,15.063962,bus,3,76,53
+mdb-3791,AMTS Catania S.p.A.,64,Verrazzano Divino Amore Est,37.487423,15.06503,bus,2,47,32
+mdb-3791,AMTS Catania S.p.A.,641,Casagrandi Galermo,37.519836,15.065896,bus,3,76,53
+mdb-3791,AMTS Catania S.p.A.,643,Costituzione,37.534528,15.093017,bus,1,21,13
+mdb-3791,AMTS Catania S.p.A.,644,Giovanni XXIII Metro Est,37.508382,15.100373,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,645,Africa Ciminiere,37.510778,15.102481,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,646,Africa Galatea Est,37.512607,15.103479,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,649,Aeroporto Terminal C,37.470323,15.067481,bus,1,60,60
+mdb-3791,AMTS Catania S.p.A.,65,Divino Amore San Jacopo,37.48824,15.070845,bus,3,63,32
+mdb-3791,AMTS Catania S.p.A.,650,Cravone Olmi Sud,37.499695,15.031779,bus,1,82,48
+mdb-3791,AMTS Catania S.p.A.,654,Terminal Vaccarizzo,37.376887,15.080273,bus,1,30,27
+mdb-3791,AMTS Catania S.p.A.,655,Zona Industriale Strada 13 Mimosa,37.451205,15.048402,bus,2,36,19
+mdb-3791,AMTS Catania S.p.A.,656,Bicocca FS,37.460518,15.044179,bus,2,52,19
+mdb-3791,AMTS Catania S.p.A.,657,S.G. La Rena Nord (3),37.463939,15.077325,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,659,Africa Galatea Ovest,37.512319,15.103094,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,66,Acquicella Zia Lisa Est,37.48923,15.072814,bus,5,105,50
+mdb-3791,AMTS Catania S.p.A.,660,Africa Raffineria,37.510391,15.10205,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,662,Libertà D'Amico,37.508888,15.098416,bus,3,51,12
+mdb-3791,AMTS Catania S.p.A.,663,Libertà Mascagni,37.511088,15.098148,bus,4,111,72
+mdb-3791,AMTS Catania S.p.A.,664,Ughetti Androne,37.509352,15.081558,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,665,Ughetti Adua,37.509147,15.07848,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,666,Ughetti Montessori,37.508977,15.075821,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,667,Filzi Mogadiscio,37.510222,15.075222,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,668,Rapisardi Lavaggi,37.51161,15.074341,bus,3,102,69
+mdb-3791,AMTS Catania S.p.A.,669,Fava Franchetti,37.51208,15.072112,bus,2,58,42
+mdb-3791,AMTS Catania S.p.A.,67,Acquicella Est,37.490906,15.073235,bus,5,105,50
+mdb-3791,AMTS Catania S.p.A.,670,Galermo Peschiera,37.523162,15.066091,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,671,Galermo Mantova Est,37.524234,15.066092,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,672,Galermo (1),37.526812,15.06606,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,673,Galermo Tirreno Est,37.527841,15.063787,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,674,Galermo Ustica,37.53171,15.059466,bus,3,100,67
+mdb-3791,AMTS Catania S.p.A.,675,Galermo Catania Est,37.534785,15.056447,bus,3,79,53
+mdb-3791,AMTS Catania S.p.A.,676,Galermo Naselli Est,37.535587,15.05613,bus,3,79,53
+mdb-3791,AMTS Catania S.p.A.,677,Galermo Brescia,37.537579,15.056143,bus,3,79,53
+mdb-3791,AMTS Catania S.p.A.,678,Galermo Giacinti Est,37.539022,15.056269,bus,3,79,53
+mdb-3791,AMTS Catania S.p.A.,679,Galermo Lilibeo Est,37.542853,15.054834,bus,3,79,53
+mdb-3791,AMTS Catania S.p.A.,68,Acquicella Antonini,37.493286,15.073678,bus,5,105,50
+mdb-3791,AMTS Catania S.p.A.,680,Battista Barriera,37.54462,15.053398,bus,3,79,53
+mdb-3791,AMTS Catania S.p.A.,681,Battista Dell'Alloro,37.546721,15.052754,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,682,Battista Fasano,37.548262,15.052257,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,683,Grande,37.550543,15.051047,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,684,Chiesa Madre Mariani,37.551806,15.050063,bus,3,79,53
+mdb-3791,AMTS Catania S.p.A.,685,Clarenza,37.55233,15.046667,bus,3,79,53
+mdb-3791,AMTS Catania S.p.A.,686,Meli,37.55309,15.044594,bus,3,143,98
+mdb-3791,AMTS Catania S.p.A.,687,Clarenza Sant'Andrea,37.553062,15.042456,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,688,Vigne Nuove Andromeda,37.552061,15.0431,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,69,Acquicella Concordia Est,37.495125,15.073092,bus,4,95,60
+mdb-3791,AMTS Catania S.p.A.,695,Galermo Lilibeo Ovest,37.542015,15.055162,bus,4,88,53
+mdb-3791,AMTS Catania S.p.A.,696,Galermo Giacinti Ovest,37.539256,15.056167,bus,3,85,63
+mdb-3791,AMTS Catania S.p.A.,697,Galermo Zagara,37.536741,15.055916,bus,2,64,45
+mdb-3791,AMTS Catania S.p.A.,698,Galermo Naselli Ovest,37.53538,15.056164,bus,2,64,45
+mdb-3791,AMTS Catania S.p.A.,699,Galermo Catania Ovest,37.53447,15.056537,bus,2,64,45
+mdb-3791,AMTS Catania S.p.A.,7,Terminal Stazione Centrale,37.507033,15.099877,bus,6,220,96
+mdb-3791,AMTS Catania S.p.A.,70,Acquicella Abate Est,37.49691,15.07289,bus,4,95,60
+mdb-3791,AMTS Catania S.p.A.,700,Galermo Montana,37.531034,15.05985,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,701,Galermo Tirreno Ovest,37.527661,15.063798,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,702,Galermo (2),37.526993,15.065222,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,703,Galermo Mantova Ovest,37.524216,15.066069,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,704,Casagrandi Cibele Ovest,37.517808,15.065453,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,705,Fava Teatro Stabile,37.512639,15.071774,bus,3,76,53
+mdb-3791,AMTS Catania S.p.A.,706,Franchetti Lavaggi,37.51271,15.074274,bus,3,76,53
+mdb-3791,AMTS Catania S.p.A.,707,Filzi Rapisardi,37.511285,15.074907,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,708,Filzi Montessori,37.509248,15.075414,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,709,Roccaromana Lago di Nicito,37.508669,15.078921,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,71,Acquicella Palestro Est,37.498595,15.072733,bus,4,95,60
+mdb-3791,AMTS Catania S.p.A.,710,Roccaromana Santa Maddalena,37.508847,15.081874,bus,1,44,30
+mdb-3791,AMTS Catania S.p.A.,711,Santa Maddalena,37.508134,15.082869,bus,5,119,87
+mdb-3791,AMTS Catania S.p.A.,712,Doria Gioeni,37.526245,15.078984,bus,4,97,28
+mdb-3791,AMTS Catania S.p.A.,713,Doria Passo Gravina Nord,37.526021,15.078022,bus,7,140,31
+mdb-3791,AMTS Catania S.p.A.,714,DORIA,37.524833,15.074615,bus,6,277,86
+mdb-3791,AMTS Catania S.p.A.,716,Doria Santa Sofia,37.523726,15.071844,bus,3,49,23
+mdb-3791,AMTS Catania S.p.A.,72,Garibaldi Palestro,37.499874,15.075178,bus,3,43,31
+mdb-3791,AMTS Catania S.p.A.,723,Minzoni Bello,37.548536,15.045498,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,724,Minzoni (1),37.547174,15.046335,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,725,Minzoni (2),37.546164,15.048146,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,726,Minzoni San Luca,37.545974,15.050195,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,727,San Luca,37.544721,15.050228,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,728,Misericordia Galermo,37.543926,15.053125,bus,4,98,53
+mdb-3791,AMTS Catania S.p.A.,73,Garibaldi Plebiscito,37.50017,15.076581,bus,3,45,41
+mdb-3791,AMTS Catania S.p.A.,730,Carrubella Oberdan,37.54067,15.058194,bus,2,24,8
+mdb-3791,AMTS Catania S.p.A.,731,Carrubella Brescia,37.5403,15.059382,bus,2,24,8
+mdb-3791,AMTS Catania S.p.A.,732,Carrubella Zenone,37.538794,15.061464,bus,2,24,8
+mdb-3791,AMTS Catania S.p.A.,733,Carrubella Elba,37.53855,15.062822,bus,2,24,8
+mdb-3791,AMTS Catania S.p.A.,734,Carrubella Mercurio,37.53826,15.064475,bus,2,24,8
+mdb-3791,AMTS Catania S.p.A.,735,Carrubella Santa Sofia,37.538664,15.067237,bus,2,24,8
+mdb-3791,AMTS Catania S.p.A.,736,Carrubella Passo Gravina,37.538015,15.07049,bus,3,148,78
+mdb-3791,AMTS Catania S.p.A.,737,Plebiscito Zurria,37.500136,15.087431,bus,2,26,12
+mdb-3791,AMTS Catania S.p.A.,738,Plebiscito Bufalo,37.498163,15.085528,bus,2,26,12
+mdb-3791,AMTS Catania S.p.A.,74,Garibaldi Militare,37.500613,15.079057,bus,3,45,41
+mdb-3791,AMTS Catania S.p.A.,742,Concordia Fiducia,37.493152,15.084346,bus,3,59,39
+mdb-3791,AMTS Catania S.p.A.,743,Concordia Vento Nord,37.493434,15.081891,bus,3,59,39
+mdb-3791,AMTS Catania S.p.A.,744,Concordia De Lorenzo Nord,37.493724,15.079312,bus,3,59,39
+mdb-3791,AMTS Catania S.p.A.,745,Concordia Adamo,37.494023,15.076779,bus,3,59,39
+mdb-3791,AMTS Catania S.p.A.,746,Concordia Poulet,37.494376,15.074064,bus,6,146,81
+mdb-3791,AMTS Catania S.p.A.,747,Nitta Villaggio Sant'Agata Nord,37.485928,15.062473,bus,1,31,18
+mdb-3791,AMTS Catania S.p.A.,748,Nitta Seneca,37.486831,15.059815,bus,1,31,18
+mdb-3791,AMTS Catania S.p.A.,749,Villaggio Sant'Agata zona D Est,37.487994,15.059239,bus,1,31,18
+mdb-3791,AMTS Catania S.p.A.,75,Garibaldi Abate,37.500916,15.080451,bus,3,45,41
+mdb-3791,AMTS Catania S.p.A.,750,Nitta zona A (2),37.48931,15.059591,bus,1,31,18
+mdb-3791,AMTS Catania S.p.A.,752,Grimaldi San Teodoro,37.488824,15.056502,bus,2,33,0
+mdb-3791,AMTS Catania S.p.A.,753,Librino San Teodoro,37.486229,15.055177,bus,2,33,0
+mdb-3791,AMTS Catania S.p.A.,754,Castagnola Librino Sud (1),37.482129,15.053579,bus,1,77,43
+mdb-3791,AMTS Catania S.p.A.,755,Castagnola Librino Sud (2),37.481821,15.055694,bus,1,77,43
+mdb-3791,AMTS Catania S.p.A.,756,Fontanarossa Ovest,37.476994,15.066084,bus,2,32,13
+mdb-3791,AMTS Catania S.p.A.,757,Fontanarossa Goretti Ovest,37.474452,15.066014,bus,2,32,13
+mdb-3791,AMTS Catania S.p.A.,758,S.G. La Rena Melilli Ovest,37.47221,15.074407,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,759,S.G. La Rena Sud (1),37.470045,15.078541,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,76,Garibaldi Politi,37.501176,15.081877,bus,3,45,41
+mdb-3791,AMTS Catania S.p.A.,760,S.G. Rena Ovest,37.466148,15.082958,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,761,S.G. La Rena Nord (2),37.464335,15.081111,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,762,S. G. la Rena Primosole Nord,37.463565,15.073143,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,763,Maristaeli Ovest,37.459994,15.065809,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,764,Primosole Maristaeli Ovest,37.457245,15.065807,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,765,Primosole Ovest (2),37.452639,15.065735,bus,1,15,13
+mdb-3791,AMTS Catania S.p.A.,769,Primosole SS 114,37.432439,15.065435,bus,2,35,32
+mdb-3791,AMTS Catania S.p.A.,77,Garibaldi Mazzini,37.501752,15.08479,bus,3,57,39
+mdb-3791,AMTS Catania S.p.A.,770,SS 114 Ovest (1),37.428121,15.065363,bus,2,35,32
+mdb-3791,AMTS Catania S.p.A.,779,SP 212 Vaccarizzo,37.366468,15.078071,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,780,SP 212 Camedrio,37.366343,15.076219,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,781,SP 212 Capelvenere,37.3662,15.073926,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,782,SP 212 Dorella,37.36595,15.070278,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,783,SP 212 Dell'Eufrasia,37.365816,15.06802,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,784,SP 212 Del Giunco,37.365673,15.065806,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,785,SP 212 Coda Volpe,37.365955,15.062226,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,786,Coda Volpe Nocciolo,37.374007,15.072443,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,787,Coda Volpe,37.378955,15.074707,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,793,SS 114 Tangenziale,37.410076,15.065246,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,794,SS 114 Est (1),37.428058,15.065499,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,798,Primosole Kennedy,37.44349,15.065671,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,799,Primosole Strada 5 Est,37.449998,15.065778,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,8,Dusmet Duomo,37.501614,15.087772,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,80,Etnea Pacini,37.50925,15.085823,bus,7,224,107
+mdb-3791,AMTS Catania S.p.A.,800,Primosole Est (2),37.452765,15.065814,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,801,Primosole Maristaeli Est,37.457019,15.065863,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,802,Maristaeli Est,37.459972,15.065955,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,803,S.G. La Rena Sud (3),37.463755,15.077324,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,804,S.G. La Rena Sud (2),37.464162,15.081328,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,805,S.G. La Rena Nord (1),37.470229,15.078446,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,806,S.G. La Rena Melilli Est,37.471562,15.0742,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,807,Fontanarossa Goretti Est,37.474497,15.066071,bus,2,32,14
+mdb-3791,AMTS Catania S.p.A.,808,Fontanarossa Est,37.477318,15.066119,bus,2,49,14
+mdb-3791,AMTS Catania S.p.A.,809,Librino Castagnola,37.482155,15.055118,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,81,Umberto Etnea,37.511061,15.086436,bus,3,125,70
+mdb-3791,AMTS Catania S.p.A.,810,Castagnola Librino Nord,37.482489,15.053478,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,811,Nitta Asse Attrezzato (2),37.488337,15.057022,bus,2,33,16
+mdb-3791,AMTS Catania S.p.A.,812,San Teodoro Asse Attrezzato,37.490311,15.057861,bus,4,79,16
+mdb-3791,AMTS Catania S.p.A.,816,Gelso Bianco Vigo Sud,37.476197,15.055441,bus,3,66,29
+mdb-3791,AMTS Catania S.p.A.,817,Gelso Bianco Sud,37.478097,15.059593,bus,2,48,13
+mdb-3791,AMTS Catania S.p.A.,818,Gelso Bianco Segusio Sud,37.480276,15.062977,bus,1,32,13
+mdb-3791,AMTS Catania S.p.A.,819,Gelso Bianco Bonaventura Sud,37.481645,15.06515,bus,1,32,13
+mdb-3791,AMTS Catania S.p.A.,821,Zia Lisa Est (1),37.48368,15.068658,bus,1,32,13
+mdb-3791,AMTS Catania S.p.A.,822,Zia Lisa Dogali,37.48531,15.070956,bus,1,32,13
+mdb-3791,AMTS Catania S.p.A.,823,Zia Lisa Est (2),37.487788,15.07201,bus,1,32,13
+mdb-3791,AMTS Catania S.p.A.,824,Concordia Acquicella,37.494295,15.074211,bus,6,151,69
+mdb-3791,AMTS Catania S.p.A.,825,Concordia Ferrera,37.493942,15.077039,bus,3,61,27
+mdb-3791,AMTS Catania S.p.A.,826,Concordia De Lorenzo Sud,37.49367,15.07964,bus,3,61,27
+mdb-3791,AMTS Catania S.p.A.,827,Concordia Vento Sud,37.493334,15.082457,bus,3,61,27
+mdb-3791,AMTS Catania S.p.A.,828,Concordia Levante,37.493099,15.084187,bus,3,61,27
+mdb-3791,AMTS Catania S.p.A.,829,Plaia Barcellona,37.492116,15.084774,bus,3,61,27
+mdb-3791,AMTS Catania S.p.A.,83,Majorana,37.511599,15.089798,bus,3,125,70
+mdb-3791,AMTS Catania S.p.A.,830,Plaia Acquicella Porto,37.489064,15.084261,bus,3,61,27
+mdb-3791,AMTS Catania S.p.A.,831,Monserrato Caronda,37.516731,15.085391,bus,2,33,11
+mdb-3791,AMTS Catania S.p.A.,832,D'Annunzio Imbriani,37.516964,15.088163,bus,2,33,11
+mdb-3791,AMTS Catania S.p.A.,833,D'Annunzio Guzzardi,37.517367,15.091298,bus,2,33,11
+mdb-3791,AMTS Catania S.p.A.,834,Santangelo Fulci,37.519496,15.100275,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,835,Santangelo Fulci Duca Abruzzi,37.521198,15.102473,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,836,Re Martino Regina Bianca,37.522035,15.103628,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,837,Re Martino Wrzì,37.52352,15.105509,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,838,Re Martino Galati,37.525132,15.107514,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,839,Galatioto Camastra,37.524977,15.109359,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,843,Principe Nicola Duca Abruzzi,37.519917,15.103784,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,844,Leopardi Ariosto Nord,37.518666,15.101089,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,845,Corsica,37.518308,15.098485,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,846,D'Annunzio Orlando,37.517681,15.093132,bus,2,33,23
+mdb-3791,AMTS Catania S.p.A.,847,D'Annunzio Giuffrida,37.517466,15.091491,bus,2,33,23
+mdb-3791,AMTS Catania S.p.A.,848,Monserrato Imbriani,37.516865,15.087043,bus,2,33,23
+mdb-3791,AMTS Catania S.p.A.,849,Assunta,37.492862,15.086664,bus,3,59,39
+mdb-3791,AMTS Catania S.p.A.,85,Umberto Crispi,37.512344,15.094551,bus,3,125,70
+mdb-3791,AMTS Catania S.p.A.,850,Zia Lisa Ovest (1),37.487536,15.071885,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,851,Zia Lisa Ovest (2),37.485139,15.070627,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,852,Zia Lisa Ovest (3),37.483617,15.068239,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,854,Gelso Bianco Bonaventura Nord,37.481591,15.06489,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,855,Gelso Bianco Segusio Nord,37.480276,15.062819,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,856,Gelso Bianco Nord,37.477881,15.058982,bus,2,46,13
+mdb-3791,AMTS Catania S.p.A.,857,Gelso Bianco Sisinna,37.477034,15.057116,bus,2,46,13
+mdb-3791,AMTS Catania S.p.A.,858,Gelso Bianco Vigo Nord,37.476305,15.055509,bus,3,64,29
+mdb-3791,AMTS Catania S.p.A.,86,Iolanda,37.512774,15.097098,bus,3,125,70
+mdb-3791,AMTS Catania S.p.A.,861,Secchi Fontana,37.514329,15.045512,bus,1,14,13
+mdb-3791,AMTS Catania S.p.A.,864,Bolano Sud,37.517741,15.055574,bus,2,28,25
+mdb-3791,AMTS Catania S.p.A.,865,Bolano Catania Sud,37.51853,15.058078,bus,2,28,25
+mdb-3791,AMTS Catania S.p.A.,867,Usodimare Sud,37.520935,15.062574,bus,2,28,25
+mdb-3791,AMTS Catania S.p.A.,868,Vivaldi Galermo,37.522503,15.066951,bus,3,76,54
+mdb-3791,AMTS Catania S.p.A.,869,Doria Vivaldi,37.523114,15.070799,bus,4,90,66
+mdb-3791,AMTS Catania S.p.A.,87,Libertà Sella,37.514279,15.097586,bus,6,176,82
+mdb-3791,AMTS Catania S.p.A.,870,Doria Sud,37.523627,15.072418,bus,1,14,13
+mdb-3791,AMTS Catania S.p.A.,871,Doria Fleming,37.524772,15.074941,bus,7,140,44
+mdb-3791,AMTS Catania S.p.A.,872,Doria Passo Gravina Sud,37.525939,15.078486,bus,6,124,49
+mdb-3791,AMTS Catania S.p.A.,875,Pordenone Gioeni,37.527548,15.084441,bus,3,40,23
+mdb-3791,AMTS Catania S.p.A.,876,Pordenone Giuffrida,37.527916,15.086965,bus,2,23,13
+mdb-3791,AMTS Catania S.p.A.,877,Libertà Italia,37.514715,15.097433,bus,3,51,13
+mdb-3791,AMTS Catania S.p.A.,878,Libertà Iolanda,37.512386,15.097799,bus,3,51,13
+mdb-3791,AMTS Catania S.p.A.,879,Libertà Raffineria,37.510547,15.098068,bus,3,51,13
+mdb-3791,AMTS Catania S.p.A.,88,Vittorio Veneto Province Est,37.51629,15.09734,bus,4,139,55
+mdb-3791,AMTS Catania S.p.A.,880,Libertà Archimede,37.508131,15.098449,bus,3,51,13
+mdb-3791,AMTS Catania S.p.A.,881,Terminal Stazione Centrale,37.506847,15.099599,bus,6,599,339
+mdb-3791,AMTS Catania S.p.A.,882,Pordenone Gaifami,37.528095,15.087334,bus,2,23,0
+mdb-3791,AMTS Catania S.p.A.,883,Pordenone Grassi,37.527486,15.083966,bus,5,106,28
+mdb-3791,AMTS Catania S.p.A.,885,Usodimare Nord,37.52119,15.062434,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,886,Bolano Catania Nord,37.518803,15.05829,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,887,Bolano Nord,37.51792,15.055345,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,888,Bolano Florio,37.517255,15.053231,bus,1,14,0
+mdb-3791,AMTS Catania S.p.A.,89,D'Annunzio Corsica,37.518155,15.097557,bus,2,42,11
+mdb-3791,AMTS Catania S.p.A.,891,Acquicella Porto La Rena Nord,37.489261,15.081004,bus,3,87,42
+mdb-3791,AMTS Catania S.p.A.,892,Acquicella Porto Crocifisso Nord,37.489506,15.079093,bus,3,87,42
+mdb-3791,AMTS Catania S.p.A.,893,Acquicella Porto Officina Ferroviaria Nord,37.489859,15.076129,bus,3,87,42
+mdb-3791,AMTS Catania S.p.A.,894,Acquicella Porto Adamo Est,37.491013,15.075825,bus,3,87,42
+mdb-3791,AMTS Catania S.p.A.,895,Adamo Giuntini,37.493059,15.075578,bus,3,87,42
+mdb-3791,AMTS Catania S.p.A.,896,Palermo Palestro,37.499236,15.071659,bus,4,81,37
+mdb-3791,AMTS Catania S.p.A.,897,Palermo Nord (1),37.497655,15.062754,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,898,Palermo Goito,37.499288,15.059576,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,899,Palermo Nievo,37.500289,15.057778,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,9,Colombo Plebiscito,37.500217,15.087951,bus,2,26,24
+mdb-3791,AMTS Catania S.p.A.,90,Leopardi Ariosto Sud,37.518675,15.100885,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,900,Palermo Bandiera Nord,37.501381,15.055505,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,901,Palermo Rosano,37.502409,15.05356,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,902,Palermo Russo,37.503393,15.05167,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,903,Palermo Frontini,37.504385,15.049771,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,904,Palermo Formisano,37.504953,15.048583,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,905,Marconi,37.506919,15.046921,bus,1,7,0
+mdb-3791,AMTS Catania S.p.A.,906,Palermo Nord (2),37.509491,15.044878,bus,2,51,27
+mdb-3791,AMTS Catania S.p.A.,908,Palermo Garibaldi (2),37.509985,15.043699,bus,3,41,14
+mdb-3791,AMTS Catania S.p.A.,909,Palermo Sud,37.509308,15.045237,bus,3,41,14
+mdb-3791,AMTS Catania S.p.A.,91,Leopardi Condelli,37.519114,15.103964,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,910,Marconi Palermo,37.506946,15.046853,bus,1,13,0
+mdb-3791,AMTS Catania S.p.A.,911,Palermo Marsala,37.504782,15.048787,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,913,Palermo Monte Po,37.503393,15.051581,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,914,Palermo Lampedusa,37.502455,15.053413,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,915,Palermo Bandiera,37.501201,15.055912,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,916,Palermo Ungaretti (2),37.500091,15.058072,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,917,Palermo Vico Quarto,37.498837,15.060458,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,918,Palermo Gibilrossa,37.497699,15.063806,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,919,Palermo Fossa Creta Sud,37.498185,15.066397,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,92,Duca Abruzzi Guardia,37.519817,15.104496,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,920,Palermo Cernaia,37.498805,15.069237,bus,2,25,12
+mdb-3791,AMTS Catania S.p.A.,921,Adamo Acquicella FS,37.492987,15.075499,bus,3,90,42
+mdb-3791,AMTS Catania S.p.A.,922,Acquicella Porto Adamo Ovest,37.491157,15.075735,bus,3,90,42
+mdb-3791,AMTS Catania S.p.A.,923,Acquicella Porto Officina Ferroviaria Sud,37.48967,15.07648,bus,3,90,42
+mdb-3791,AMTS Catania S.p.A.,924,Acquicella Porto Crocifisso Sud,37.489443,15.078765,bus,3,90,42
+mdb-3791,AMTS Catania S.p.A.,925,Acquicella Porto La Rena Sud,37.489026,15.081864,bus,3,90,42
+mdb-3791,AMTS Catania S.p.A.,926,Caruso Messina,37.537325,15.119213,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,927AN1,Fermata AMTS,37.454872,15.050621,bus,1,20,19
+mdb-3791,AMTS Catania S.p.A.,928,Messina Roveto,37.539236,15.119884,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,929,Messina Scogliera,37.536398,15.118238,bus,1,19,11
+mdb-3791,AMTS Catania S.p.A.,93,Duca Abruzzi Re Martino,37.521423,15.102496,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,931,Rapisardi Ferraris,37.508861,15.057853,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,932,Rapisardi Cosenz,37.509283,15.060727,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,933,Rapisardi XXXI Maggio,37.50967,15.063115,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,934,Rapisardi Curia,37.510029,15.065435,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,935,Rapisardi Caracciolo,37.510487,15.068241,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,936,Rapisardi D'Acquisto,37.510855,15.07064,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,937,S.G. La Rena Primosole Sud,37.463441,15.073717,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,938,XX Settembre Vespri,37.513441,15.08619,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,939,Trento Sud,37.514024,15.089778,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,94,Duca Abruzzi Spoto,37.523264,15.100257,bus,2,47,0
+mdb-3791,AMTS Catania S.p.A.,940,Verga Sud,37.514571,15.093105,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,941,Italia Libertà,37.515191,15.096821,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,942,Africa Milazzo,37.514436,15.10424,bus,1,45,26
+mdb-3791,AMTS Catania S.p.A.,943,Africa Europa FS,37.51464,15.104673,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,944,Rapisardi Fava,37.51117,15.071851,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,945,Rapisardi Due Giugno,37.510793,15.069418,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,946,Rapisardi Martelli Castaldi,37.510353,15.066759,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,947,Rapisardi San Luigi,37.510047,15.064903,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,948,Rapisardi Villarà,37.509625,15.062289,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,949,Rapisardi Sauro,37.509355,15.06075,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,95,Duca Abruzzi Cavallaro,37.524112,15.099342,bus,2,47,0
+mdb-3791,AMTS Catania S.p.A.,950,Rapisardi Diaz,37.508906,15.057841,bus,1,44,27
+mdb-3791,AMTS Catania S.p.A.,951,Rapisardi Marconi Nord,37.507054,15.047216,bus,2,56,39
+mdb-3791,AMTS Catania S.p.A.,955,Nobili Secchi,37.513247,15.046009,bus,1,14,13
+mdb-3791,AMTS Catania S.p.A.,96,Duca Abruzzi Licciardi,37.524915,15.098245,bus,2,47,0
+mdb-3791,AMTS Catania S.p.A.,960,Castagnola Librino Ovest,37.48026,15.058871,bus,2,93,59
+mdb-3791,AMTS Catania S.p.A.,961,Castagnola Sisinna,37.479621,15.056733,bus,2,93,59
+mdb-3791,AMTS Catania S.p.A.,962,Castagnola Vigo Ovest,37.478685,15.055092,bus,2,93,59
+mdb-3791,AMTS Catania S.p.A.,963,Castagnola Vigo,37.477839,15.051993,bus,3,109,59
+mdb-3791,AMTS Catania S.p.A.,964,Castagnola Vigo Nord (1),37.477686,15.050635,bus,3,109,59
+mdb-3791,AMTS Catania S.p.A.,965,Castagnola Vigo Nord (2),37.477867,15.049199,bus,3,109,59
+mdb-3791,AMTS Catania S.p.A.,966,Castagnola Bummacaro (1),37.479346,15.048239,bus,3,110,43
+mdb-3791,AMTS Catania S.p.A.,967,Castagnola Bummacaro (2),37.480445,15.049574,bus,3,110,43
+mdb-3791,AMTS Catania S.p.A.,968,Beato Angelico,37.520339,15.081796,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,969,D'Angiò,37.520044,15.079193,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,97,Duca Abruzzi Macaluso,37.526088,15.096855,bus,2,47,0
+mdb-3791,AMTS Catania S.p.A.,970,Milo Escrivà,37.519279,15.0778,bus,2,35,25
+mdb-3791,AMTS Catania S.p.A.,971,Consolazione,37.51789,15.078658,bus,2,35,25
+mdb-3791,AMTS Catania S.p.A.,972,Ala Beccaria,37.516241,15.078295,bus,2,35,13
+mdb-3791,AMTS Catania S.p.A.,973,Beccaria Vivante Nord,37.515529,15.077061,bus,2,35,25
+mdb-3791,AMTS Catania S.p.A.,974,S.M. Gesù Garibaldi,37.51186,15.078517,bus,5,126,86
+mdb-3791,AMTS Catania S.p.A.,975,Androne Ughetti,37.509667,15.081558,bus,4,75,57
+mdb-3791,AMTS Catania S.p.A.,976,Plebiscito Martoglio,37.507388,15.080469,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,977,Plebiscito Parcheggio R1,37.505947,15.078386,bus,1,14,12
+mdb-3791,AMTS Catania S.p.A.,978,Plebiscito Velo,37.504236,15.075748,bus,2,28,34
+mdb-3791,AMTS Catania S.p.A.,979,Plebiscito Grassi,37.503254,15.074887,bus,2,28,34
+mdb-3791,AMTS Catania S.p.A.,98,Pidatella Faraci,37.527565,15.097581,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,980,Plebiscito Vittorio Emanuele II Ovest,37.501253,15.075349,bus,2,28,34
+mdb-3791,AMTS Catania S.p.A.,981,Plebiscito Garibaldi,37.499801,15.076445,bus,2,26,24
+mdb-3791,AMTS Catania S.p.A.,982,Plebiscito San Cristoforo,37.498844,15.078831,bus,2,26,24
+mdb-3791,AMTS Catania S.p.A.,983,Plebiscito Cordai,37.498084,15.082258,bus,2,26,24
+mdb-3791,AMTS Catania S.p.A.,984,Plebiscito Sant'Angelo,37.497614,15.084204,bus,2,26,24
+mdb-3791,AMTS Catania S.p.A.,985,Plebiscito Grimaldi,37.498587,15.085936,bus,2,26,24
+mdb-3791,AMTS Catania S.p.A.,986,Plebiscito Reitano,37.497732,15.083977,bus,2,26,12
+mdb-3791,AMTS Catania S.p.A.,987,Plebiscito Dell'Aiuto,37.498211,15.081908,bus,3,40,34
+mdb-3791,AMTS Catania S.p.A.,988,Plebiscito Velis,37.498997,15.078469,bus,3,40,34
+mdb-3791,AMTS Catania S.p.A.,989,Plebiscito Gulisano,37.50045,15.076084,bus,3,40,34
+mdb-3791,AMTS Catania S.p.A.,99,Macaluso Regina Bianca,37.526277,15.097432,bus,1,23,0
+mdb-3791,AMTS Catania S.p.A.,990,Plebiscito Vittorio Emanuele II Est,37.501839,15.075316,bus,3,54,42
+mdb-3791,AMTS Catania S.p.A.,991,Plebiscito Lojacono,37.503434,15.074955,bus,3,54,42
+mdb-3791,AMTS Catania S.p.A.,992,Plebiscito Forlanini,37.504515,15.07662,bus,3,54,42
+mdb-3791,AMTS Catania S.p.A.,993,Plebiscito Dell'Acqua,37.506019,15.078545,bus,2,40,20
+mdb-3791,AMTS Catania S.p.A.,994,Lago di Nicito Plebiscito,37.507803,15.079474,bus,2,40,20
+mdb-3791,AMTS Catania S.p.A.,995,Lago di Nicito Ughetti,37.509453,15.079238,bus,2,40,20
+mdb-3791,AMTS Catania S.p.A.,996,S. G. La Rena Goretti Est (1),37.473302,15.075106,bus,1,15,14
+mdb-3791,AMTS Catania S.p.A.,997,Beccaria Vivante Sud,37.51552,15.076948,bus,2,35,13
+mdb-3791,AMTS Catania S.p.A.,998,Ferri Beccaria,37.516537,15.079687,bus,2,35,25
+mdb-3791,AMTS Catania S.p.A.,999,Milo Orto Limoni,37.518611,15.077969,bus,2,35,13
+mdb-3791,AMTS Catania S.p.A.,M1504M,Sangiuliano Etnea,37.50503,15.086578,bus,1,26,20
+mdb-3791,AMTS Catania S.p.A.,M1_701,San Matteo Meli,37.554134,15.044543,bus,1,19,0
+mdb-3791,AMTS Catania S.p.A.,Mob523,Gelso Bianco Tarocco,37.474375,15.050963,bus,1,30,13
+mdb-3791,AMTS Catania S.p.A.,PUNTOI,Fermata AMTS,37.492949,15.068423,bus,1,24,24

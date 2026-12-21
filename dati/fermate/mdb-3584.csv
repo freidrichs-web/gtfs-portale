@@ -3830,51 +3830,51 @@ mdb-3584,Busitalia Veneto S.p.A.,9995,PONTELONGO CHIESA,45.248089,12.023708,bus,
 mdb-3584,Busitalia Veneto S.p.A.,9996,PADOVA C.SO MILANO,45.411594,11.865995,bus,7,84,0
 mdb-3584,Busitalia Veneto S.p.A.,9997,VILLAGUATTERA V. CAVOUR CIV. 35,45.445801,11.81599,bus,1,14,0
 mdb-3584,Busitalia Veneto S.p.A.,9999,LIMENA ELBI,45.495319,11.829376,bus,1,20,0
-mdb-3584,Busitalia Veneto S.p.A.,TPD_10,DIAZ,45.3952,11.8728,bus,1,306,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_100,Stazione FS,45.4174,11.87882,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_101,Borgomagno,45.42029,11.87967,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_102,ARCELLA,45.42236,11.88321,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_103,DAZIO,45.42423,11.88476,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_104,PALASPORT,45.42791,11.88744,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_105,SAN CARLO,45.43026,11.88885,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_106,SAN GREGORIO,45.43427,11.89075,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_107,SAIMP,45.43707,11.89117,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_108,FORNACE,45.43896,11.88904,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_109,FORNACE,45.43885,11.88913,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_11,CAVALLETTO,45.39771,11.87438,bus,1,159,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_110,SAIMP,45.43697,11.89133,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_111,SAN GREGORIO,45.43415,11.89065,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_112,SAN CARLO,45.43018,11.88875,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_113,PALASPORT,45.42778,11.88728,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_114,DAZIO,45.42411,11.8846,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_115,ARCELLA,45.4223,11.88309,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_116,Borgomagno,45.42023,11.87933,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_117,Stazione FS,45.41732,11.87908,bus,1,426,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_12,PRATODELLAVALLE,45.39965,11.87694,bus,1,159,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_13,SANTO,45.40091,11.87742,bus,1,428,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_14,TITO LIVIO,45.40505,11.87713,bus,1,293,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_149,P.TEVIGODARZERE,45.44196,11.89076,bus,1,430,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_15,PONTI ROMANI,45.40761,11.87853,bus,1,293,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_150,P.TEVIGODARZERE,45.44199,11.89055,bus,1,856,166
-mdb-3584,Busitalia Veneto S.p.A.,TPD_16,EREMITANI,45.41216,11.87859,bus,1,293,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_21,EREMITANI,45.41202,11.8785,bus,1,288,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_22,PONTI ROMANI,45.4075,11.87843,bus,1,288,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_23,TITO LIVIO,45.40501,11.87702,bus,1,288,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_24,SANTO,45.40078,11.87756,bus,1,153,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_25,PRATODELLAVALLE,45.39978,11.87671,bus,1,153,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_26,CAVALLETTO,45.39758,11.87425,bus,1,447,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_27,DIAZ,45.39508,11.87267,bus,1,300,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_28,SANTA CROCE,45.39212,11.87088,bus,1,300,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_29,CAVALLOTTI,45.3898,11.87015,bus,1,300,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_3,GUIZZA CAPOL.,45.368,11.87376,bus,1,577,155
-mdb-3584,Busitalia Veneto S.p.A.,TPD_30,BASSANELLO,45.38704,11.86739,bus,1,300,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_31,ASSUNTA,45.38315,11.86613,bus,1,300,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_32,CUOCO,45.3799,11.8698,bus,1,300,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_33,GUIZZA,45.37413,11.87056,bus,1,300,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_34,GUIZZA CAPOL.,45.36794,11.87406,bus,1,300,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_4,GUIZZA,45.37438,11.87056,bus,1,306,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_5,CUOCO,45.38007,11.86982,bus,1,306,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_6,SACCHETTI,45.38408,11.86852,bus,1,306,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_7,BASSANELLO,45.38715,11.86769,bus,1,306,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_8,CAVALLOTTI,45.38998,11.87024,bus,1,306,83
-mdb-3584,Busitalia Veneto S.p.A.,TPD_9,SANTA CROCE,45.39227,11.87097,bus,1,306,83
+mdb-3584,Busitalia Veneto S.p.A.,TPD_10,DIAZ,45.3952,11.8728,bus,1,306,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_100,Stazione FS,45.4174,11.87882,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_101,Borgomagno,45.42029,11.87967,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_102,ARCELLA,45.42236,11.88321,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_103,DAZIO,45.42423,11.88476,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_104,PALASPORT,45.42791,11.88744,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_105,SAN CARLO,45.43026,11.88885,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_106,SAN GREGORIO,45.43427,11.89075,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_107,SAIMP,45.43707,11.89117,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_108,FORNACE,45.43896,11.88904,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_109,FORNACE,45.43885,11.88913,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_11,CAVALLETTO,45.39771,11.87438,bus,1,159,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_110,SAIMP,45.43697,11.89133,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_111,SAN GREGORIO,45.43415,11.89065,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_112,SAN CARLO,45.43018,11.88875,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_113,PALASPORT,45.42778,11.88728,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_114,DAZIO,45.42411,11.8846,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_115,ARCELLA,45.4223,11.88309,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_116,Borgomagno,45.42023,11.87933,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_117,Stazione FS,45.41732,11.87908,bus,1,426,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_12,PRATODELLAVALLE,45.39965,11.87694,bus,1,159,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_13,SANTO,45.40091,11.87742,bus,1,428,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_14,TITO LIVIO,45.40505,11.87713,bus,1,293,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_149,P.TEVIGODARZERE,45.44196,11.89076,bus,1,430,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_15,PONTI ROMANI,45.40761,11.87853,bus,1,293,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_150,P.TEVIGODARZERE,45.44199,11.89055,bus,1,856,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_16,EREMITANI,45.41216,11.87859,bus,1,293,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_21,EREMITANI,45.41202,11.8785,bus,1,288,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_22,PONTI ROMANI,45.4075,11.87843,bus,1,288,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_23,TITO LIVIO,45.40501,11.87702,bus,1,288,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_24,SANTO,45.40078,11.87756,bus,1,153,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_25,PRATODELLAVALLE,45.39978,11.87671,bus,1,153,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_26,CAVALLETTO,45.39758,11.87425,bus,1,447,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_27,DIAZ,45.39508,11.87267,bus,1,300,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_28,SANTA CROCE,45.39212,11.87088,bus,1,300,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_29,CAVALLOTTI,45.3898,11.87015,bus,1,300,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_3,GUIZZA CAPOL.,45.368,11.87376,bus,1,577,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_30,BASSANELLO,45.38704,11.86739,bus,1,300,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_31,ASSUNTA,45.38315,11.86613,bus,1,300,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_32,CUOCO,45.3799,11.8698,bus,1,300,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_33,GUIZZA,45.37413,11.87056,bus,1,300,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_34,GUIZZA CAPOL.,45.36794,11.87406,bus,1,300,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_4,GUIZZA,45.37438,11.87056,bus,1,306,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_5,CUOCO,45.38007,11.86982,bus,1,306,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_6,SACCHETTI,45.38408,11.86852,bus,1,306,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_7,BASSANELLO,45.38715,11.86769,bus,1,306,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_8,CAVALLOTTI,45.38998,11.87024,bus,1,306,0
+mdb-3584,Busitalia Veneto S.p.A.,TPD_9,SANTA CROCE,45.39227,11.87097,bus,1,306,0

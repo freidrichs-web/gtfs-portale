@@ -1,0 +1,314 @@
+id_feed,gestore,id_fermata,nome,lat,lon,mezzi,linee,partenze_feriale,partenze_domenica
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,0-giarre-piazza-duomo,GIARRE (P.zza Duomo/Via Calipoli 236),37.726634,15.18362,bus,2,6,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,a-mistretta-p-zza-vitt-veneto-via-liberta-p,a. MISTRETTA P.zza Vitt. Veneto/Via Libertà p.,37.929885,14.362873,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,acate-piazza-liberta-capolinea,Acate (piazza Libertà) Capolinea,37.026636,14.493838,bus,2,9,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,acireale-p-zza-duomo-c-so-umberto,ACIREALE (P.zza Duomo/C.so Umberto),37.612777,15.16588,bus,2,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,acireale-piazza-duomo,ACIREALE (Piazza Duomo),37.612985,15.165732,bus,2,5,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,adrano-via-roma,ADRANO Via Roma,37.662819,14.833877,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aereoporto-fontanarossa,CATANIA (Aeroporto Fontanarossa),37.4704,15.0674,bus,8,107,14
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aero-p-o-r-t-o-c-a-t-ania,Aeroporto Catania,37.587794,14.155048,bus,3,25,4
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aeroporto-catania,AEROPORTO CATANIA Terminal,37.4704,15.0674,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aeroporto-catania-fontanarossa,Aeroporto Catania - Fontanarossa,37.476139,15.060343,bus,1,3,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aeroporto-catania-fontanarossa-2,AEROPORTO CATANIA (Fontanarossa),37.467241,15.067585,bus,1,6,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aeroporto-comiso-v-magliocco,AEROPORTO COMISO (V. Magliocco),36.99428,14.607155,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aeroporto-fontanarossa,Aeroporto Fontanarossa,37.467241,15.067585,bus,4,23,8
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aeroporto-fontanarossa-2,AEROPORTO (Fontanarossa),37.437347,15.128042,bus,3,13,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,agira-circonvalazione-largo-fiera,Garibaldi AGIRA Circonvallazione Largo Fiera,37.658,14.5169,bus,3,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,agira-piazza-garibaldi,AGIRA (Piazza Garibaldi),37.6569,14.522469,bus,5,12,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,aidone-piazza-cultreri,AIDONE (Piazza Generale Cultreri),37.415463,14.443209,bus,2,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,alcantara-viale-papa-giovanni,ALCANTARA (Viale Papa Giovanni),37.886158,15.04385,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ali-bv-ali-superiore,ALI' BV. ALI' SUPERIORE,38.027247,15.417167,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ali-superiore-via-roma-59-rif-esso,ALI' SUPERIORE Via Roma 59 Rif Esso,38.027364,15.417689,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ali-terme-piazza-municipio,ALI' TERME (Piazza Municipio),38.016647,15.429057,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ali-terme-via-francesco-crispi-316,ALI' TERME (Via Francesco Crispi 316),38.003626,15.422327,bus,3,5,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,area-di-servizio-ss514-km-12-300,"Area di servizio SS514 (km 12,300)",37.029163,14.798696,bus,1,16,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,area-di-servizio-ss514-km-33-000,"Area di servizio SS514 (km 33,000)",37.175402,14.893277,bus,1,16,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,area-s-e-r-v-iz-i-o-a-l-k-m-1-2-3-0-0-s-s-514,Area S e r v iz i o a l K m . 1 2 .3 0 0 S S 514,37.587794,14.155048,bus,1,31,20
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,area-servizio-a-l-k-m-3-3-000-ss-514,Area Servizio a l K m . 3 3 .000 SS 514,37.587794,14.155048,bus,1,31,20
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ariella,ARIELLA,38.026274,15.421415,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,assoro-via-crisa,ASSORO (Via Crisa),37.626518,14.423757,bus,2,6,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,avola-piazza-trieste,Avola (piazza Trieste),36.910085,15.137729,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,barrafranca-via-campania-8,"BARRAFRANCA (Via Campania, 8)",37.380831,14.202854,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,belvedere-piazza-p-bonanno,BELVEDERE (Piazza Bonanno 1),37.092739,15.20847,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,biancavilla-via-c-colombo,BIANCAVILLA Via C. Colombo,37.646276,14.861411,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bivio-agira,Bivio AGIRA,37.656151,14.521575,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bivio-bellia,BIVIO BELLIA,37.430737,14.386232,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bivio-belvedere,BIVIO BELVEDERE,37.097791,15.153509,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bivio-locadi,Bivio Locadi,37.989082,15.340744,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,buccheri-piazza-roma,Buccheri (piazza Roma),37.125005,14.852228,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,butera-piazza-dante,BUTERA (Piazza Dante),37.187156,14.185664,bus,3,0,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,butera-piazza-sicilia,BUTERA (Piazza Sicilia),37.192389,14.182243,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-cerami,BV. CERAMI,37.810195,14.508989,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-graniti,Bv. Graniti,37.890173,15.224898,bus,3,8,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-iazzotto,BV. IAZZOTTO,37.378661,15.001872,bus,2,42,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-maletto,BV. MALETTO,37.831155,14.866392,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-maniace,BV. MANIACE,37.862423,14.807835,bus,3,0,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-mazzarino-istituto-carafa,BV. MAZZARINO (Istituto Carafa),37.30214,14.199345,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-motta-camastra,Bv. Motta Camastra,37.895625,15.172347,bus,2,6,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-passopisciaro,Bv. PASSOPISCIARO,37.870041,15.038083,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-recanati,Bv. Recanati,37.820498,15.265846,bus,1,7,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-schiso-recanati,Bv. Schisò Recanati,37.821718,15.261086,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,bv-valsavoia,BV. VALSAVOIA,37.349134,14.979968,bus,2,42,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,c-a-l-t-a-g-i-r-o-n-e,Caltagirone,37.587794,14.155048,bus,2,16,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,c-a-t-a-n-i-a,Catania,37.587794,14.155048,bus,4,89,42
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,c-a-t-a-n-ia,Catania,37.587794,14.155048,bus,1,33,20
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,c-da-bonfiglio,C.DA BONFIGLIO,37.725462,14.547515,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,c-so-umberto-terminal-bus-siracusa-p,C.SO UMBERTO/TERMINAL BUS (SIRACUSA p.),37.0706,15.2851,bus,2,32,8
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,c-so-vitt-emanuele-610-v-le-vitt-veneto,"(C.so Vitt. Emanuele, 610/V.le Vitt. Veneto)",37.095438,15.178912,bus,1,0,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ca-lt-a-g-ir-o-ne,CA LT A G IR O NE,37.587794,14.155048,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,calatabiano-piazza-duomo,CALATABIANO (Piazza Duomo),37.822445,15.227636,bus,1,25,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,caltagirone-autostazione,Caltagirone (Autostazione),37.23017,14.52825,bus,3,4,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,caltagirone-stazione-autolinee,CALTAGIRONE (Stazione Autolinee),37.237201,14.513202,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,caltanissetta-autostazione-piazzale-rochester,CALTANISSETTA (Autostazione Piazzale Rochester),37.490263,14.063284,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,campanito,CAMPANITO,37.826081,14.386495,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,capo-taormina,CAPO TAORMINA,37.856975,15.300078,bus,2,42,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,carlentini-via-scavonetti,CARLENTINI (via Scavonetti),37.266982,15.012797,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,cass-manfria,CASS. MANFRIA,37.122326,14.165073,bus,1,10,4
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,cassaro-piazza-matrice,Cassaro (piazza Matrice),37.106126,14.949379,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,cassibile,CASSIBILE,36.976267,15.197661,bus,1,5,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,castelli,CASTELLI,37.883607,14.399672,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania,CATANIA,37.502361,15.087372,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-aeroporto-fontanarossa,CATANIA-AEROPORTO FONTANAROSSA,37.4756,15.061628,bus,1,0,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-fontanarossa,CATANIA (Fontanarossa),37.477106,15.066,bus,2,33,14
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-piazza-della-repubblica,CATANIA (Piazza della Repubblica),37.507749,15.091931,bus,1,2,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-san-giuseppe-la-rena,CATANIA (San Giuseppe La Rena),37.47409,15.075625,bus,1,16,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-terminal-bus,CATANIA (Terminal Bus),37.508,15.09814,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-terminal-bus-via-archimede,CATANIA (Stazione - T.Bus Via Archimede),37.50815,15.09814,bus,20,207,45
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-via-archimede,CATANIA (VIA ARCHIMEDE),37.5072,15.099,bus,1,29,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-via-d-amico,CATANIA (Via D'amico),37.5079,15.0993,bus,1,2,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catania-zona-industriale-stmicroelectronics,CATANIA (Zona Industriale - STMicroelectronics),37.438631,15.063524,bus,1,12,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catenanuova-via-vitt-emanuele-72,"Catenanuova Via Vitt. Emanuele, 72",37.567971,14.691819,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,catenanuva-via-vit-emanuele-72,"CATENANUVA (Via Vitt. Emanuele, 72)",37.56797,14.69182,bus,2,22,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,chianchitta,CHIANCHITTA,37.824847,15.256551,bus,3,10,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,chiaramonte-gulfi,CHIARAMONTE GULFI,37.031342,14.701285,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,chiesa-madre-fiumefreddo-via-p-pe-di-piemonte,"Chiesa Madre FIUMEFREDDO Via P.pe di Piemonte,",37.792114,15.207878,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,digu-giar114-in-sa-vniaiomvabnenrit-o-ss,Digu (GIAR114 IN/Sa(Vniaiomvabnenrit)o SS),37.828013,15.265525,bus,1,26,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,dittaino-sicilia-outlet-village,DITTAINO (Sicilia Outlet Village),37.564614,14.462471,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,dittaino-slargo-rotonda-outlet,DITTAINO (Slargo Rotonda Outlet),37.564614,14.462471,bus,2,12,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,dittaino-stazione-f-s,DITTAINO (Stazione F.S.),37.564614,14.462471,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,enna-bassa,ENNA BASSA,37.560228,14.29419,bus,4,9,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,enna-bassa-via-leonardo-da-vinci-5,"ENNA BASSA (Via Leonardo Da Vinci, 5)",37.560955,14.29508,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,enna-piazza-a-diaz-terminal-bus,ENNA (Terminal Bus Viale Diaz 80),37.567973,14.268942,bus,4,9,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,falconara,FALCONARA,37.110849,14.05118,bus,1,10,4
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ferla-piazza-san-sebastiano,Ferla (piazza San Sebastiano),37.117285,14.940972,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,finaita,FINAITA,37.653964,14.569979,bus,5,14,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,fiume-salso,Fiume Salso,37.68325,14.528633,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,fiumefreddo,FIUMEFREDDO,37.799447,15.197015,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,fiumefreddo-p-zza-chiesa-madre,FIUMEFREDDO (Piazza Chiesa Madre/Via Diana),37.792114,15.207878,bus,4,18,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,fiumefreddo-via-p-pe-di-piemonte-via-diana,FIUMEFREDDO (Via P.pe di Piemonte/Via Diana),37.792355,15.206946,bus,1,16,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,fiumefreddo-via-p-piemonte-98,FIUMEFREDDO (Via P. Piemonte 98),37.792355,15.206946,bus,4,7,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,fleri,FLERI,37.655425,15.097831,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,floresta-piazza-umberto-i,FLORESTA Piazza Umberto I°,37.988074,14.909952,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,floridia-c-so-vitt-emanuele-610-v-le-vitt-veneto,"FLORIDIA (C.so Vitt. Emanuele, 610/V.le Vitt. Veneto)",37.099419,15.135922,bus,1,3,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,francavilla-di-sicilia-piazza-annunziata-via-dei-mulini,FRANCAVILLA DI SICILIA Piazza Annunziata (Via dei Mulini),37.890835,15.153651,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,francavilla-p-zza-annunziata-via-dei-mulini,FRANCAVILLA P.zza Annunziata/Via dei Mulini,37.901129,15.136208,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,francofonte,FRANCOFONTE,37.230717,14.880277,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,furci-siculo-via-lungomare-per-messina,FURCI SICULO (Via Lungomare) Per Messina,37.963338,15.384501,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,furci-via-lungo-mare-per-messina,FURCI Via Lungo Mare (Per Messina),37.93795,15.304227,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,g-e-l-a,Gela,37.126151,14.203038,bus,1,16,8
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,g-i-a-r-r-at-a-n-a,Giarratana,37.587794,14.155048,bus,1,12,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,gaggi-piazza-vittorio-emanuele-per-francavilla-2,GAGGI Piazza Vittorio Emanuele (Per Francavilla),37.861631,15.23571,bus,2,4,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,gagliano-castelferrato-p-zza-matteotti,GAGLIANO CASTELFERRATO P.zza Matteotti,37.711019,14.535527,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,garibaldi-agira-circonvallazione-largo,Garibaldi AGIRA Circonvallazione Largo,37.658,14.5169,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,gela-piazza-stazione-fs,GELA (Piazza Stazione Fs),37.066436,14.250245,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giampilieri,GIAMPILIERI,38.069718,15.469466,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-f-s,GIARDINI F.S.,37.8288,15.26475,bus,2,70,7
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-fs,GIARDINI FS,37.846521,15.2863,bus,1,16,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-naxos-recanati-terminal-bus,GIARDINI NAXOS (Recanati Terminal Bus),37.8106,15.2734,bus,1,44,4
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-naxos-via-umberto-s-giovanni,GIARDINI NAXOS Via Umberto/S.Giovanni,37.835441,15.271845,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-recanati-terminal-bus,GIARDINI-RECANATI Terminal Bus,37.818588,15.265621,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-san-giovanni,GIARDINI San Giovanni,37.825431,15.271307,bus,1,2,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-schiso,GIARDINI (Schisò),37.824074,15.2694,bus,1,11,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-stazione-fs,GIARDINI Stazione Fs,37.832273,15.276992,bus,1,2,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-via-consolare-valeria-84,GIARDINI (Via Consolare Valeria 84),37.823,15.27,bus,1,86,8
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-via-umberto-ss-114-san-giovanni,GIARDINI (Via Umberto SS 114/San Giovanni),37.835441,15.271845,bus,4,21,15
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-via-umberto-ss-114-san-giovanni-7-45,GIARDINI (Via Umberto SS 114/San Giovanni) 7. 45,37.822578,15.250498,bus,1,2,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giardini-via-umberto-ss114-san-giovanni,GIARDINI (Via Umberto SS114/San Giovanni),37.836067,15.272522,bus,1,16,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giarre,GIARRE,37.726857,15.187688,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giarre-p-zza-duomo-via-callipoli-236,GIARRE (P.zza Duomo/Via Callipoli 236),37.726857,15.187688,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giarre-p-zza-duomo-via-callipoli-236-8-10,GIARRE (P.zza Duomo/Via Callipoli 236) 8. 10,37.735735,15.192148,bus,1,2,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,giarre-p-zza-duono-via-calipoli-236,GIARRE (P.zza Duono/Via Calipoli 236),37.726857,15.187688,bus,1,30,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,gole-alcantara,Gole Alcantara,37.879581,15.174865,bus,2,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,grammichele,GRAMMICHELE,37.214686,14.636513,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,grammichele-via-de-petris,GRAMMICHELE (via De Petris),37.214686,14.636513,bus,1,6,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,grammichele-via-de-pretis,Grammichele (via De Pretis),37.214686,14.636513,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,graniti-piazza-manganelli,GRANITI (Piazza Manganelli),37.890173,15.224898,bus,2,2,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ispica-ss-115-via-statale,ISPICA (SS 115/Via Statale),36.785867,14.907636,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,iv-novembre-leonforte-via-f-crispi-p-zza,IV Novembre LEONFORTE Via F.Crispi/P.zza,37.639652,14.393521,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,l-en-t-i-n-i,Lentini,37.587794,14.155048,bus,1,11,8
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,l-i-c-a-t-a,Licata,37.141155,13.94338,bus,1,8,4
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,largo-fiera-agira-piazza-garibaldi,Largo Fiera AGIRA Piazza Garibaldi,37.657973,14.51694,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,lentini-piazza-dei-sofisti,LENTINI (piazza dei Sofisti),37.289256,14.999766,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,leonforte-c-so-umberto-p-zza-iv-novembre,LEONFORTE (C.so Umberto/P.zza IV Novembre),37.639212,14.392427,bus,2,5,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,leonforte-c-so-umberto-via-iv-novembre,LEONFORTE (C.so Umberto/Via IV Novembre),37.639212,14.392427,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,leonforte-via-f-crispi-p-zza-s-francesco,IV Novembre LEONFORTE Via Francesco Crispi (P.zza S.Francesco),37.63787,14.3918,bus,2,6,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,letojanni-bv-gallodoro,LETOJANNI (Bv. Gallodoro),37.879,15.3055,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,letojanni-bv-gallodoro-ss-114,LETOJANNI (Bv. Gallodoro SS 114),37.880261,15.306443,bus,3,8,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,letojanni-bv-galodoro-ss-114,LETOJANNI (Bv. Galodoro SS 114),37.880261,15.306443,bus,2,1,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,licodia-eubea,LICODIA EUBEA,37.155696,14.702725,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,linguaglossa-piazza-municipio,LINGUAGLOSSA Piazza Municipio,37.840756,15.143875,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,m-a-r-i-n-a-d-i-r-a-g-u-s-a,Marina di Ragusa,37.587794,14.155048,bus,1,5,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,m-o-n-t-e-r-o-s-s-o-a-l-m-o,Monterosso Almo,37.587794,14.155048,bus,1,12,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,macchia-di-giarre,MACCHIA DI GIARRE,37.717218,15.167675,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,malagurno,MALAGURNO',37.80721,14.429407,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,maletto,MALETTO,37.831155,14.866392,bus,2,0,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,malvagna-via-nuova-slargo-gurnazzo,MALVAGNA (Via Nuova-Slargo Gurnazzo),37.918393,15.055383,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,mandanici-piazza-carmelo-fasti,MANDANICI (Piazza Carmelo Fasti),38.004987,15.316106,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,maniace-c-so-fondaco-p-zza-dell-autonomia,MANIACE (C.so Fondaco/P.zza dell'Autonomia),37.858469,14.80943,bus,2,0,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,maniace-c-so-fondaco-p-zza-dell-autonomia-2,MANIACE C.so Fondaco/P.zza dell'Autonomia,37.862423,14.807835,bus,1,0,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,maniace-petrosino-zirilli-piane,MANIACE (Petrosino/Zirilli/Piane),37.884883,14.797663,bus,2,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,maniace-petrosino-zirilli-piane-2,MANIACE Petrosino/Zirilli/Piane,37.862423,14.807835,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,mascali,MASCALI,37.760285,15.197431,bus,1,30,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,mascali-strada-statale-siculo-orientale-124,MASCALI (Strada Statale Siculo Orientale 124),37.760285,15.197431,bus,2,6,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,matteotti-gagliano-via-roma-63-p-zza,"Matteotti GAGLIANO Via Roma, 63/P.zza",37.711019,14.535527,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,mazzarino-piazza-gesualdo,MAZZARINO (Piazza F.Gesualdo),37.304634,14.21164,bus,2,0,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,mazzarone-via-dittaino,MAZZARONE (via Dittaino),37.152003,14.588954,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,melilli-piazza-san-sebastiano,Melilli (piazza San Sebastiano),37.177806,15.127396,bus,1,3,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,messina-piazza-della-repubblica,MESSINA (Piazza della Repubblica),38.1834,15.5561,bus,6,8,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,militello-via-giovanni-verga-10,MILITELLO VAL DI CATANIA (via Giovanni Verga),37.276806,14.793373,bus,1,24,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,militello-via-umberto-188-190,MILITELLO (Via Umberto 188/190),37.27588,14.793141,bus,1,18,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,mirabella-imbaccari-via-roma,MIRABELLA IMBACCARI (via Roma),37.326181,14.446899,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,mistretta-p-zza-vitt-veneto-via-liberta,MISTRETTA (P.zza Vitt. Veneto/Via Libertà),37.929885,14.362873,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,modica-via-sorda-scicli,MODICA (Via Sorda Scicli),36.82701,14.75246,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,monterosso-almo,Monterosso Almo,37.088874,14.762708,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,monterosso-etnea,MONTEROSSO ETNEA,37.650539,15.09369,bus,1,7,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,monterosso-etneo,Monterosso Etneo,37.654711,15.103789,bus,1,6,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,motta-d-affermo-p-zza-s-lucia-via-kennedy,MOTTA D'AFFERMO P.zza S. Lucia/Via Kennedy,37.981173,14.30206,bus,2,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,n-i-s-c-e-m-i,Niscemi,37.587794,14.155048,bus,1,7,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,naxos-caesar-palace,NAXOS (Caesar Palace),37.819841,15.254884,bus,1,7,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,nicosia-piazza-san-francesco,a. NICOSIA P.zza S.Francesco di Paola p.,37.747185,14.393217,bus,3,6,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,nissoria-c-so-umberto,NISSORIA C.so Umberto,37.655277,14.449468,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,nissoria-c-so-vitt-emanuele-chiesa-s-giuseppe,NISSORIA (C.so Vitt. Emanuele/Chiesa S.Giuseppe),37.655277,14.449468,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,nissoria-circonvalazione-via-licari-19,"NISSORIA (Circonvalazione Via Licari, 19)",37.65359,14.45168,bus,1,3,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,nissoria-corso-v-emanuele-chiesa-s-giuseppe,NISSORIA (Corso V. Emanuele/Chiesa S.Giuseppe),37.655277,14.449468,bus,2,7,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,nizza-di-sicilia-p-zza-interdonato,NIZZA DI SICILIA (P.zza Interdonato),37.992345,15.412002,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,nizza-di-sicilia-piazza-interdonato,NIZZA DI SICILIA -Piazza Interdonato,37.993647,15.413109,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,noto,NOTO,36.890886,15.070645,bus,1,13,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,noto-via-principe-di-piemonte,NOTO (Via Principe di Piemonte),36.890886,15.070645,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,p-a-l-a-g-o-n-i-a,Palagonia,37.587794,14.155048,bus,1,3,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,p-zza-iv-novembre-leonforte-via-f-crispi,P.zza IV Novembre LEONFORTE Via F. Crispi,37.639652,14.393521,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,p-zza-vitt-veneto-p-zza-trieste-avola,P.ZZA VITT. VENETO/P.ZZA TRIESTE (AVOLA),36.9093,15.1376,bus,1,24,5
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,pachino,PACHINO,36.715162,15.091389,bus,1,13,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,pagliara-via-margherita-uff-pt,PAGLIARA (Via Margherita-Uff. PT),37.986476,15.359426,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,palagonia-fs,PALAGONIA FS.,37.313997,14.890815,bus,2,42,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,palagonia-via-palermo,PALAGONIA (via Palermo),37.328697,14.746362,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,palazzolo-piazza-senatore-italia,Palazzolo (piazza Senatore Italia),37.564761,14.929943,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,palermo-fazello-stazione-fs,PALERMO (Stazione F.S. - Via Fazello),38.1083,13.36735,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,palermo-piazza-cairoli,PALERMO Piazza Cairoli (stazione FS),38.10808,13.36942,bus,1,9,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,palma-di-montechiaro,Palma di Montechiaro,37.191664,13.763714,bus,1,10,4
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,pancallo,PANCALLO,37.797937,14.454624,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,passopisciaro-piazza-ettore-maiorana,PASSOPISCIARO Piazza Ettore Maiorana,37.870041,15.038083,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,pasteria,PASTERIA,37.808983,15.228293,bus,1,25,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,paterno-corso-italia,PATERNO (CORSO ITALIA - FERMATA PATERNO'),37.573957,14.899031,bus,1,2,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,paterno-via-s-lucia-largo-assisi,PATERNO' Via S.Lucia/Largo Assisi,37.56707,14.905352,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,pettineo-via-stradale-caserma-carabinieri-2,PETTINEO Via Stradale/Caserma Carabinieri,37.966804,14.291692,bus,2,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,piazza-armerina-p-za-sen-marescalchi,PIAZZA ARMERINA (P.zza Sen. Marescalchi),37.385946,14.367174,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,piazza-armerina-v-le-g-ciancio-p-zza-marescalchi,PIAZZA ARMERINA (V.le G. Ciancio-P.zza Marescalchi),37.385946,14.367174,bus,3,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,piazza-chiesa-madre-piedimonte,PIEDIMONTE ETNEO Piazza Chiesa Madre,37.806964,15.178807,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,piazzale-giovanni-paolo-ii-paterno,PIAZZALE GIOVANNI PAOLO II (PATERNO'),37.573814,14.898906,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,pietraperzia-autostazione-via-s-croce,PIETRAPERZIA (Autostazione Via S.croce),37.421564,14.137026,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,pirato-f-s,PIRATO F.S.,37.60627,14.37613,bus,3,5,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,pisano,PISANO,37.664722,15.110305,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ponte-alcantara,PONTE ALCANTARA,37.818038,15.246569,bus,1,16,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ponte-aragona,Ponte Aragona,37.670779,14.75533,bus,2,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ponte-cantera,PONTE CANTERA,37.805447,14.801091,bus,3,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ponte-olivo,PONTE OLIVO,37.145279,14.39286,bus,1,10,4
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ponte-simeto,PONTE SIMETO,37.408187,15.023777,bus,2,42,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,portopalo-di-capopassero,PORTOPALO DI CAPOPASSERO,36.683398,15.13413,bus,1,6,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,r-a-g-u-s-a,Ragusa,37.587794,14.155048,bus,1,38,18
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,r-a-m-a-c-c-a,Ramacca,37.587794,14.155048,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,raddusa-piazza-umberto-i,RADDUSA (Piazza Umberto I°),37.472581,14.532465,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ragusa,RAGUSA,36.925712,14.730752,bus,2,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ragusa-terminal-bus-via-zama,RAGUSA (VIA ZAMA),36.912172,14.72303,bus,1,15,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,raja,RAJA,37.59921,14.33127,bus,3,5,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ramacca-piazza-ten-s-di-fazio-caserma-carabinieri,RAMACCA (Piazza Ten. S. Di Fazio Caserma Carabinieri),37.388048,14.692681,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ramacca-piazza-tenente-di-fazio,RAMACCA (Piazza Tenente di Fazio),37.383274,14.695749,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,randazzo-autostazione,RANDAZZO (Autostazione),37.877934,14.946248,bus,6,1,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,recanati,RECANATI,37.820498,15.265846,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,recanati-terminal-bus,RECANATI (Terminal Bus),37.818588,15.265621,bus,2,26,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,recanati-terminal-bus-viale-dionisio,RECANATI Terminal Bus (Viale Dionisio),37.818588,15.265621,bus,1,0,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,recanati-viale-dionisio-terminal-bus,RECANATI (Viale Dionisio-Terminal Bus),37.820498,15.265846,bus,2,4,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,recanati-viale-dionisio-terminal-bus-2,RECANATI (Viale Dionisio-Terminal Bus),37.8186,15.2656,bus,1,13,13
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,regalbuto-piazza-mateoti,REGALBUTO (Piazza Mateoti),37.64956,14.64125,bus,1,18,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,regalbuto-piazza-matteotti,REGALBUTO (Piazza Matteotti),37.649559,14.641245,bus,4,8,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,reitano-via-nazionale-piazzetta-padre-pio,REITANO Via Nazionale/Piazzetta Padre Pio,37.972859,14.344271,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,riposto-via-roma-angolo-vila-pantano,RIPOSTO (Via Roma - Angolo Villa Pantano),37.731331,15.197714,bus,1,26,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,roccalumera-bv-allume,ROCCALUMERA (Bv. Allume),37.976263,15.395189,bus,1,6,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,roccalumera-lungomare-via-c-colombo-19,ROCCALUMERA Lungomare (Via C.Colombo 19),37.975624,15.396163,bus,1,12,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,rocchenere-via-risorgimento-42,ROCCHENERE (Via Risorgimento 42),37.972104,15.383224,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,rosolini-stazione-fs,ROSOLINI (Stazione FS),36.820314,14.953598,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,rovittello,ROVITTELLO,37.855518,15.094901,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-alessio-siculo-via-consolare-valeria-64,S. ALESSIO SICULO (Via Consolare Valeria 64),37.916319,15.343481,bus,2,7,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-c-o-n-o,S.cono,37.587794,14.155048,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-c-r-o-c-e-c-a-m-e-r-i-n-a,Santa Croce Camerina,37.587794,14.155048,bus,1,6,3
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-cono-piazza-gramsci-municipio,S.CONO (Piazza Gramsci Municipio),37.290119,14.365992,bus,2,0,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-giagomo,S. GIAGOMO,37.777636,14.430061,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-m-ic-h-e-l-e-g-a-n-z-e-r-ia,San Michele di Ganzaria,37.587794,14.155048,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-m-la-strada-via-ruggero-i,S.M. LA STRADA (via Ruggero I),37.7415,15.1861,bus,1,30,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-michele-ganzeria-via-vitt-veneto-1-villetta-comunale,"S.MICHELE GANZERIA (Via Vitt. Veneto, 1 Villetta Comunale)",37.268319,14.424995,bus,2,0,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-s-575-grottafumata,S.S. 575 (GROTTAFUMATA),37.487124,15.064315,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-s-575-ponte-aragona,S.S. 575 (PONTE ARAGONA),37.487124,15.064315,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-s-575-stingi,S.S. 575 (STINGI),37.487124,15.064315,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-t-m-ic-r-o-e-l-e-t-t-r-on-ic-s,S . T . M ic r o e l e t t r on ic s,37.587794,14.155048,bus,1,18,11
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-teresa-riva-pozzo-lazzaro,S.TERESA RIVA (Pozzo Lazzaro),37.94491,15.367009,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-teresa-riva-pozzo-lazzaro-via-lungomare-3,S.TERESA RIVA (Pozzo Lazzaro/Via Lungomare 3),37.95373,15.376236,bus,2,4,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,s-teresa-riva-via-lungomare-3-pozzo-lazzaro,S. TERESA RIVA Via Lungomare 3 Pozzo Lazzaro,37.95373,15.376236,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,san-michele-di-ganzaria-via-nazionale,SAN MICHELE DI GANZARIA (via Nazionale),37.280391,14.431535,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,santa-domenica-vittoria-via-liberta-n-119,SANTA DOMENICA VITTORIA (Via Libertà n. 119),37.921988,14.960215,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,santa-maria-di-licodia-p-zza-vitt-emanuele,SANTA MARIA DI LICODIA P.zza Vitt. Emanuele,37.61642,14.887493,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,santa-teresa-riva-via-lungomare-3,SANTA TERESA RIVA (Via Lungomare 3),37.946962,15.367689,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,scaletta-zanclea-piazza-stazione,SCALETTA ZANCLEA (Piazza Stazione),38.04631,15.464945,bus,3,3,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,scicli-corso-mazzini-74-largo-gramsci,"SCICLI (Corso Mazzini, 74/Largo Gramsci)",36.791105,14.702218,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,scordia-largo-ex-mercato,SCORDIA (Largo Ex Mercato),37.296429,14.846239,bus,1,24,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,scordia-piazza-matteotti,SCORDIA (Piazza Matteotti),37.296429,14.846239,bus,1,18,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,sigonella,SIGONELLA,37.401504,14.919028,bus,1,3,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,sigonella-naf-1,SIGONELLA NAF 1,37.45393,14.992456,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,sigonella-naf-2,SIGONELLA (NAF 2),37.587794,14.155048,bus,3,25,4
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,siracusa-a,SIRACUSA a.,37.0706,15.2851,bus,1,5,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,siracusa-c-so-umberto-terminal-bus,SIRACUSA (C.so Umberto-Terminal Bus),37.066417,15.285026,bus,1,3,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,siracusa-c-so-umberto-terminal-bus-2,SIRACUSA C.so Umberto (Terminal Bus),37.067794,15.281124,bus,1,9,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,siracusa-corso-umberto-196,"SIRACUSA (Corso Umberto, 196)",37.067626,15.281587,bus,2,8,6
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,siracusa-via-rubino,SIRACUSA (via Rubino),37.068503,15.280281,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,sisto,Sisto,37.647555,14.722571,bus,2,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,solarino-piazza-plebiscito,SOLARINO (P.zza del Plebiscito),37.100939,15.119508,bus,2,3,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,solicchiata-via-nazionale,SOLICCHIATA Via Nazionale,37.864706,15.070049,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,sortino-piazza-verga,Sortino (piazza Verga),37.15685,15.028044,bus,1,3,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,spiaggia-san-marco,SPIAGGIA SAN MARCO,37.797,15.244748,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,ss-114-schiso,SS 114 (SCHISO'),37.827328,15.269071,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,stazione-fs-taormina-giardini,STAZIONE FS. TAORMINA/GIARDINI,37.840701,15.27557,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,stefano-camastra-via-vittoria-p-zza-matteotti,STEFANO CAMASTRA Via Vittoria/P.zza Matteotti,38.014035,14.349857,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,svinc-a-18-taormina,SVINC. A/18 Taormina,37.870582,15.298635,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,taormina,TAORMINA,37.851222,15.283019,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,taormina-p-zza-l-pirandelo-a,TAORMINA (P.zza L. Pirandelo) A.,37.8528,15.29405,bus,2,19,15
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,taormina-terminal-bus,TAORMINA (Terminal Bus),37.851222,15.283019,bus,1,16,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,taormina-via-pirandello,A. TAORMINA VIA L. PIRANDELLO (Terminal bus),37.8528,15.29405,bus,6,80,13
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,targia,TARGIA,37.109629,15.245956,bus,1,1,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,terminal-bus-catania,TERMINAL BUS (CATANIA),37.508,15.09814,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,trappeto,Trappeto,37.53105,15.059638,bus,1,7,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,trappitello-via-via-xxiv-aprile-2,TRAPPITELLO Via Via XXIV Aprile,37.833088,15.246522,bus,2,4,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,trappitello-via-xxiv-aprile,TRAPPITELLO Via XXIV Aprile,37.833088,15.246522,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,trappitello-via-zanchi,TRAPPITELLO Via Zanchi,37.833088,15.246522,bus,1,6,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,trepunti,TREPUNTI,37.706561,15.173159,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,troina-piazza-gramsci,TROINA (Piazza Gramsci),37.78591,14.594817,bus,3,12,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,v-emanuele-s-maria-di-licodia-via-v-emanuele,"V.Emanuele S. MARIA DI LICODIA Via V.Emanuele,",37.618764,14.891808,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,v-i-z-z-in-i,Vizzini,37.587794,14.155048,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,valguarnera-via-mazzini-57,"VALGUARNERA (Via Mazzini, 57)",37.496354,14.39041,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-berlinguer-gaggi-p-zza-v-emanuele,Via Berlinguer GAGGI P.zza V.Emanuele,37.861631,15.23571,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-c-colombo-p-zza-giovanni-xxiii,Via C. Colombo/P.zza Giovanni XXIII,37.629167,14.864512,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-c-e-e-misterbianco,VIA C.E.E. (MISTERBIANCO),37.519172,15.007936,bus,1,2,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-calleri-15-marzamemi,"VIA CALLERI, 15 (MARZAMEMI)",36.7369,15.1173,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-dei-cappuccini-adrano-via-roma-8,"Via dei Cappuccini ADRANO Via Roma, 8",37.649973,14.809921,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-etnea-staz-fce-bronte-p-zza-spedalieri,Via Etnea Staz. FCE - BRONTE - P.zza Spedalieri,37.765416,14.841068,bus,2,0,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-etnea-staz-fce-bronte-p-zza-spedalieri-2,Via Etnea Staz. FCE BRONTE P.zza Spedalieri,37.78796,14.83834,bus,1,0,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-garrano-62-portopalo-di-capopassero,"VIA GARRANO, 62 (PORTOPALO DI CAPOPASSERO)",36.683553,15.135423,bus,1,5,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-nazionale-189-cassibile,"VIA NAZIONALE, 189 (CASSIBILE)",36.9763,15.1977,bus,1,4,1
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-p-pe-di-piemonte-noto,VIA P.PE DI PIEMONTE (NOTO),36.8907,15.0697,bus,1,11,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-roma-63-p-zza-saitta-gagliano-c-to-piazza-matteotti,"Via Roma, 63 (P.zza Saitta) GAGLIANO C.TO Piazza Matteotti",37.71035,14.53569,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-taranto-pachino,VIA TARANTO (PACHINO),36.7128,15.0938,bus,1,22,5
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-unita-pachino,VIA UNITÀ (PACHINO),36.7152,15.0914,bus,1,12,2
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,via-xxsettembre-10191-20-chiesa-san-bartolomeo,"Via XXSettembre,10191,20 (Chiesa San Bartolomeo)",37.007293,14.74673,bus,1,0,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,villa-comunale-cerami,VILLA COMUNALE (CERAMI),37.809081,14.507481,bus,1,8,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,vittoria-giro-scuole,VITTORIA (Giro Scuole),36.951496,14.530487,bus,1,2,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,vittoria-piazza-stazione-fs,VITTORIA (Piazza Stazione Fs),36.951496,14.530487,bus,1,4,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,vittoria-terminal-bus,VITTORIA (Terminal Bus),36.951496,14.530487,bus,1,7,0
+mdb-3767,CO.S.MO. - Consorzio Stabile Siciliano Mobilità,vizzini,VIZZINI,37.161016,14.748468,bus,1,0,0

@@ -10,6 +10,7 @@ mdb-1062,Automobilistico,101,Castellana Cipressina,45.500103,12.226672,bus,9,156
 mdb-1062,Automobilistico,1011,Corso del Popolo Torino,45.484554,12.241048,bus,13,197,198
 mdb-1062,Automobilistico,1012,Corso del Popolo Milano,45.487579,12.242674,bus,12,190,198
 mdb-1062,Automobilistico,1013,Corso del Popolo Mestrina,45.490269,12.24437,bus,13,197,198
+mdb-1062,Automobilistico,10168,27 Ottobre D3,45.492367,12.244761,bus,1,30,0
 mdb-1062,Automobilistico,1017,Castellana Santa Chiara,45.498108,12.232547,bus,8,150,96
 mdb-1062,Automobilistico,102,Martellago Fornace,45.540955,12.171541,bus,4,60,33
 mdb-1062,Automobilistico,1023,Cappuccina Sernaglia,45.48349,12.236246,bus,16,220,170
@@ -27,10 +28,10 @@ mdb-1062,Automobilistico,1034,Miranese Calucci,45.485577,12.217137,bus,7,157,86
 mdb-1062,Automobilistico,1035,Miranese Giustizia,45.485817,12.220169,bus,7,157,86
 mdb-1062,Automobilistico,1036,Miranese Monteverdi,45.490463,12.226277,bus,8,145,86
 mdb-1062,Automobilistico,1037,Miranese Vivaldi,45.492153,12.230565,bus,8,145,86
-mdb-1062,Automobilistico,1039,Piave Puccini,45.490479,12.235325,bus,12,172,136
+mdb-1062,Automobilistico,1039,Piave Puccini,45.490479,12.235325,bus,13,172,136
 mdb-1062,Automobilistico,104,Circonvallazione Olimpia,45.495316,12.236061,bus,20,266,131
-mdb-1062,Automobilistico,1041,Piave Fiume,45.487808,12.234307,bus,12,172,136
-mdb-1062,Automobilistico,1042,Piave Podgora,45.484692,12.233062,bus,13,175,136
+mdb-1062,Automobilistico,1041,Piave Fiume,45.487808,12.234307,bus,13,172,136
+mdb-1062,Automobilistico,1042,Piave Podgora,45.484692,12.233062,bus,14,175,136
 mdb-1062,Automobilistico,1045,Brendole Promontore,45.498444,12.218705,bus,5,27,0
 mdb-1062,Automobilistico,1046,Brendole Arsa,45.496498,12.219078,bus,5,27,0
 mdb-1062,Automobilistico,1047,Asseggiano Chiesa,45.497227,12.183168,bus,3,68,37
@@ -65,7 +66,7 @@ mdb-1062,Automobilistico,1079,Terraglio Peschiera,45.505005,12.237813,bus,5,89,6
 mdb-1062,Automobilistico,108,Mogliano Rimini,45.549931,12.234594,bus,4,55,32
 mdb-1062,Automobilistico,1080,Terraglio Teano,45.501881,12.237508,bus,5,89,66
 mdb-1062,Automobilistico,1083,Martellago Delle Motte,45.542233,12.154095,bus,4,30,0
-mdb-1062,Automobilistico,1084,San Rocco Bruno,45.495525,12.242045,bus,13,0,0
+mdb-1062,Automobilistico,1084,San Rocco Bruno,45.495525,12.242045,bus,13,0,86
 mdb-1062,Automobilistico,1086,Mattuglie Dignano,45.490486,12.216045,bus,4,50,18
 mdb-1062,Automobilistico,1087,Martellago Pree,45.538445,12.175379,bus,4,56,30
 mdb-1062,Automobilistico,1088,Trivignano Park P14,45.534565,12.180235,bus,4,56,30
@@ -110,7 +111,7 @@ mdb-1062,Automobilistico,1142,Marcon Mattei,45.547352,12.306408,bus,4,64,18
 mdb-1062,Automobilistico,1143,Marcon della Stazione,45.548595,12.308767,bus,4,50,18
 mdb-1062,Automobilistico,1150,Pertini Foscari,45.490711,12.269712,bus,17,130,56
 mdb-1062,Automobilistico,1151,Chioggia Naccari,45.216145,12.273787,bus,2,18,0
-mdb-1062,Automobilistico,116,Einaudi Castelvecchio,45.496342,12.23994,bus,10,0,0
+mdb-1062,Automobilistico,116,Einaudi Castelvecchio,45.496342,12.23994,bus,10,0,90
 mdb-1062,Automobilistico,1160,Pasqualigo Martiri,45.509491,12.262626,bus,2,44,6
 mdb-1062,Automobilistico,117,Camporese Gritti,45.488701,12.26789,bus,13,46,0
 mdb-1062,Automobilistico,1171,Forte Marghera Gerlin,45.488033,12.250199,bus,4,109,45
@@ -168,13 +169,13 @@ mdb-1062,Automobilistico,1230,Altinia Ca' Solaro,45.511269,12.282825,bus,8,129,5
 mdb-1062,Automobilistico,1231,Altinia Indri,45.509762,12.28242,bus,8,129,57
 mdb-1062,Automobilistico,1232,Altinia San Pietro,45.507832,12.28219,bus,8,129,57
 mdb-1062,Automobilistico,1233,Altinia Favaro Municipio,45.505142,12.28238,bus,5,103,50
-mdb-1062,Automobilistico,12396,Mirano Matteotti,45.494091,12.09296,bus,9,185,0
+mdb-1062,Automobilistico,12396,Mirano Matteotti,45.494091,12.09296,bus,9,185,80
 mdb-1062,Automobilistico,124,Brendole Favignana,45.502377,12.211108,bus,3,20,0
 mdb-1062,Automobilistico,1241,San Dona' Falzarego,45.504585,12.253329,bus,5,94,38
 mdb-1062,Automobilistico,1242,Garibaldi  Carpenedo,45.504478,12.250031,bus,7,128,38
 mdb-1062,Automobilistico,1243,Garibaldi Ognissanti,45.499638,12.246647,bus,7,128,38
 mdb-1062,Automobilistico,1244,Garibaldi Giardini,45.502056,12.248346,bus,7,128,38
-mdb-1062,Automobilistico,1245,Garibaldi Municipio,45.496693,12.244557,bus,16,306,128
+mdb-1062,Automobilistico,1245,Garibaldi Municipio,45.496693,12.244557,bus,16,306,38
 mdb-1062,Automobilistico,1256,Marghera Cimitero,45.47047,12.207802,bus,1,15,4
 mdb-1062,Automobilistico,1257,Pertini Vespucci,45.482254,12.269158,bus,3,62,21
 mdb-1062,Automobilistico,1258,Pertini Gavagnin,45.483166,12.267232,bus,3,71,34
@@ -345,11 +346,11 @@ mdb-1062,Automobilistico,156,Mattuglie Perlan,45.490864,12.212291,bus,7,77,19
 mdb-1062,Automobilistico,157,Mattuglie Perlan,45.490753,12.212457,bus,4,50,18
 mdb-1062,Automobilistico,16,Stra Fossolovara,45.411095,12.005065,bus,1,10,0
 mdb-1062,Automobilistico,160,Pasqualigo Martiri,45.509323,12.262674,bus,2,43,6
-mdb-1062,Automobilistico,162,Stazione MESTRE FS C4,45.482567,12.232998,bus,13,162,142
+mdb-1062,Automobilistico,162,Stazione MESTRE FS C4,45.482567,12.232998,bus,14,162,142
 mdb-1062,Automobilistico,163,Stazione MESTRE FS C5,45.48238,12.233201,bus,4,15,3
 mdb-1062,Automobilistico,164,Stazione MESTRE FS C3,45.482464,12.232773,bus,13,212,163
 mdb-1062,Automobilistico,167,27 Ottobre D4,45.491821,12.246022,bus,19,158,88
-mdb-1062,Automobilistico,168,27 Ottobre D3,45.492367,12.244761,bus,4,67,52
+mdb-1062,Automobilistico,168,27 Ottobre D3,45.492367,12.244761,bus,4,37,52
 mdb-1062,Automobilistico,169,27 Ottobre D2,45.4925,12.244429,bus,8,83,39
 mdb-1062,Automobilistico,17,Castellana Santa Chiara,45.4986,12.231609,bus,9,156,100
 mdb-1062,Automobilistico,171,Forte Marghera Gerlin,45.488384,12.250092,bus,4,110,45
@@ -361,7 +362,7 @@ mdb-1062,Automobilistico,176,Orlanda San Giuliano,45.475437,12.268085,bus,9,247,
 mdb-1062,Automobilistico,177,Orlanda Appia,45.47998,12.271014,bus,6,194,129
 mdb-1062,Automobilistico,178,Orlanda Cavergnago,45.48307,12.27657,bus,7,224,129
 mdb-1062,Automobilistico,179,Orlanda Sabbadino,45.484352,12.282595,bus,7,224,129
-mdb-1062,Automobilistico,18,Carducci Pascoli,45.490864,12.240148,bus,18,273,95
+mdb-1062,Automobilistico,18,Carducci Pascoli,45.490864,12.240148,bus,19,273,95
 mdb-1062,Automobilistico,180,Orlanda Bagaron,45.48534,12.287677,bus,4,115,61
 mdb-1062,Automobilistico,181,Orlanda Tiburtina,45.48661,12.294098,bus,4,115,61
 mdb-1062,Automobilistico,182,Orlanda Casilina,45.488926,12.301503,bus,3,97,80
@@ -371,7 +372,7 @@ mdb-1062,Automobilistico,185,ORLANDA 200,45.497047,12.316431,bus,3,97,80
 mdb-1062,Automobilistico,186,Orlanda Piovega,45.499325,12.320226,bus,3,97,80
 mdb-1062,Automobilistico,187,Gatta Pisacane,45.535358,12.235766,bus,2,9,0
 mdb-1062,Automobilistico,188,Triestina Tessera,45.503719,12.327392,bus,5,123,88
-mdb-1062,Automobilistico,189,Galilei Darsena,45.503227,12.335668,bus,3,118,80
+mdb-1062,Automobilistico,189,Galilei Darsena,45.503227,12.335668,bus,3,118,0
 mdb-1062,Automobilistico,19,Campagna Lupia Raffaello,45.329823,12.126707,bus,1,1,0
 mdb-1062,Automobilistico,190,Calabria campi Sportivi,45.488911,12.21027,bus,6,63,19
 mdb-1062,Automobilistico,191,Calabria campi Sportivi,45.489697,12.210467,bus,4,50,18
@@ -783,7 +784,7 @@ mdb-1062,Automobilistico,2392,Mirano Olmo,45.48138,12.116914,bus,4,31,0
 mdb-1062,Automobilistico,2393,Mirano Olmo,45.481125,12.116839,bus,4,31,0
 mdb-1062,Automobilistico,2394,MiranoTaglio Sinistro,45.477921,12.117217,bus,4,31,0
 mdb-1062,Automobilistico,2395,MiranoTaglio Sinistro,45.477699,12.117149,bus,4,31,0
-mdb-1062,Automobilistico,2396,Mirano Matteotti,45.494091,12.09296,bus,5,93,80
+mdb-1062,Automobilistico,2396,Mirano Matteotti,45.494091,12.09296,bus,4,93,0
 mdb-1062,Automobilistico,2397,Mira Nazionale,45.435921,12.128771,bus,1,5,0
 mdb-1062,Automobilistico,2398,Mira Nazionale,45.435585,12.128607,bus,1,7,0
 mdb-1062,Automobilistico,2399,Porara Gidoni,45.475216,12.108757,bus,1,14,0
@@ -850,7 +851,7 @@ mdb-1062,Automobilistico,2456,San Pietro Gasdotto,45.124439,12.151813,bus,2,8,0
 mdb-1062,Automobilistico,2457,Argine Sinistro Civico 21,45.121727,12.168724,bus,2,9,0
 mdb-1062,Automobilistico,2458,Argine Sinistro Pizzon,45.122562,12.162034,bus,2,9,0
 mdb-1062,Automobilistico,2459,Argine Sinistro Gasdotto,45.124393,12.151775,bus,3,10,0
-mdb-1062,Automobilistico,246,Garibaldi Municipio,45.496735,12.244712,bus,17,297,125
+mdb-1062,Automobilistico,246,Garibaldi Municipio,45.496735,12.244712,bus,17,297,39
 mdb-1062,Automobilistico,2460,Cavarzere Boscochiaro,45.140133,12.114282,bus,1,11,0
 mdb-1062,Automobilistico,2461,Boscochiaro,45.137402,12.116664,bus,2,9,0
 mdb-1062,Automobilistico,2462,Cavarzere Sant' Antonio,45.140511,12.105187,bus,2,9,0
@@ -1028,7 +1029,7 @@ mdb-1062,Automobilistico,2638,Scorze' Romagna,45.565128,12.12007,bus,2,48,21
 mdb-1062,Automobilistico,2639,Scorze' IV Novembre,45.573151,12.104162,bus,5,155,38
 mdb-1062,Automobilistico,264,Bissuola Varrone,45.493076,12.266289,bus,6,103,91
 mdb-1062,Automobilistico,2640,Scorze' Roma,45.57407,12.107295,bus,2,8,0
-mdb-1062,Automobilistico,2641,Scorze' Cercariolo,45.571804,12.110735,bus,4,43,7
+mdb-1062,Automobilistico,2641,Scorze' Cercariolo,45.571804,12.110735,bus,4,43,21
 mdb-1062,Automobilistico,2642,Scorze' Fermi,45.574848,12.105686,bus,4,77,21
 mdb-1062,Automobilistico,2643,Scorze' Milano,45.576488,12.096308,bus,1,2,0
 mdb-1062,Automobilistico,2644,Scorze' Milano,45.576267,12.096992,bus,1,2,0
@@ -1178,8 +1179,8 @@ mdb-1062,Automobilistico,2805,Casale sul Sile Matter,45.59211,12.333171,bus,2,5,
 mdb-1062,Automobilistico,2806,Casale sul Sile Matter,45.592167,12.333714,bus,2,4,0
 mdb-1062,Automobilistico,2807,Casale Bivio Bonisiolo,45.593948,12.327131,bus,2,6,0
 mdb-1062,Automobilistico,2808,Casale sul Sile Bonisiolo,45.594158,12.32711,bus,2,7,0
-mdb-1062,Automobilistico,2809,Scorze' Municipio,45.571796,12.108324,bus,1,34,14
-mdb-1062,Automobilistico,2810,Scorze' Municipio,45.572342,12.108173,bus,1,41,17
+mdb-1062,Automobilistico,2809,Scorze' Municipio,45.571796,12.108324,bus,1,34,0
+mdb-1062,Automobilistico,2810,Scorze' Municipio,45.572342,12.108173,bus,1,41,0
 mdb-1062,Automobilistico,2811,Scorze' Crosarona,45.577927,12.081911,bus,1,2,0
 mdb-1062,Automobilistico,2812,Scorze' Crosarona,45.577854,12.08143,bus,1,2,0
 mdb-1062,Automobilistico,2813,Noale Crosariole,45.566536,12.07306,bus,1,1,0
@@ -1255,7 +1256,7 @@ mdb-1062,Automobilistico,2894,Fosso' Zona Industriale,45.398544,12.051587,bus,4,
 mdb-1062,Automobilistico,2895,Fosso' Zona Industriale,45.398495,12.051827,bus,3,21,0
 mdb-1062,Automobilistico,2896,Fosso' Bosello,45.376575,12.046719,bus,2,20,0
 mdb-1062,Automobilistico,2897,Fosso' Bosello,45.376263,12.0468,bus,2,20,0
-mdb-1062,Automobilistico,29,Miranese Avanti,45.484657,12.194234,bus,2,104,65
+mdb-1062,Automobilistico,29,Miranese Avanti,45.484657,12.194234,bus,3,104,65
 mdb-1062,Automobilistico,290,Vespucci Pigafetta,45.493767,12.252268,bus,1,10,0
 mdb-1062,Automobilistico,2902,Rottanova Civico 18,45.157795,12.003718,bus,2,3,0
 mdb-1062,Automobilistico,2903,Stazione Pegolotte,45.193108,12.041096,bus,2,4,0
@@ -1294,7 +1295,7 @@ mdb-1062,Automobilistico,2934,Pettorazza Provinciale,45.133148,12.029675,bus,1,2
 mdb-1062,Automobilistico,2935,Pettorazza Industriale,45.13483,12.010777,bus,1,2,0
 mdb-1062,Automobilistico,2936,Pettorazza Zona Industria,45.134747,12.010856,bus,1,2,0
 mdb-1062,Automobilistico,2939,Scaltenigo,45.470486,12.080493,bus,1,3,0
-mdb-1062,Automobilistico,294,Crea,45.482483,12.140987,bus,3,9,0
+mdb-1062,Automobilistico,294,Crea,45.482483,12.140987,bus,2,9,0
 mdb-1062,Automobilistico,2940,Corezzola Cantarana,45.20509,12.093128,bus,2,4,0
 mdb-1062,Automobilistico,2941,Correzzola  Cantarana,45.205112,12.092634,bus,2,6,0
 mdb-1062,Automobilistico,2943,Mellaredo Vivaldi,45.459122,11.995971,bus,3,22,0
@@ -1340,7 +1341,7 @@ mdb-1062,Automobilistico,2996,Conche,45.233238,12.165702,bus,1,1,0
 mdb-1062,Automobilistico,2997,Valli Porcellana,45.226421,12.182846,bus,1,1,0
 mdb-1062,Automobilistico,2998,Valli Porcellana,45.226612,12.182616,bus,1,2,0
 mdb-1062,Automobilistico,2999,Chioggia Valli,45.224243,12.194175,bus,1,1,0
-mdb-1062,Automobilistico,30,Miranese Ivancich,45.484837,12.197288,bus,2,104,65
+mdb-1062,Automobilistico,30,Miranese Ivancich,45.484837,12.197288,bus,3,104,65
 mdb-1062,Automobilistico,3000,Chioggia Valli,45.224583,12.193503,bus,1,2,0
 mdb-1062,Automobilistico,3001,Chioggia Campo Marconi,45.215157,12.276977,bus,2,18,0
 mdb-1062,Automobilistico,303,27 Ottobre D5,45.49091,12.24658,bus,2,44,15
@@ -1395,7 +1396,7 @@ mdb-1062,Automobilistico,3081,Romea Ca' Lino,45.158802,12.272258,bus,1,5,0
 mdb-1062,Automobilistico,3082,Romea Ca' Lino,45.158302,12.271959,bus,1,2,0
 mdb-1062,Automobilistico,3083,Romea Civico 456,45.168533,12.274226,bus,1,5,0
 mdb-1062,Automobilistico,3084,Romea Civico 456,45.168495,12.274049,bus,1,2,0
-mdb-1062,Automobilistico,31,Miranese Pergine,45.485012,12.202356,bus,2,104,65
+mdb-1062,Automobilistico,31,Miranese Pergine,45.485012,12.202356,bus,3,104,65
 mdb-1062,Automobilistico,311,Spinea Villaggio Fiori,45.490788,12.152104,bus,4,62,42
 mdb-1062,Automobilistico,3110,Rebosola 21,45.183735,12.252728,bus,1,13,0
 mdb-1062,Automobilistico,3111,Rebosola 21,45.183781,12.254249,bus,1,16,0
@@ -1420,7 +1421,7 @@ mdb-1062,Automobilistico,316,Trieste Robinie,45.477467,12.198835,bus,4,74,61
 mdb-1062,Automobilistico,317,Bottenigo Capolinea,45.460186,12.218846,bus,2,10,4
 mdb-1062,Automobilistico,318,Villabona Bottenigo,45.473972,12.200969,bus,1,30,0
 mdb-1062,Automobilistico,319,Villabona  87,45.473362,12.199183,bus,1,30,0
-mdb-1062,Automobilistico,32,Miranese Piemonte,45.485016,12.208702,bus,3,118,65
+mdb-1062,Automobilistico,32,Miranese Piemonte,45.485016,12.208702,bus,4,118,65
 mdb-1062,Automobilistico,320,Villabona Pioppi,45.474129,12.196567,bus,1,30,0
 mdb-1062,Automobilistico,321,Villabona Morari,45.473526,12.195331,bus,1,30,0
 mdb-1062,Automobilistico,322,Villabona Ontani,45.472633,12.192214,bus,1,30,0
@@ -1461,8 +1462,8 @@ mdb-1062,Automobilistico,3360,Noale Fonda,45.553082,12.068548,bus,1,1,0
 mdb-1062,Automobilistico,3361,Valsugana Bigolo,45.558014,12.062106,bus,1,1,0
 mdb-1062,Automobilistico,3362,Cappelletta Centro,45.571095,12.060745,bus,1,1,0
 mdb-1062,Automobilistico,3363,Moniego Treviso Vecchia,45.562954,12.093463,bus,1,2,0
-mdb-1062,Automobilistico,3364,Scorze' Venezia,45.569996,12.110355,bus,3,37,14
-mdb-1062,Automobilistico,3365,Scorze' Venezia,45.569859,12.111614,bus,3,49,17
+mdb-1062,Automobilistico,3364,Scorze' Venezia,45.569996,12.110355,bus,3,37,0
+mdb-1062,Automobilistico,3365,Scorze' Venezia,45.569859,12.111614,bus,3,49,0
 mdb-1062,Automobilistico,3366,Rio San Martino,45.588634,12.110336,bus,1,2,0
 mdb-1062,Automobilistico,3367,Rio San Martino,45.588188,12.110498,bus,1,2,0
 mdb-1062,Automobilistico,3369,Tabina,45.607674,12.111437,bus,1,2,0
@@ -1651,12 +1652,12 @@ mdb-1062,Automobilistico,373,Martellago Verdi,45.545673,12.162611,bus,5,68,33
 mdb-1062,Automobilistico,374,Martellago Vittoria,45.546909,12.156479,bus,3,56,21
 mdb-1062,Automobilistico,375,Cavalcavia Vempa,45.482033,12.237975,bus,14,342,154
 mdb-1062,Automobilistico,376,Trezzo Terraglio,45.507072,12.239944,bus,2,34,0
-mdb-1062,Automobilistico,38,Carducci Felisati,45.491543,12.237827,bus,13,215,95
+mdb-1062,Automobilistico,38,Carducci Felisati,45.491543,12.237827,bus,14,215,95
 mdb-1062,Automobilistico,380,Liberta' Fincantieri,45.475498,12.251063,bus,21,582,352
 mdb-1062,Automobilistico,381,Liberta' Porto Marghera,45.470928,12.258952,bus,22,640,400
 mdb-1062,Automobilistico,382,Liberta' Righi,45.469776,12.264257,bus,22,640,400
 mdb-1062,Automobilistico,384,Mestre Centro B1,45.493416,12.245515,bus,3,232,143
-mdb-1062,Automobilistico,39,Piave Puccini,45.490917,12.235608,bus,9,140,126
+mdb-1062,Automobilistico,39,Piave Puccini,45.490917,12.235608,bus,10,140,126
 mdb-1062,Automobilistico,392,Liberta' Santa Chiara,45.44054,12.31574,bus,30,852,501
 mdb-1062,Automobilistico,394,Tronchetto Mercato,45.443268,12.307403,bus,1,0,34
 mdb-1062,Automobilistico,396,Tronchetto Tronchetto Fer,45.439072,12.304393,bus,1,0,68
@@ -1664,7 +1665,7 @@ mdb-1062,Automobilistico,397,Bandiera Durando,45.477421,12.232368,bus,7,126,42
 mdb-1062,Automobilistico,398,Monte Cervino San Dona',45.502777,12.274578,bus,1,13,0
 mdb-1062,Automobilistico,399,Bandiera Cantore,45.472996,12.229867,bus,7,126,42
 mdb-1062,Automobilistico,4,Torino Rossetto,45.479889,12.250535,bus,2,56,0
-mdb-1062,Automobilistico,40,Piave Fiume,45.487278,12.234235,bus,9,140,126
+mdb-1062,Automobilistico,40,Piave Fiume,45.487278,12.234235,bus,10,140,126
 mdb-1062,Automobilistico,401,Bandiera Tommaseo,45.468651,12.227349,bus,7,126,42
 mdb-1062,Automobilistico,402,Bandiera Ghega,45.464817,12.2251,bus,7,126,42
 mdb-1062,Automobilistico,404,Bandiera Cruto,45.461636,12.223213,bus,7,126,42
@@ -1676,7 +1677,7 @@ mdb-1062,Automobilistico,414,Padana Avena,45.456619,12.218191,bus,9,143,57
 mdb-1062,Automobilistico,415,Malcontenta Padana,45.450577,12.213798,bus,8,93,17
 mdb-1062,Automobilistico,417,Malcontenta Chimica,45.446304,12.211552,bus,5,74,17
 mdb-1062,Automobilistico,419,Malcontenta Chiesa,45.437733,12.205413,bus,4,69,17
-mdb-1062,Automobilistico,42,Piave Podgora,45.485153,12.233406,bus,9,140,126
+mdb-1062,Automobilistico,42,Piave Podgora,45.485153,12.233406,bus,10,140,126
 mdb-1062,Automobilistico,420,Capolinea Fusina,45.419327,12.256451,bus,1,17,0
 mdb-1062,Automobilistico,421,Moranzani Elettronica,45.425243,12.24684,bus,1,8,0
 mdb-1062,Automobilistico,422,Moranzani Conca,45.427937,12.240222,bus,1,8,0
@@ -2015,8 +2016,8 @@ mdb-1062,Automobilistico,6025,Ca' Rossa Bissuola,45.495972,12.248267,bus|tram,6,
 mdb-1062,Automobilistico,6026,Ca' Rossa Bissuola,45.495964,12.248408,bus|tram,7,133,83
 mdb-1062,Automobilistico,6027,MESTRE CENTRO A1,45.49316,12.245396,tram,1,111,73
 mdb-1062,Automobilistico,6028,Lavelli Paolucci,45.478947,12.225672,bus|tram,10,262,187
-mdb-1062,Automobilistico,6029,Olivi,45.491592,12.241667,bus|tram,16,162,61
-mdb-1062,Automobilistico,6030,Olivi,45.491711,12.24186,bus|tram,13,144,51
+mdb-1062,Automobilistico,6029,Olivi,45.491592,12.241667,bus|tram,17,162,61
+mdb-1062,Automobilistico,6030,Olivi,45.491711,12.24186,bus|tram,14,144,51
 mdb-1062,Automobilistico,6031,Cappuccina VEZ M9,45.49033,12.240511,tram,1,68,47
 mdb-1062,Automobilistico,6032,Cappuccina VEZ M9,45.49036,12.24067,tram,1,68,47
 mdb-1062,Automobilistico,6033,Cappuccina Bembo,45.486599,12.238063,bus|tram,12,268,138
@@ -2066,10 +2067,10 @@ mdb-1062,Automobilistico,609,San Liberale Morante,45.550537,12.333158,bus,3,40,1
 mdb-1062,Automobilistico,61,Ca' Lin Gatta,45.537193,12.191074,bus,2,12,0
 mdb-1062,Automobilistico,611,Giovannacci Ulloa,45.479015,12.229121,bus,10,229,140
 mdb-1062,Automobilistico,612,Stazione MESTRE FS C1,45.481918,12.234921,bus,5,72,54
-mdb-1062,Automobilistico,613,Favretti MESTRE FS C2,45.48177,12.234852,bus,4,117,30
+mdb-1062,Automobilistico,613,Favretti MESTRE FS C2,45.48177,12.234852,bus,6,117,30
 mdb-1062,Automobilistico,614,27 Ottobre D6,45.49062,12.246958,bus,4,97,45
-mdb-1062,Automobilistico,615,Carducci Pascoli,45.491085,12.239764,bus,21,278,87
-mdb-1062,Automobilistico,616,MESTRE CENTRO B3,45.493397,12.246051,bus,2,128,101
+mdb-1062,Automobilistico,615,Carducci Pascoli,45.491085,12.239764,bus,22,278,87
+mdb-1062,Automobilistico,616,MESTRE CENTRO B3,45.493397,12.246051,bus,2,128,113
 mdb-1062,Automobilistico,617,Bottenigo Bottenigo,45.460548,12.219075,bus,3,30,2
 mdb-1062,Automobilistico,62,Maerne Mulino,45.530251,12.152858,bus,5,74,19
 mdb-1062,Automobilistico,620,Marghera Arduino,45.459183,12.212059,bus,2,60,2
@@ -2089,7 +2090,7 @@ mdb-1062,Automobilistico,64,GATTA IMMACOLATA,45.535576,12.204817,bus,2,12,0
 mdb-1062,Automobilistico,640,Marsala Centro Don Vecchi,45.520893,12.229886,bus,2,58,35
 mdb-1062,Automobilistico,641,Spinea San Remo,45.495647,12.156115,bus,1,61,39
 mdb-1062,Automobilistico,642,Murano Distretto Sanitari,45.491623,12.155826,bus,2,26,4
-mdb-1062,Automobilistico,646,MESTRE CENTRO B7,45.493145,12.245958,bus,15,140,86
+mdb-1062,Automobilistico,646,MESTRE CENTRO B7,45.493145,12.245958,bus,15,140,74
 mdb-1062,Automobilistico,649,Dolo Ca' Tron,45.42709,12.086675,bus,8,106,42
 mdb-1062,Automobilistico,65,Gatta Santa Lucia,45.534821,12.207663,bus,2,12,0
 mdb-1062,Automobilistico,6501,Torino,45.477364,12.254822,bus,1,24,0
@@ -2141,7 +2142,7 @@ mdb-1062,Automobilistico,708,Vallon De Nicola,45.510742,12.255416,bus,1,4,0
 mdb-1062,Automobilistico,709,Ca' Solaro Ca' Rezzonico,45.512531,12.278343,bus,1,4,0
 mdb-1062,Automobilistico,71,Gatta Terraglio,45.535629,12.238614,bus,1,3,0
 mdb-1062,Automobilistico,710,Ca' Solaro Ca' Rezzonico,45.512375,12.279002,bus,1,4,0
-mdb-1062,Automobilistico,711,Scorze' Cercariolo,45.570953,12.11118,bus,4,27,0
+mdb-1062,Automobilistico,711,Scorze' Cercariolo,45.570953,12.11118,bus,4,27,17
 mdb-1062,Automobilistico,712,Ca' Noghera Casino',45.520409,12.357707,bus,2,27,8
 mdb-1062,Automobilistico,715,Casino',45.520851,12.35815,bus,2,26,8
 mdb-1062,Automobilistico,72,Terraglio Gatta,45.534946,12.239348,bus,5,61,32
@@ -2178,6 +2179,7 @@ mdb-1062,Automobilistico,8,Ca' Marcello Rossetto,45.478947,12.246139,bus,2,56,0
 mdb-1062,Automobilistico,80,Terraglio Teano,45.501686,12.237666,bus,5,83,66
 mdb-1062,Automobilistico,8002,Ronzinella Fermata Di Ser,45.554501,12.247909,bus,2,16,0
 mdb-1062,Automobilistico,8003,Ronzinella Fermata Di Ser,45.554344,12.248064,bus,2,15,0
+mdb-1062,Automobilistico,8036,Lazzari MESTRE CENTRO A3,45.493122,12.244782,tram,1,0,0
 mdb-1062,Automobilistico,804,Grignella Passetto,45.098404,12.058095,bus,3,4,0
 mdb-1062,Automobilistico,8040,D'Annunzio Deposito,45.416958,12.378319,bus,1,34,34
 mdb-1062,Automobilistico,8041,D'Annunzio Deposito,45.416862,12.378528,bus,1,20,20
@@ -2187,7 +2189,7 @@ mdb-1062,Automobilistico,813,Spinea Pascoli,45.493168,12.170342,bus,1,1,0
 mdb-1062,Automobilistico,814,Spinea Pascoli,45.49313,12.170417,bus,1,1,0
 mdb-1062,Automobilistico,82,Belfredo Terraglio,45.497818,12.238463,bus,19,336,163
 mdb-1062,Automobilistico,83,Martellago Delle Motte,45.54179,12.154077,bus,5,30,1
-mdb-1062,Automobilistico,84,San Rocco Bruno,45.495411,12.242478,bus,11,0,0
+mdb-1062,Automobilistico,84,San Rocco Bruno,45.495411,12.242478,bus,11,0,90
 mdb-1062,Automobilistico,86,Mattuglie Dignano,45.490616,12.215822,bus,7,69,19
 mdb-1062,Automobilistico,87,Martellago Pree,45.538158,12.175729,bus,4,60,33
 mdb-1062,Automobilistico,88,Trivignano Park P14,45.534748,12.180218,bus,4,60,33
