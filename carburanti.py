@@ -64,8 +64,42 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z]", "", s.split("/")[0])
 
 
+COPIA_COMUNI = OUT / "elenco_comuni_istat.csv"
+
+
+def codici_da_impianti() -> dict[tuple[str, str], str]:
+    """Ripiego: i codici già assegnati agli impianti nell'ultima esecuzione riuscita."""
+    out = {}
+    p = OUT / "impianti.csv"
+    if p.exists():
+        with open(p, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("codice_istat"):
+                    out[(norm(r["comune"]), r["provincia"].strip())] = r["codice_istat"]
+    return out
+
+
 def codici_istat() -> dict[tuple[str, str], str]:
-    t = requests.get(COMUNI, headers=H, timeout=120).content.decode("cp1252", errors="replace")
+    # Il sito Istat a volte non risponde: si riprova, poi si usa la copia salvata
+    # dell'elenco (aggiornata a ogni download riuscito), poi i codici già negli impianti.
+    t = None
+    for i in range(3):
+        try:
+            r = requests.get(COMUNI, headers=H, timeout=60)
+            if r.status_code == 200 and len(r.content) > 100000:
+                t = r.content.decode("cp1252", errors="replace")
+                COPIA_COMUNI.write_text(t, encoding="utf-8")
+                break
+            print(f"  Istat HTTP {r.status_code}")
+        except requests.RequestException as e:
+            print(f"  Istat: {e}")
+        time.sleep(20 * (i + 1))
+    if t is None and COPIA_COMUNI.exists():
+        print("  Istat non raggiungibile: uso la copia salvata dell'elenco comuni")
+        t = COPIA_COMUNI.read_text(encoding="utf-8")
+    if t is None:
+        print("  Istat non raggiungibile e nessuna copia: uso i codici già presenti in impianti.csv")
+        return codici_da_impianti()
     rd = csv.reader(io.StringIO(t), delimiter=";")
     h = next(rd)
     i_c = next(i for i, c in enumerate(h) if c.startswith("Codice Comune formato alfanumerico"))
