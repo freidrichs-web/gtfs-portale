@@ -155,7 +155,9 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10432,SS 125 KM 61.400 A
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10436,ISILI FRONTE CASERMA C.C.,39.745377,9.107089,bus,1,1,1
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10438,MURAVERA CONSORZIO AGRARIO,39.423814,9.565226,bus,5,28,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_1044,CANT. FLUMINI,39.218936,9.287542,bus,2,6,2
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10441,VILLAPUTZU VIA NAZIONALE 210,39.437021,9.581039,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10443,VILLAPUTZU SCUOLE,39.435352,9.583383,bus,5,31,3
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10444,VILLAPUTZU VIA NAZIONALE 197,39.43728,9.580894,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10445,VILLAPUTZU VIA NAZIONALE 77,39.439131,9.576563,bus,5,31,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10446,VILLAPUTZU FRONTE SCUOLE,39.435342,9.583299,bus,5,31,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_10447,VILLAPUTZU VIA L.DA VINCI-MUNICIPIO,39.438378,9.574883,bus,5,31,3
@@ -298,6 +300,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_1105,GUAMAGGIORE VIA CEN
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_1106,ORTACESUS VIA DIAZ,39.539436,9.086071,bus,2,12,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_11066,PIRRI VIA VESALIO SCUOLE,39.241504,9.136178,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_11067,PIRRI VIA VESALIO 8,39.23951,9.132206,bus,1,0,0
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_11068,SS 195 BIVIO IS MOLAS,38.996753,8.994944,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_11069,SS 195 EX DCK-ORTI DI NORA,38.977312,8.977257,bus,2,20,10
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_1107,GUASILA VIA ROMA 50,39.559851,9.044979,bus,3,24,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_11071,SANTA MARGHERITA  BIVIO AGRIT. LA BIADA,38.962888,8.962129,bus,2,20,10
@@ -1078,6 +1081,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22112,SP 90 CAMPING INTE
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22113,SASSARI VIA C. FELICE 22-G.B.C.,40.716313,8.577028,bus,1,4,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22114,SASSARI VIA CORADDUZZA 17,40.716496,8.577855,bus,1,4,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22115,SASSARI VIA PIRANDELLO 1,40.744572,8.559899,bus,6,46,19
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22116,CANT. ABEALZU,40.7322,8.63087,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22117,ARDARA FERMATA FRESI,40.624803,8.811734,bus,1,2,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22118,ARDARA VIA VITTORIO EMANUELE 43,40.622366,8.809235,bus,1,1,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22121,OZIERI PRETURA,40.593299,9.000946,bus,3,20,6
@@ -1125,6 +1129,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22172,SENNORI VIA ROSSEL
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22173,SENNORI VIA 28 APRILE 1,40.783396,8.587239,bus,2,3,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22174,SENNORI VIA ROSSELLI-CHIESA S.BIAGIO,40.783094,8.592548,bus,2,3,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22177,COSSOINE VIA VITTORIO EMANUELE 131,40.4328,8.716632,bus,3,14,2
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22178,BIVIO MOLAFA`-TISSI,40.684727,8.534459,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22179,TISSI VIA ITALIA 2,40.680896,8.561324,bus,1,8,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22180,SP 3 BADDEDALE KM 6.100,40.678497,8.577645,bus,3,18,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22181,OSSI VIA EUROPA 8 - EDICOLA,40.675799,8.588951,bus,1,3,0
@@ -1135,6 +1140,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22185,OSSI SCUOLE ELEMEN
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22186,CARGEGHE COMUNE,40.667641,8.61607,bus,1,8,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22187,FLORINAS VIA SASSARI,40.6493,8.662588,bus,1,15,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22188,FLORINAS PIAZZA DEL POPOLO,40.649996,8.666345,bus,1,15,6
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22189,BIVIO LA RIMESSA,40.649696,8.688193,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22190,PLOAGHE VIA FAIS 3,40.663934,8.740736,bus,2,19,10
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22191,PLOAGHE VIA PALAS DE MONTE 3,40.666801,8.741873,bus,2,19,10
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22192,CHIARAMONTI CASERMA CARABINIERI,40.748001,8.826502,bus,2,12,4
@@ -1264,6 +1270,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22352,SP 2 IS PIREDDAS,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22353,CARBONIA VIA G.M. ANGIOY 51,39.155681,8.529087,bus,2,21,9
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22354,PORTOSCUSO VIA GIULIO CESARE,39.203183,8.385167,bus,9,50,21
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22355,SANT'ANTIOCO VIA NAZIONALE 203-C,39.058333,8.462333,bus,10,39,22
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22356,SS 126 SANTA CATERINA,39.091,8.493467,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22359,FUNTANONA IS PEIS,39.121667,8.515217,bus,14,68,30
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22360,SP 78 TANA MARGIANIS,39.160067,8.632517,bus,6,21,9
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22361,IGLESIAS VIA S.SALVATORE 44,39.308567,8.54485,bus,11,35,8
@@ -1343,6 +1350,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22437,SP 2 MONTE GIOIOSU
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22438,SP 73 TRA VIA PORTOPINO 7 E IS CINUS,38.998283,8.640333,bus,4,4,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22439,SP 73 IS CINUS,38.989517,8.629667,bus,4,4,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22441,SP 75 TRA BIVIO BRUNCU TEULA E SP2,39.168133,8.454967,bus,2,5,0
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22442,SP 78 EX CANTONIERA ANAS,39.1656,8.598583,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22443,SP 78 GARAMATTA,39.170333,8.580533,bus,2,21,9
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22444,SP 78 MEDAU SU CONTI,39.16075,8.568267,bus,2,21,9
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_22445,SP 81 BIVIO SERUCI 6,39.237206,8.429365,bus,5,16,10
@@ -1663,6 +1671,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4043,SIRIS VIA NUOVA 13,
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4044,SIRIS VIA NUOVA 22,39.71261,8.772749,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4047,TRESNURAGHES STAZIONE ARST,40.256649,8.523577,bus,4,17,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4048,BOSA STAZIONE,40.293079,8.501308,bus,5,35,14
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4049,SS 129BIS CANTONIERA BARA-CRASTU LADU,40.284232,8.747456,bus,2,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4050,SAN NICOLO` D`ARCIDANO,39.683251,8.646976,bus,2,28,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4051,TERRALBA VIA PORCELLA-PIAZZA LIBERTA',39.721694,8.637236,bus,4,32,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4052,MARRUBIU VIA NAPOLI 108,39.74932,8.63757,bus,2,25,0
@@ -1964,19 +1973,23 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_42233,SCANO MONTIFERRO C
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4252,ORISTANO VIALE DIAZ-SCUOLE,39.90068,8.586577,bus,16,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_42643,PORTO ALABE CABINA ENEL,40.2492,8.477903,bus,2,2,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_43003,FUNTANA MAORE,39.851769,9.069905,bus,1,5,2
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4301,BIVIO SS129 BIS,40.282294,8.513727,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4302,BOSA ABBA DRUCCHE,40.318397,8.465448,bus,1,8,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4303,BOSA ABBA MALA,40.274846,8.503771,bus,2,7,2
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4307,CANT. ABBAZZU,40.288849,8.605116,bus,2,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4308,CAPO MARRARGIU,40.328818,8.436466,bus,1,8,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4309,CUBEDDU,39.848928,9.086466,bus,1,5,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4312,LACONI STAZIONE,39.860354,9.055931,bus,2,7,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4314,MODOLO VIALE SARDEGNA,40.274647,8.529602,bus,2,7,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4319,SANTA MARIA DEL MARE,40.260676,8.481684,bus,2,2,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4320,SA LUMENERA,40.268301,8.486424,bus,2,2,0
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4322,LOC. S`ENA,40.262768,8.532778,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4324,SU CAULE,40.394228,8.40492,bus,1,8,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4325,TURAS,40.272797,8.484485,bus,3,9,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_4329,SUNI VIA SINDIA 17,40.281216,8.550296,bus,7,45,10
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_43403,MAGOMADAS VIA VITTORIO EMANUELE 21,40.262202,8.526431,bus,4,12,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_43404,MAGOMADAS LOC. SU MERIAGRU-ESSO,40.260217,8.525728,bus,4,12,2
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_43624,BIVIO STAZIONE MODOLO,40.273134,8.512158,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_43625,MODOLO FONTE VILLA MALVAROSA,40.270883,8.5279,bus,2,7,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_43628,MODOLO SU CARMINE SP 35,40.273547,8.525047,bus,2,7,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_43782,MONTRESTA VIA ROMA 41,40.372554,8.496353,bus,2,3,0
@@ -2268,6 +2281,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5097,BUDONI BERRUILES PR
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5098,TANAUNELLA,40.684251,9.72547,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5100,TANAUNELLA VIA AGAMENNONE 17,40.689865,9.72209,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5101,SINISCOLA S.LUCIA CARABINIERI,40.580744,9.7766,bus,4,4,2
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5102,SINISCOLA CANT. C.COMINO SS125 KM 246.3 NORD,40.533686,9.79046,bus,2,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5103,SINISCOLA BERCHIDA SS125 KM 243 DIREZ NORD,40.506999,9.788329,bus,3,5,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5104,OROSEI SOS ALINOS VIA TIRRENO FR 15,40.438877,9.765508,bus,4,6,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51048,BORORE VIA ROMA 141,40.213768,8.798669,bus,1,6,0
@@ -2401,11 +2415,13 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51932,SINISCOLA VIA ISAL
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51933,SINISCOLA COMUNITA' MONTANA,40.570716,9.68404,bus,2,17,7
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51934,SINISCOLA VIA SARDEGNA CAMPO SPORTIVO,40.570203,9.699147,bus,4,3,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51935,SINISCOLA VIA ISALLE 6,40.571822,9.6886,bus,2,9,5
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51936,SINISCOLA SA PETRA RUJA SS125 KM 254 DIREZ SUD,40.582025,9.761348,bus,2,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51937,LA CALETTA VIA MARE 1,40.607283,9.749318,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51938,SINISCOLA VIA GRAMSCI 50,40.574849,9.692583,bus,3,12,8
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51939,SINISCOLA VIA SARDEGNA 2 FR.C. SPORTIVO,40.570006,9.699433,bus,4,3,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5194,BIVIO ULASSAI,39.80313,9.510402,bus,3,22,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51940,SINISCOLA VIA SARDEGNA 34 DIREZ SUD,40.570029,9.704914,bus,2,2,2
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51941,SINISCOLA SA PETRA RUJA SS125 KM 254 DIREZ NORD,40.58196,9.761695,bus,2,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51942,SINISCOLA BV S'ENA SACCHITTA SS125 KM 249.2 SUD,40.557014,9.788703,bus,3,5,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51943,SINISCOLA C.COMINO ROSSO SS125 KM 247.8 SUD,40.546298,9.7839,bus,3,5,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_51944,SINISCOLA SS 125 INCR SP 72 DIREZ SUD,40.54062,9.785729,bus,2,2,2
@@ -2454,6 +2470,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_52066,OROSEI VIA SAN FRA
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_52068,SINISCOLA SS 125 INCR SP 72 DIREZ NORD,40.540048,9.786237,bus,1,3,1
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_52069,SINISCOLA C.COMINO ROSSO SS125 KM 247.8  NORD,40.545966,9.783802,bus,3,5,3
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_5207,MACOMER AUTOSTAZIONE,40.268299,8.772879,bus,12,169,23
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_52070,SINISCOLA BV S'ENA SACCHITTA SS125 KM 249.2 NORD,40.557182,9.788989,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_52071,DORGALI VIA GALILEI 35  MARKET,40.291073,9.586315,bus,3,18,9
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_52073,DORGALI VIA LAMARMORA FR.32,40.294943,9.585671,bus,3,18,9
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_52074,DORGALI CIRCONVALLAZIONE,40.295278,9.590317,bus,3,9,5
@@ -2757,6 +2774,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_6180,SULDARNA,41.011381,
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61800,SS 125 SURRAU,41.134989,9.368186,bus,1,24,15
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61802,SS 133 BIVIO PORTO POLLO,41.170491,9.335185,bus,2,17,11
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61807,SS 133 BIS PONTE NUOVO,41.181953,9.271715,bus,1,12,10
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61808,BIVIO VALLE DELL`ERICA,41.216183,9.243765,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_6181,TANCA MANNA RESIDENCE,41.131996,9.433578,bus,1,6,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61811,SP 73 LE SERRE,40.986867,9.500327,bus,2,15,10
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61812,SP 73 MARICOSU,40.992091,9.50045,bus,2,15,10
@@ -2850,6 +2868,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61952,TEMPIO PAUSANIA PI
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61955,CALANGIANUS VIA OLBIA 20,40.919377,9.19645,bus,1,12,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61956,CALANGIANUS BIVIO SCUOLA I.P.I.A.,40.923655,9.187108,bus,2,17,2
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61957,CALANGIANUS VIA OLBIA-VIA DELEDDA,40.913842,9.198536,bus,1,12,6
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61958,SS 127 LA TREDICI CANTONIERA FDS,40.895471,9.234119,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61960,SS 127 LU MIRIACHEDDU,40.881688,9.2554,bus,1,12,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61963,SS 127 BADDARANA KM 18.300,40.886364,9.332798,bus,1,12,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_61965,TELTI VIA MANZONI 196,40.871569,9.357752,bus,1,14,6
@@ -2948,6 +2967,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7133,PORTO TORRES Z.I. F
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7136,PORTO TORRES CASE POPOLARI-GRANAI,40.829961,8.404766,bus,6,65,30
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7139,LI LIONI,40.808168,8.440564,bus,4,61,30
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7140,MONTE D`ACCODDI,40.793365,8.458942,bus,4,28,14
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7141,BIVIO PLATAMONA,40.785252,8.469462,bus,2,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7142,OTTAVA,40.780578,8.475495,bus,4,61,30
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7143,SAN GIOVANNI SS 131,40.758752,8.504396,bus,4,61,30
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7144,LI PUNTI,40.750957,8.518823,bus,4,61,30
@@ -3002,6 +3022,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7226,CANAGLIA BAR MULAS,
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7227,CANAGLIA CANTONIERA MONTI FERRU,40.789397,8.231204,bus,1,2,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7240,LA CORTE,40.734942,8.281607,bus,1,10,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7242,CAMPANEDDA,40.761013,8.345433,bus,2,13,1
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7243,BIVIO CAMPANEDDA SP 42,40.761478,8.344765,bus,2,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7244,MACCIADOSA,40.731106,8.403824,bus,1,10,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7245,SACCHEDDU,40.726187,8.412583,bus,1,10,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7246,SP 18 ZUNCHINI,40.728275,8.433785,bus,1,10,0
@@ -3011,6 +3032,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7249,BANCALI SP 18 - POS
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7250,TIGNONE,40.736473,8.487863,bus,1,10,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7252,USINI VIA G.MARCONI 64,40.661198,8.541602,bus,3,28,15
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7253,USINI VIA SAN GIORGIO 1 - SCUOLE,40.665421,8.535264,bus,2,31,18
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7258,BIVIO MUROS,40.692596,8.585119,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7260,ALGHERO LIDO,40.580145,8.312149,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7261,STINTINO SPIAGGIA LA PELOSA,40.959404,8.213003,bus,1,10,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7262,BOTTIDDA,40.391552,9.008731,bus,5,24,0
@@ -3044,6 +3066,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7307,ALGHERO VIA SANT'AG
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7308,ALGHERO VIA DE GASPERI EDICOLA,40.553895,8.326643,bus,2,30,25
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7309,ALGHERO VIA SANT'AGOSTINO 27,40.557815,8.320534,bus,2,34,29
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7312,SASSARI EX SANATORIO,40.714102,8.582984,bus,4,43,16
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7314,BIVIO SS127 BIS-SP12,40.620817,8.442248,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7319,URI PIAZZA DELLA LIBERTA',40.635101,8.490306,bus,1,21,9
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7320,SENNORI VIA SANTA VITTORIA 4,40.791699,8.598051,bus,1,7,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7322,SASSARI VIA DEGLI ASTRONAUTI,40.726544,8.576158,bus,2,8,6
@@ -3090,11 +3113,14 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7514,PONTE SAN GIOVANNI,
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7515,SS 127 KM 6.400 TABACCHINO,40.91486,9.427501,bus,1,14,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7517,PORTO SAN PAOLO VIALE DON STURZO FR.30,40.874838,9.629638,bus,3,9,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7518,MONTI PITROSU VIA NAZIONALE CANTONIERA,40.841074,9.653332,bus,3,9,6
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7519,CANT. PUTZOLU,40.909902,9.405977,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7520,SS 127 MACCHIA MANNA,40.899078,9.386654,bus,1,14,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7521,TELTI,40.875903,9.351651,bus,1,14,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7522,CANT. TARONI,40.894911,9.297096,bus,1,12,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7523,SS 127 LA SCALA,40.892889,9.265569,bus,1,12,6
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7524,CANT. LARAI,40.889941,9.246327,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7525,CALANGIANUS MUNICIPIO,40.922503,9.191752,bus,2,12,1
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7527,SP 9 TRAVERSA NUCHIS,40.912016,9.162099,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7528,NUCHIS,40.917462,9.151876,bus,2,18,7
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7529,SP 9 PARAPINTA,40.906753,9.128556,bus,2,24,7
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7530,SANTA TERESA GALLURA PIAZZA CHIESA,41.24223,9.189242,bus,1,0,0
@@ -3143,8 +3169,10 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7630,PORTO TORRES VIA MA
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7650,OSSI LITTERAI,40.676302,8.601182,bus,1,8,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7651,CODRONGIANOS VIA XXIV MAGGIO 31,40.657698,8.679024,bus,4,21,8
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7652,CODRONGIANOS VIA CAGLIARI 4 CARABINIERI,40.654703,8.68093,bus,4,21,8
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7654,PLOAGHE CENTRALE ELETTRICA,40.655102,8.712665,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7713,BIVIO BONASSAI,40.671715,8.346118,bus,3,11,4
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7714,CAMPU D`ULIMU,40.81578,8.942705,bus,1,4,0
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7719,SP 44 BIVIO SA SEGADA,40.623683,8.296833,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7721,ANGHELU RUIU,40.633579,8.326719,bus,2,8,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7722,VALVERDE BIVIO,40.538318,8.356332,bus,1,5,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_7725,CAPO CACCIA,40.563424,8.163428,bus,1,2,0
@@ -3442,6 +3470,7 @@ mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_8352,PORTOVESME IST.VENE
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_8353,FLUMINIMAGGIORE CAMPO SPORTIVO,39.440775,8.496562,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_8354,IGLESIAS PIAZZA GIOVANNI XXIII,39.302072,8.547893,bus,4,17,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_8357,SANT'ANTIOCO LUNGOMARE COLOMBO,39.067567,8.45875,bus,6,0,0
+mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_8359,SANT'ANTIOCO VIA TUVERI 7,39.067583,8.447,bus,1,0,0
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_8361,IGLESIAS MONTE FIGUS,39.302083,8.57115,bus,8,44,8
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_8434,IGLESIAS CASA DEL MOBILE,39.302126,8.551477,bus,4,17,6
 mdb-895,ARST SpA - Trasporti Regionali Della Sardegna,B_8436,BARBUSI TANAS SP2,39.192967,8.504317,bus,2,0,1

@@ -10,7 +10,7 @@ tld-958,Azienda Mobilità e Trasporti,0009,FRANCIA 1/MATITONE,44.410469,8.905462
 tld-958,Azienda Mobilità e Trasporti,0010,FRANCIA 2/STAZIONE FS,44.409126,8.900817,bus,10,296,209
 tld-958,Azienda Mobilità e Trasporti,0011,BURANELLO 1/BARABINO,44.409058,8.896314,bus,10,296,209
 tld-958,Azienda Mobilità e Trasporti,0012,BURANELLO 2/GIOVANETTI,44.410545,8.891861,bus,10,296,209
-tld-958,Azienda Mobilità e Trasporti,0013,AVIO 1/MOLTENI,44.411911,8.887004,bus,3,112,73
+tld-958,Azienda Mobilità e Trasporti,0013,AVIO 1/MOLTENI,44.411911,8.887004,bus,4,112,73
 tld-958,Azienda Mobilità e Trasporti,0014,PACINOTTI/FIUMARA,44.41428,8.88367,bus,5,212,119
 tld-958,Azienda Mobilità e Trasporti,0015,PIERAGOSTINI/FIUMARA,44.414883,8.881797,bus,7,253,122
 tld-958,Azienda Mobilità e Trasporti,0016,CORNIGLIANO 1/GIARDINI MELIS,44.416119,8.873957,bus,4,148,68
@@ -139,9 +139,9 @@ tld-958,Azienda Mobilità e Trasporti,0144,RIVAROLO 4/TEGLIA,44.448002,8.894126,
 tld-958,Azienda Mobilità e Trasporti,0145,RIVARA/MONTE SEI BUSI,44.450237,8.894227,bus,5,108,93
 tld-958,Azienda Mobilità e Trasporti,0146,TEGLIA 1/MARITANO,44.452477,8.894994,bus,5,108,93
 tld-958,Azienda Mobilità e Trasporti,0147,RETA 1/GIRO DEL VENTO,44.454838,8.898416,bus,6,180,132
-tld-958,Azienda Mobilità e Trasporti,0148,RETA 2/VIGILI DEL FUOCO,44.45686,8.900262,bus,4,107,92
-tld-958,Azienda Mobilità e Trasporti,0149,RISSOTTO/BOLZANETO FS,44.458794,8.901352,bus,4,107,92
-tld-958,Azienda Mobilità e Trasporti,0150,COLANO/OSPEDALE PASTORINO,44.463352,8.902409,bus,6,107,101
+tld-958,Azienda Mobilità e Trasporti,0148,RETA 2/VIGILI DEL FUOCO,44.45686,8.900262,bus,6,107,92
+tld-958,Azienda Mobilità e Trasporti,0149,RISSOTTO/BOLZANETO FS,44.458794,8.901352,bus,6,107,92
+tld-958,Azienda Mobilità e Trasporti,0150,COLANO/OSPEDALE PASTORINO,44.463352,8.902409,bus,8,107,101
 tld-958,Azienda Mobilità e Trasporti,0152,FERRIERE BRUZZO/MERCATO,44.467094,8.906243,bus,6,107,101
 tld-958,Azienda Mobilità e Trasporti,0153,BRIGNOLE FS/CAPOLINEA,44.405876,8.946848,bus,6,204,171
 tld-958,Azienda Mobilità e Trasporti,0154,MORASSO/CAPOLINEA,44.470024,8.904849,bus,1,0,0
@@ -445,7 +445,7 @@ tld-958,Azienda Mobilità e Trasporti,0464,TORINO 3/RUSPOLI,44.398331,8.9489,bus
 tld-958,Azienda Mobilità e Trasporti,0465,RIMASSA/MORIN,44.396885,8.948444,bus,2,175,109
 tld-958,Azienda Mobilità e Trasporti,0466,TORINO 1/RUSPOLI,44.398445,8.94908,bus,2,95,62
 tld-958,Azienda Mobilità e Trasporti,0467,TORINO 2/BARABINO,44.400181,8.949903,bus,2,95,62
-tld-958,Azienda Mobilità e Trasporti,0469,MONTANO/SAMPIERDARENA FS,44.41275,8.888113,bus,4,6,6
+tld-958,Azienda Mobilità e Trasporti,0469,MONTANO/SAMPIERDARENA FS,44.41275,8.888113,bus,5,6,6
 tld-958,Azienda Mobilità e Trasporti,0471,TRAVI 2/MENOTTI,44.423912,8.849148,bus,6,224,149
 tld-958,Azienda Mobilità e Trasporti,0472,BORZOLI 1/SAN NICOLA,44.423645,8.854797,bus,4,112,80
 tld-958,Azienda Mobilità e Trasporti,0473,SPARTA/,44.425125,8.857036,bus,1,30,18
@@ -768,7 +768,7 @@ tld-958,Azienda Mobilità e Trasporti,0808,ADAMOLI 2/CAVA,44.448864,8.972914,bus
 tld-958,Azienda Mobilità e Trasporti,0809,ADAMOLI 3/PONTE GALLO,44.446823,8.970344,bus,2,65,27
 tld-958,Azienda Mobilità e Trasporti,0810,ADAMOLI 5/SPALATO,44.442787,8.96559,bus,1,50,27
 tld-958,Azienda Mobilità e Trasporti,0811,DALMAZIA 1/PONTE FERITORE,44.441036,8.964481,bus,3,86,42
-tld-958,Azienda Mobilità e Trasporti,0812,LORIA 7/MAGRETTI,44.421303,8.959278,bus,2,73,39
+tld-958,Azienda Mobilità e Trasporti,0812,LORIA 10/MAGRETTI,44.421303,8.959278,bus,2,73,39
 tld-958,Azienda Mobilità e Trasporti,0813,DALMAZIA 3/PONTE CARREGA,44.43539,8.962752,bus,4,116,60
 tld-958,Azienda Mobilità e Trasporti,0814,DALMAZIA 4/ADRIATICO,44.43306,8.961086,bus,4,116,60
 tld-958,Azienda Mobilità e Trasporti,0815,DALMAZIA 5/PONTE BEZZECCA,44.431313,8.959106,bus,4,116,60
@@ -779,7 +779,7 @@ tld-958,Azienda Mobilità e Trasporti,0819,DE STEFANIS 1/PARENZO,44.421478,8.948
 tld-958,Azienda Mobilità e Trasporti,0820,DE STEFANIS 2/MONTEBRUNO,44.420124,8.949827,bus,6,60,34
 tld-958,Azienda Mobilità e Trasporti,0821,DE STEFANIS 4/STADIO,44.417915,8.952645,bus,6,60,34
 tld-958,Azienda Mobilità e Trasporti,0822,SARDEGNA 4/PIAZZA GIUSTI,44.406086,8.952405,bus,2,66,3
-tld-958,Azienda Mobilità e Trasporti,0823,TORINO 1/BUENOS AIRES,44.40316,8.951193,bus,3,4,4
+tld-958,Azienda Mobilità e Trasporti,0823,LORIA 9/MODIGLIANI,44.421806,8.960712,bus,5,77,43
 tld-958,Azienda Mobilità e Trasporti,0824,RESASCO/CAPOLINEA,44.428703,8.953224,bus,4,7,1
 tld-958,Azienda Mobilità e Trasporti,0825,BASSANO/SAPORITI,44.423176,8.926379,bus,3,92,42
 tld-958,Azienda Mobilità e Trasporti,0826,MONTEGRAPPA 1/MONTESANO,44.40831,8.948201,bus,2,57,44
@@ -2139,6 +2139,7 @@ tld-958,Azienda Mobilità e Trasporti,2013,MOREGO 3/BORNETO,44.471897,8.904993,b
 tld-958,Azienda Mobilità e Trasporti,2014,MOREGO 5/,44.47517,8.907721,bus,1,0,5
 tld-958,Azienda Mobilità e Trasporti,2015,CASSISSA/CHIESA,44.477127,8.909251,bus,1,0,5
 tld-958,Azienda Mobilità e Trasporti,2016,PORCILE/,44.47797,8.909272,bus,1,0,5
+tld-958,Azienda Mobilità e Trasporti,2017,OSPEDALE PASTORINO/CAPOLINEA,44.46336,8.902302,bus,2,0,0
 tld-958,Azienda Mobilità e Trasporti,2018,FRA' PANTALEO/BOLZANETO FS,44.459202,8.902145,bus,2,0,9
 tld-958,Azienda Mobilità e Trasporti,2019,N.S. GUARDIA/BOLZANETO FS,44.459309,8.899013,bus,1,36,23
 tld-958,Azienda Mobilità e Trasporti,2020,SPINOLA/BASSI,44.421558,8.925821,bus,2,113,47
@@ -2552,8 +2553,8 @@ tld-958,Azienda Mobilità e Trasporti,2483,PINO 11/PINO CEMBRO,44.455784,8.97275
 tld-958,Azienda Mobilità e Trasporti,2484,PINO 4/,44.456734,8.973191,bus,1,23,19
 tld-958,Azienda Mobilità e Trasporti,2485,MONTI/FARINI,44.414398,8.891026,bus,1,29,15
 tld-958,Azienda Mobilità e Trasporti,2486,BARABINO 2/TORINO,44.39994,8.949948,bus,1,66,42
-tld-958,Azienda Mobilità e Trasporti,2488,PASTORINO/PIAZZA SAVI,44.461021,8.902068,bus,7,142,123
-tld-958,Azienda Mobilità e Trasporti,2489,PASTORINO/PIAZZA SAVI,44.46101,8.902262,bus,7,143,124
+tld-958,Azienda Mobilità e Trasporti,2488,PASTORINO/PIAZZA SAVI,44.461021,8.902068,bus,9,142,123
+tld-958,Azienda Mobilità e Trasporti,2489,PASTORINO/PIAZZA SAVI,44.46101,8.902262,bus,9,143,124
 tld-958,Azienda Mobilità e Trasporti,2492,DE FERRARI/METRO',44.407829,8.934001,bus,9,314,165
 tld-958,Azienda Mobilità e Trasporti,2493,ROLLINO 11/FORTINI,44.442657,8.845115,bus,1,0,4
 tld-958,Azienda Mobilità e Trasporti,2494,ROLLINO 1/FORTINI,44.442608,8.845249,bus,1,0,4
@@ -2626,7 +2627,7 @@ tld-958,Azienda Mobilità e Trasporti,2571,CAMBIASO 10/,44.447063,8.900835,bus,1
 tld-958,Azienda Mobilità e Trasporti,2572,FANTI D'ITALIA/PRINCIPE FS,44.416252,8.919155,bus,1,168,67
 tld-958,Azienda Mobilità e Trasporti,2573,FANTI D'ITALIA/PRINCIPE FS,44.416,8.919342,bus,1,23,23
 tld-958,Azienda Mobilità e Trasporti,2574,SIFFREDI 3/ALBARETO,44.418083,8.859169,bus,14,175,88
-tld-958,Azienda Mobilità e Trasporti,2576,AVIO/FIUMARA,44.412029,8.886001,bus,2,94,52
+tld-958,Azienda Mobilità e Trasporti,2576,AVIO/FIUMARA,44.412029,8.886001,bus,3,94,52
 tld-958,Azienda Mobilità e Trasporti,2578,ITALIA 4/QUARNARO,44.391987,8.955185,bus,5,80,73
 tld-958,Azienda Mobilità e Trasporti,2579,ADAMOLI 4/SCIORBA,44.445923,8.969157,bus,1,50,27
 tld-958,Azienda Mobilità e Trasporti,2580,PEDRINI/,44.453983,8.905481,bus,1,17,12
@@ -2730,23 +2731,23 @@ tld-958,Azienda Mobilità e Trasporti,9763,DARSENA/METRO,44.412964,8.926686,metr
 tld-958,Azienda Mobilità e Trasporti,9764,SAN GIORGIO/METRO,44.408951,8.928676,metro,1,230,181
 tld-958,Azienda Mobilità e Trasporti,9765,DE FERRARI/METRO,44.4077,8.934238,metro,1,230,181
 tld-958,Azienda Mobilità e Trasporti,9766,S. AGOSTINO/METRO,44.404243,8.931859,metro,1,230,181
-tld-958,Azienda Mobilità e Trasporti,9780,GENOVA/PIAZZA MANIN,44.414764,8.948359,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9781,SAN PANTALEO/,44.424076,8.943618,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9782,SANT'ANTONINO/,44.433632,8.939717,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9783,CAPPUCCIO/,44.442215,8.943661,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9784,TRENSASCO/,44.461765,8.951597,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9785,CAMPI/,44.463993,8.955458,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9786,PINO/,44.468689,8.959693,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9787,TORRAZZA/,44.473869,8.961564,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9788,SARDORELLA/,44.480354,8.975585,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9789,VALLOMBROSA/,44.484043,8.980586,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9790,VICOMORASSO/,44.485935,8.977322,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9791,SANT'OLCESE/CHIESA,44.491306,8.972525,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9792,SANT'OLCESE/TULLO,44.49239,8.974672,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9793,BUSALLETTA/,44.496807,8.988823,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9794,MOLINETTI/,44.504036,8.992785,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9795,NIUSCI/,44.509392,8.989828,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9796,CANOVA/,44.520332,8.987943,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9797,CASELLA/DEPOSITO,44.528885,8.994484,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9798,CASELLA/PAESE,44.534306,8.995539,treno,1,18,15
-tld-958,Azienda Mobilità e Trasporti,9799,CROCETTA D'ORERO/,44.518661,8.988063,treno,1,18,15
+tld-958,Azienda Mobilità e Trasporti,9780,GENOVA/PIAZZA MANIN,44.414764,8.948359,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9781,SAN PANTALEO/,44.424076,8.943618,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9782,SANT'ANTONINO/,44.433632,8.939717,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9783,CAPPUCCIO/,44.442215,8.943661,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9784,TRENSASCO/,44.461765,8.951597,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9785,CAMPI/,44.463993,8.955458,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9786,PINO/,44.468689,8.959693,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9787,TORRAZZA/,44.473869,8.961564,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9788,SARDORELLA/,44.480354,8.975585,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9789,VALLOMBROSA/,44.484043,8.980586,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9790,VICOMORASSO/,44.485935,8.977322,treno,1,18,27
+tld-958,Azienda Mobilità e Trasporti,9791,SANT'OLCESE/CHIESA,44.491306,8.972525,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9792,SANT'OLCESE/TULLO,44.49239,8.974672,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9793,BUSALLETTA/,44.496807,8.988823,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9794,MOLINETTI/,44.504036,8.992785,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9795,NIUSCI/,44.509392,8.989828,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9796,CANOVA/,44.520332,8.987943,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9797,CASELLA/DEPOSITO,44.528885,8.994484,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9798,CASELLA/PAESE,44.534306,8.995539,treno,1,18,16
+tld-958,Azienda Mobilità e Trasporti,9799,CROCETTA D'ORERO/,44.518661,8.988063,treno,1,18,16

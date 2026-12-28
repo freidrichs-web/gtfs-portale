@@ -144,7 +144,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1160,Policlinico Universit
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1161,"Piazza Anita Garibaldi, 20 - Catanzaro",38.82041,16.61281,bus,6,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1162,"Via Lungomare Stefano Pugliese, 261 - Catanzaro",38.82611,16.62516,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1163,"Via Francesco Paglia, 4 - Catanzaro",38.91951,16.586208,bus,10,13,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1164,Aeroporto  Lamezia Terme - Lamezia Terme,38.9099,16.24637,bus,7,46,36
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1164,Aeroporto  Lamezia Terme - Lamezia Terme,38.9099,16.24637,bus,7,46,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1165,"Viale Europa, 35 - Catanzaro",38.85841,16.57341,bus,9,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1166,"Strada Provinciale 159/1, 17 - Platania",39.025362,16.333725,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1167,"Vico I Vittorio Veneto, 36 - Decollatura",39.045884,16.357558,bus,1,1,0
@@ -790,7 +790,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,16653,"Contrada Valle Leot
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,16654,"Contrada Valle Leotta, 1 - Luzzi",39.469906,16.267869,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,16655,"Via Regina Bivio, 6 - Lattarico",39.445892,16.151432,bus,3,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,16656,"Via Regina Bivio, 6 - Lattarico",39.445924,16.151589,bus,3,10,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1666,Autostazione Cosenza - Cosenza,39.304601,16.252941,bus,21,22,9
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1666,Autostazione Cosenza - Cosenza,39.304601,16.252941,bus,21,22,3
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,16668,"Via Provinciale, 87 - Bianchi",39.104786,16.415147,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,16669,"Strada Statale 19 delle Calabrie, 124-211 - Montalto Uffugo",39.40991,16.238968,bus,5,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1667,"Via Guglielmo Marconi, 155 - Rende",39.352732,16.235689,bus,9,5,1
@@ -1067,7 +1067,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17081,"Strada Statale 19 d
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17083,Strada Statale 19 delle Calabrie - Castiglione Cosentino,39.355265,16.242143,bus,11,17,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17084,"Via Alessandro Volta, 128 - Castiglione Cosentino",39.355888,16.243925,bus,13,18,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17086,"Via Galeno, 77 - Castrovillari",39.818031,16.203787,bus,8,10,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17087,"Castrovillari Autostazione, Via Novembre, 2 - Castrovillari",39.817241,16.200003,bus,59,103,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17087,"Castrovillari Autostazione, Via Novembre, 2 - Castrovillari",39.817241,16.200003,bus,59,103,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17088,"Strada Provinciale 263, 92 - Castrovillari",39.833758,16.2482,bus,4,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1709,"Strada Provinciale 22, 29 - Crotone",39.168169,17.050382,bus,1,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17090,"Via Firmo, 12 - Castrovillari",39.812343,16.237518,bus,2,8,0
@@ -1107,9 +1107,9 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17174,"Via Vitale Ettore, 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17175,"Viale Papa Pio X, 202 - Catanzaro",38.926315,16.58112,bus,9,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17176,"Viale Papa Pio X, 202 - Catanzaro",38.926415,16.581288,bus,10,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17179,"Viale Cassiodoro, 113 - Catanzaro",38.8701,16.606733,bus,5,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1718,"Via del Mare, 11 - Lamezia Terme",38.920889,16.255677,bus,38,32,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1718,"Via del Mare, 11 - Lamezia Terme",38.920889,16.255677,bus,38,32,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17180,"Viale Cassiodoro, 88 - Catanzaro",38.869715,16.60658,bus,2,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17181,Via Milano - Catanzaro,38.913113,16.584167,bus,11,9,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17181,Via Milano - Catanzaro,38.913113,16.584167,bus,11,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,172,"Strada Statale 18 Tirrena Inferiore, 4 - Bagnara Calabra",38.281705,15.801573,bus,11,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1720,Strada Provinciale 44 - Isola di Capo Rizzuto,38.91324,17.024693,bus,4,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17204,"Via Nazionale, 6 - Catanzaro",38.821445,16.611487,bus,5,5,0
@@ -1470,8 +1470,8 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17784,"Strada Statale 109 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17787,"Via L. Sarlo, 22 - Francica",38.616245,16.100571,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17788,"Via Duomo, 24 - Francica",38.61567,16.099649,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1779,"Strada Statale 106 Jonica, 86-88 - Pietrapaola",39.545299,16.852418,bus,8,8,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17791,Frascineto-Corso della Resistenza - Frascineto,39.835513,16.26537,bus,5,7,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17792,Frascineto-Corso della Resistenza - Frascineto,39.83545,16.26541,bus,4,6,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17791,Frascineto-Corso della Resistenza - Frascineto,39.835513,16.26537,bus,5,7,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17792,Frascineto-Corso della Resistenza - Frascineto,39.83545,16.26541,bus,4,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,178,"Via Nazionale - Bolano, 99-105 - Villa San Giovanni",38.232546,15.647359,bus,9,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1780,"Strada Statale 106 Jonica, 83 - Pietrapaola",39.545232,16.852308,bus,7,8,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,17805,"Via Regina Margherita, 92 - Gagliato",38.676523,16.462835,bus,6,7,0
@@ -2363,7 +2363,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1916,"Strada Provinciale 1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19162,Via Stazione Vibo Pizzo - Vibo Valentia,38.71455,16.140509,bus,17,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19163,Via Stazione Vibo Pizzo - Vibo Valentia,38.714586,16.140398,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19164,"Strada Provinciale 248 di Luzzi, 228 - Montalto Uffugo",39.440008,16.244615,bus,1,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19166,Strada Statale 280 dei Due Mari - Caraffa Di Catanzaro,38.892887,16.552802,bus,13,11,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19166,Strada Statale 280 dei Due Mari - Caraffa Di Catanzaro,38.892887,16.552802,bus,13,11,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19167,"Strada Statale 280, 1714 - Caraffa Di Catanzaro",38.892937,16.551455,bus,9,9,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1917,"Strada Provinciale 14, 226 - Casabona",39.261606,16.920171,bus,1,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19170,"Via Giuseppe Verdi, 220 - Montalto Uffugo",39.44003,16.244651,bus,1,1,0
@@ -2372,14 +2372,14 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19172,Strada Statale 18 Ti
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19173,Strada Statale 18 Tirrena Inferiore - Amantea,39.134941,16.07077,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19174,Strada Statale 19 delle Calabrie - Castiglione Cosentino,39.355265,16.242143,bus,13,17,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19175,"Via Alessandro Volta, 130 - Castiglione Cosentino",39.355926,16.244019,bus,12,15,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19178,"Via del Mare, 13 - Lamezia Terme",38.920982,16.25535,bus,2,37,36
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19178,"Via del Mare, 13 - Lamezia Terme",38.920982,16.25535,bus,2,37,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19179,"Via del Mare, 11 - Lamezia Terme",38.92082,16.25568,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,1918,"Viale Crotone, 256 - Catanzaro",38.841759,16.647436,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19182,"Via Stazione, 64 - Ricadi",38.630854,15.840168,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19183,"Via Stazione, 65 - Ricadi",38.630521,15.840151,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19184,"Via Madre Teresa di Calcutta, 57 - Roggiano Gravina",39.605538,16.206973,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19185,Strada Statale  283 - Roggiano Gravina,39.56315,16.117161,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19186,Bivio Stazione FS Francavilla Angitola - Francavilla Angitola,38.778024,16.215545,bus,12,8,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19186,Bivio Stazione FS Francavilla Angitola - Francavilla Angitola,38.778024,16.215545,bus,12,8,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19187,Autostrada A2 Mediterranea - Francavilla Angitola,38.777908,16.215544,bus,11,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19188,Autostrada A2 Mediterranea - Torano Castello,39.494549,16.210179,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,19189,"Strada Statale 19 delle Calabrie, 48 - Torano Castello",39.495391,16.211103,bus,2,3,0
@@ -2604,7 +2604,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,20247,"Viale Giacomo Manci
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,20248,"Viale Giacomo Mancini, 262 - Cosenza",39.317446,16.252404,bus,4,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,20249,Via Valle del Neto - Rende,39.327934,16.244668,bus,4,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,2025,"Via Marzio Teraglia, 41 - Altomonte",39.670319,16.138404,bus,1,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,20252,Paola - Santuario - Paola,39.366589,16.048381,bus,2,4,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,20252,Paola - Santuario - Paola,39.366589,16.048381,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,20253,Strada Provinciale 81 - Mendicino,39.257923,16.19661,bus,10,33,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,20254,Via dei Giardini - Mendicino,39.255816,16.19253,bus,13,41,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,20255,Strada Provinciale 82 - Mendicino,39.255837,16.168966,bus,4,9,0
@@ -2968,7 +2968,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,23053,"Via  Medaglie d'oro
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,23054,Via Pietro Bucci - Rende,39.355902,16.22763,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,23055,"Strada statale 18, 16 - Gizzeria",38.949424,16.169398,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,23056,"Località   Germaneto, 16 - Catanzaro",38.858433,16.57394,bus,10,9,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,23057,Aeroporto  Lamezia Terme - Lamezia Terme,38.909896,16.246323,bus,1,36,36
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,23057,Aeroporto  Lamezia Terme - Lamezia Terme,38.909896,16.246323,bus,1,36,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,23058,"Strada statale  19 Dir, 16 - Curinga",38.812902,16.257455,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,2306,"Viale Giacomo Mancini, 260/c - Cosenza",39.315813,16.252708,bus,18,37,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,2307,"Viale Giacomo Mancini, 750 - Cosenza",39.309635,16.253996,bus,18,37,0
@@ -3118,8 +3118,8 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,24020,Piazza  Vittorio Ven
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,24021,Viale  Libertà - Reggio Calabria,38.121275,15.654616,bus,17,17,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,24022,Contrada Comune di Rizziconi - Rizziconi,38.377601,15.936512,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,24023,Contrada Comune di Rizziconi - Rizziconi,38.377582,15.936441,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,24024,Comune di Scilla - Scilla,38.250788,15.720466,bus,4,14,12
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,24026,Strada statale 18 - Barritteri,38.316459,15.844721,bus,2,12,12
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,24024,Comune di Scilla - Scilla,38.250788,15.720466,bus,4,14,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,24026,Strada statale 18 - Barritteri,38.316459,15.844721,bus,2,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,2403,Strada Statale 18 Tirrena Inferiore - Pizzo,38.767758,16.213949,bus,18,30,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,2404,Località  Bellafemmina - Lamezia Terme,38.913892,16.255748,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,2405,"Strada Provinciale 46, 21 - Polia",38.745207,16.311045,bus,6,6,0
@@ -3659,7 +3659,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30076,Traversa 1 Bosco - B
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30077,"Via Provinciale Bosco, 57b - Bovalino",38.134826,16.139136,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30078,"Via Rocciolo, 10 - Bovalino",38.134885,16.139216,bus,7,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30079,"Via Provinciale Bosco, 13 - Bovalino",38.134429,16.142007,bus,5,9,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3008,"Viale Europa, 24 - Limbadi",38.55946,15.96315,bus,8,6,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3008,"Viale Europa, 24 - Limbadi",38.55946,15.96315,bus,8,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30080,"Via Provinciale Bosco, 13 - Bovalino",38.134511,16.141991,bus,9,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30081,Contrada Filici_D - Benestare,38.139574,16.127291,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30082,"Strada Provinciale 2dir, 5a - Bovalino",38.142942,16.158811,bus,12,15,0
@@ -3676,7 +3676,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30094,Salita Trabona - Car
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30095,"Strada Provinciale 92, 15 - Stignano",38.382505,16.477298,bus,3,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30096,"Via San Rocco, 94 - Placanica",38.40992,16.45277,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30097,Strada Statale 501 - Grotteria,38.402611,16.259883,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3010,"Viale delle Libertà , 25 - Limbadi",38.5653,15.95809,bus,17,15,5
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3010,"Viale delle Libertà , 25 - Limbadi",38.5653,15.95809,bus,17,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30103,"E90, 27 - Bovalino",38.133677,16.162175,bus,1,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30105,"Via Felice Cavallotti, 4 - Condofuri",38.004376,15.857571,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30106,Strada Statale 501 - Grotteria,38.382122,16.258312,bus,1,1,0
@@ -3799,10 +3799,10 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30247,"Via San Medici, 10 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30249,"Contrada Moschetta, 56 - Locri",38.219931,16.229591,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3025,"Via Roma, 74 - Melicucca",38.30686,15.88199,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,30250,"Contrada Moschetta, 56 - Locri",38.219895,16.229709,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3026,"Strada Provinciale 35, 20 - Nicotera",38.54876,15.93751,bus,6,4,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3027,"Via Foschea, 2 - Nicotera",38.5546,15.93914,bus,2,1,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3028,"Via Corte, 68 - Nicotera",38.5544,15.93558,bus,12,8,8
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3029,"Via Vittorio Emanuele, 75 - Nicotera",38.54585,15.93186,bus,5,3,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3026,"Strada Provinciale 35, 20 - Nicotera",38.54876,15.93751,bus,6,4,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3027,"Via Foschea, 2 - Nicotera",38.5546,15.93914,bus,2,1,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3028,"Via Corte, 68 - Nicotera",38.5544,15.93558,bus,12,8,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3029,"Via Vittorio Emanuele, 75 - Nicotera",38.54585,15.93186,bus,5,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,303,"Via Provinciale, 77 - Anoia",38.431892,16.095313,bus,15,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3030,Via Letterio di Francia - Palmi,38.363898,15.858572,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3031,Viale Italo Falcomatà - Reggio di Calabria,38.11465,15.65005,bus,13,14,0
@@ -3822,7 +3822,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3047,"Via Nazionale, 314 -
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3049,"Via Gesù, 1 - San Calogero",38.57415,16.02172,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,305,Università della Calabria - Arcavacata - Cosenza,39.356106,16.227468,bus,14,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3050,"Via Catanzaro, 20-22 - San Calogero",38.57561,16.02334,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3052,"Via Esperia, 11 - Limbadi",38.562024,15.9918,bus,5,4,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3052,"Via Esperia, 11 - Limbadi",38.562024,15.9918,bus,5,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3053,"Piazza Vittorio Emanuele III, 17 - Seminara",38.33528,15.87208,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3055,"Via Alessandro Manzoni, 38 - Vibo Valentia",38.67508,16.09343,bus,14,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3056,"Via degli Artigiani, 1 - Vibo Valentia",38.67175,16.09576,bus,37,42,0
@@ -3834,9 +3834,9 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3063,"Strada Statale 18, 1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3067,"Via M. Moretti, 12 - San Calogero",38.573845,16.017632,bus,6,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,307,"Strada Statale 18 Tirrena Inferiore, 13 - Palmi",38.329645,15.844846,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,308,"Via D. Lombardi, 2 - Laureana di Borrello",38.497455,16.089909,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3080,"Strada Provinciale 35, 1 - Nicotera",38.554207,15.939022,bus,12,11,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3081,"Strada Provinciale 35, 20 - Nicotera",38.548728,15.937294,bus,14,12,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3082,"Via Vittorio Emanuele, 17 - Nicotera",38.546055,15.934325,bus,13,11,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3080,"Strada Provinciale 35, 1 - Nicotera",38.554207,15.939022,bus,12,11,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3081,"Strada Provinciale 35, 20 - Nicotera",38.548728,15.937294,bus,14,12,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3082,"Via Vittorio Emanuele, 17 - Nicotera",38.546055,15.934325,bus,13,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3084,"Viale Aldo Moro, 1 - Ionadi",38.629561,16.062811,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3085,"Via Alcide De Gasperi, 4 - Ionadi",38.628723,16.054107,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3086,"Strada Provinciale 33, 28 - Filandari",38.624436,16.048357,bus,4,4,0
@@ -3848,7 +3848,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3090,"Via Vittorio Alfieri
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3093,"Strada Statale 606, 33 - Vibo Valentia",38.684915,16.118272,bus,38,39,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3094,Via XXV Aprile - Vibo Valentia,38.676724,16.106689,bus,8,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,31,"Piazza Alfonso Splendore, 21 - Fagnano Castello",39.564018,16.054668,bus,37,47,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,310,Via Campanile - Campo Calabro,38.205733,15.648521,bus,5,13,12
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,310,Via Campanile - Campo Calabro,38.205733,15.648521,bus,5,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3100,"Castrovillari Autostazione, Via degli Osci - Castrovillari",39.817653,16.200771,bus,7,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,31002,"Via San Angelo, 10 - San Roberto",38.223153,15.776535,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,31004,Via  Purgatorio - Fiumara,38.224462,15.711743,bus,3,3,0
@@ -3936,8 +3936,8 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32010,"Contrada Tigani, 11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32011,"Contrada Tigani, 192 - Montebello Ionico",37.9367,15.736948,bus,5,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32012,"Contrada Tigani, 192 - Montebello Ionico",37.936751,15.737015,bus,3,16,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32013,"Via Nazionale, 75 - Montebello Ionico",37.939916,15.71615,bus,11,34,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32014,"E90, 50 - Montebello Ionico",37.9506,15.695431,bus,27,37,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32015,"E90, 50 - Montebello Ionico",37.950606,15.695164,bus,26,38,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32014,"E90, 50 - Montebello Ionico",37.9506,15.695431,bus,27,37,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32015,"E90, 50 - Montebello Ionico",37.950606,15.695164,bus,26,38,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32016,"Via delle Sirene, 14 - Motta San Giovanni",37.952869,15.688661,bus,6,17,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32017,Strada Statale 106 Jonica - Reggio di Calabria,37.992513,15.648352,bus,7,16,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,32018,Strada Statale 106 Jonica - Reggio di Calabria,37.992509,15.648258,bus,7,22,0
@@ -4081,7 +4081,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,332,"Strada Provinciale 4,
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,333,"Strada Provinciale Rizziconi Drosi, 18 - Rizziconi",38.423669,15.957708,bus,7,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,334,"Via Roma, 7 - Feroleto della Chiesa",38.466021,16.065121,bus,7,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,336,"Via Alessandro Volta, 2 - Galatro",38.46217,16.106221,bus,14,16,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3373,"Via Vincenzo de Filippis, 308 - Catanzaro",38.895982,16.586361,bus,17,19,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3373,"Via Vincenzo de Filippis, 308 - Catanzaro",38.895982,16.586361,bus,17,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,338,"Via Dottor Raffaele Mercuri, 41 - Giffone",38.439218,16.149421,bus,11,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3382,"Viale Lucrezia della Valle, 23 - Catanzaro",38.887316,16.59719,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,340,Gioia Tauro Quadrivio Sbaglia - Gioia Tauro,38.422314,15.901034,bus,53,56,0
@@ -4134,29 +4134,29 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,34055,"Contrada Lampa Pati
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,34056,"Contrada Lampa Patire, 129 - Rossano",39.592109,16.572698,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,34057,Strada Provinciale 187 - Corigliano-Rossano,39.509485,16.508293,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,34058,"Strada Provinciale 187, 106 - Corigliano-Rossano",39.530565,16.531598,bus,2,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3406,"Via Francesco Acri, 75-79 - Catanzaro",38.910486,16.591395,bus,1,2,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3406,"Via Francesco Acri, 75-79 - Catanzaro",38.910486,16.591395,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,34060,"Strada Provinciale 187, 106 - Corigliano-Rossano",39.546018,16.530366,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,34062,"Strada Provinciale 188, 35 - Longobucco",39.4948,16.529988,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,34063,Strada Provinciale 187 - Corigliano-Rossano,39.501593,16.500151,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,341,"Via Nazionale 18, 47 - Gioia Tauro",38.418191,15.894937,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3410,"Via Giuseppe Schipani, 80-82 - Catanzaro",38.916974,16.589262,bus,1,2,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3420,"Viale Papa Pio X, 202 - Catanzaro",38.926292,16.581172,bus,1,2,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3429,"Via Ettore Vitale, 136 - Catanzaro",38.932952,16.580752,bus,1,2,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3410,"Via Giuseppe Schipani, 80-82 - Catanzaro",38.916974,16.589262,bus,1,2,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3420,"Viale Papa Pio X, 202 - Catanzaro",38.926292,16.581172,bus,1,2,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3429,"Via Ettore Vitale, 136 - Catanzaro",38.932952,16.580752,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,343,"Viale Margherita, 46 - Laureana di Borrello",38.490279,16.080559,bus,41,53,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3432,"Viale Vincenzo Gattoleo, 12 - Catanzaro",38.939429,16.578895,bus,1,2,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3440,"Strada Statale 109bis, 43 - Catanzaro",38.963112,16.585326,bus,1,2,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3443,"Strada Statale 109bis, 23 - Pentone",38.985635,16.582346,bus,2,4,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3446,"Via Sila, 35 - Catanzaro",38.962963,16.585243,bus,1,2,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3432,"Viale Vincenzo Gattoleo, 12 - Catanzaro",38.939429,16.578895,bus,1,2,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3440,"Strada Statale 109bis, 43 - Catanzaro",38.963112,16.585326,bus,1,2,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3443,"Strada Statale 109bis, 23 - Pentone",38.985635,16.582346,bus,2,4,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3446,"Via Sila, 35 - Catanzaro",38.962963,16.585243,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,345,"Strada Consortile Melicucco C. N. Eranov, 63 - Rosarno",38.4573,15.947578,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3455,"Viale Vincenzo Gattoleo, 31 - Catanzaro",38.939078,16.578972,bus,1,2,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3457,"Via Ettore Vitale, 105 - Catanzaro",38.93346,16.580034,bus,1,2,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3455,"Viale Vincenzo Gattoleo, 31 - Catanzaro",38.939078,16.578972,bus,1,2,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3457,"Via Ettore Vitale, 105 - Catanzaro",38.93346,16.580034,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,346,"Via Pietro Nenni, 23 - Maropati",38.440285,16.099533,bus,14,14,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3461,"Viale Papa Pio X, 97 - Catanzaro",38.926299,16.581037,bus,1,2,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3461,"Viale Papa Pio X, 97 - Catanzaro",38.926299,16.581037,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,347,"Via Antonio Gramsci, 93 - Melicucco",38.431173,16.062021,bus,13,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,348,"Via San Nicodemo, 52 - Varapodio",38.298197,15.998789,bus,3,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3489,"Viale degli Angioini, 159 - Catanzaro",38.888748,16.602599,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,349,"Piazza Capitano Scarano, 73 - Dinami",38.515651,16.164167,bus,4,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3493,Contrada Pià¨ Funicolare - Catanzaro,38.898874,16.600714,bus,2,4,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3493,Contrada Pià¨ Funicolare - Catanzaro,38.898874,16.600714,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,35,"Piazza San Nicola Magno, 3 - Santa Caterina Albanese",39.576807,16.07988,bus,15,23,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,350,MTC Autorità  Portuale - Gioia Tauro,38.469599,15.920472,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,35000,Via Calabria - Sibari,39.744497,16.485708,bus,6,7,0
@@ -4165,10 +4165,10 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,35037,Contrada Signorelli 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,35038,Contrada Signorelli - Mongrassano,39.530849,16.148546,bus,8,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,35039,Bivio Cavallerizzo - Mongrassano,39.527945,16.132831,bus,8,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,35040,Bivio S.Antonello - Montalto Uffugo,39.399358,16.248912,bus,1,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,35072,Aeroporto di Lamezia Terme - Lamezia Terme,38.909465,16.248449,bus,93,88,9
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,35072,Aeroporto di Lamezia Terme - Lamezia Terme,38.909465,16.248449,bus,93,88,3
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,351,"Corso Luigi Razza, 113 - Oppido Mamertina",38.295128,15.982964,bus,4,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,352,"Corso Luigi Razza, 1 - Oppido Mamertina",38.291092,15.984269,bus,6,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,355,Via Letterio di Francia - Palmi,38.363942,15.858319,bus,32,36,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,355,Via Letterio di Francia - Palmi,38.363942,15.858319,bus,32,36,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,356,"Via G. Berto, 38 - Oppido Mamertina",38.269944,16.009382,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,357,"Strada Provinciale 4, 62 - Feroleto della Chiesa",38.47219,16.073445,bus,6,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,358,Via della Libertà  - Feroleto della Chiesa,38.473398,16.077518,bus,4,4,0
@@ -4184,17 +4184,17 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3614,"Viale Magno Aurelio 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3615,"Via della Laganusa, 21 - Borgia",38.808321,16.600147,bus,2,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,362,"Via Santa Marina, 136 - Polistena",38.405032,16.072926,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3623,"Viale Crotone, 159 - Catanzaro",38.832983,16.632519,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,363,"Via Luigi Pirandello, 10A - Gioia Tauro",38.481594,15.928523,bus,5,13,12
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,363,"Via Luigi Pirandello, 10A - Gioia Tauro",38.481594,15.928523,bus,5,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,364,"Via Provinciale, 3 - S. Pietro di Caridà",38.482504,16.196241,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,365,"Contrada Pozzo Secco, 4 - Cittanova",38.382007,16.043886,bus,10,15,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3651,"Viale dei Normanni, 2 - Catanzaro",38.907698,16.593965,bus,1,2,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3651,"Viale dei Normanni, 2 - Catanzaro",38.907698,16.593965,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,366,Strada Consortile C. Via Russo - C. Via Nespolano - Rizziconi,38.40208,15.99386,bus,13,18,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,367,"Strada Prov. Anoia Sup. - Melicucco Rizziconi, 50 - Rizziconi",38.417662,15.987033,bus,6,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,369,Raccordo Autostradale di Reggio Calabria - Reggio Calabria,38.126405,15.661296,bus,2,7,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,369,Raccordo Autostradale di Reggio Calabria - Reggio Calabria,38.126405,15.661296,bus,2,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,37,"Largo Roma, 62 - Malvito",39.597395,16.053449,bus,19,20,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,370,Via Argine Sinistro Calopinace - Reggio Calabria,38.100982,15.637092,bus,2,7,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,370,Via Argine Sinistro Calopinace - Reggio Calabria,38.100982,15.637092,bus,2,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,371,"Via Giuseppe De Nava, 14 - Reggio Calabria",38.120337,15.653458,bus,18,17,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3711,"Via Aldo Barbaro, 18 - Catanzaro",38.914854,16.583571,bus,1,2,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,3711,"Via Aldo Barbaro, 18 - Catanzaro",38.914854,16.583571,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,374,Viale Genovese Zerbi - Stazione Lido - Reggio Calabria,38.115,15.650151,bus,35,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,375,"Via Giuseppe Garibaldi, 5 - Rizziconi",38.412636,15.959784,bus,10,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,377,"Via Provinciale, 10 - Rosarno",38.485086,15.973034,bus,5,5,0
@@ -4351,38 +4351,38 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4156,Strada Provinciale 79
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4157,Strada Provinciale 79 - Dipignano,39.240602,16.261073,bus,10,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4158,Via Palmi - Montalto Uffugo,39.394642,16.239033,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4159,Strada Provinciale 61 - Paterno Calabro,39.205132,16.264103,bus,3,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4160,"Corso Luigi Fera, 50 - Cosenza",39.303982,16.252303,bus,5,12,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4160,"Corso Luigi Fera, 50 - Cosenza",39.303982,16.252303,bus,5,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4161,Autostazione Cosenza - Cosenza,39.303392,16.253503,bus,18,28,11
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4162,Autostazione Cosenza - Cosenza,39.303792,16.253333,bus,20,64,12
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4162,Autostazione Cosenza - Cosenza,39.303792,16.253333,bus,20,64,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4164,"Corso Umberto I, 2 - Cosenza",39.293502,16.255483,bus,10,15,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4165,Via Filippo Greco - Cosenza,39.30709,16.24726,bus,5,12,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4166,"Piazza Giacomo Mancini, 9C - Cosenza",39.294822,16.257273,bus,32,87,19
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4165,Via Filippo Greco - Cosenza,39.30709,16.24726,bus,5,12,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4166,"Piazza Giacomo Mancini, 9C - Cosenza",39.294822,16.257273,bus,32,87,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4167,"Piazza della Riforma, 19-21 - Cosenza",39.292272,16.251223,bus,18,24,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4168,"Viale Sergio Cosmai, 21 - Cosenza",39.320322,16.248403,bus,50,132,9
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4169,"Viale Sergio Cosmai, 10 - Cosenza",39.319932,16.248543,bus,52,136,13
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4168,"Viale Sergio Cosmai, 21 - Cosenza",39.320322,16.248403,bus,50,132,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4169,"Viale Sergio Cosmai, 10 - Cosenza",39.319932,16.248543,bus,52,136,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,417,"Via Francesco Florimo, 62 - San Giorgio Morgeto",38.386067,16.105683,bus,2,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4170,"Viale Sergio Cosmai, 6 - Cosenza",39.317042,16.249403,bus,45,127,24
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4171,"Viale Sergio Cosmai, 6 - Cosenza",39.317582,16.249193,bus,42,122,20
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4173,"Via Antonio Lanza, 5 - Cosenza",39.31565,16.24631,bus,2,0,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4174,"Viale Paolo Borsellino, 10 - Cosenza",39.315242,16.249723,bus,42,122,20
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4175,"Viale Paolo Borsellino, 11 - Cosenza",39.311072,16.252473,bus,42,122,20
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4176,"Viale Paolo Borsellino, 17 - Cosenza",39.311602,16.252313,bus,46,127,16
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4177,"Viale Paolo Borsellino, 10 - Cosenza",39.314552,16.250353,bus,47,127,27
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4170,"Viale Sergio Cosmai, 6 - Cosenza",39.317042,16.249403,bus,45,127,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4171,"Viale Sergio Cosmai, 6 - Cosenza",39.317582,16.249193,bus,42,122,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4173,"Via Antonio Lanza, 5 - Cosenza",39.31565,16.24631,bus,2,0,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4174,"Viale Paolo Borsellino, 10 - Cosenza",39.315242,16.249723,bus,42,122,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4175,"Viale Paolo Borsellino, 11 - Cosenza",39.311072,16.252473,bus,42,122,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4176,"Viale Paolo Borsellino, 17 - Cosenza",39.311602,16.252313,bus,46,127,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4177,"Viale Paolo Borsellino, 10 - Cosenza",39.314552,16.250353,bus,47,127,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4178,"Via Gregorio Caloprese, 78 - Cosenza",39.305662,16.249323,bus,3,12,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4180,"Viale Giovanni e Francesca Falcone, 158-162 - Cosenza",39.309272,16.253173,bus,72,155,21
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4181,"Viale Giovanni e Francesca Falcone, 158 - Cosenza",39.309282,16.253253,bus,67,153,25
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4180,"Viale Giovanni e Francesca Falcone, 158-162 - Cosenza",39.309272,16.253173,bus,72,155,12
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4181,"Viale Giovanni e Francesca Falcone, 158 - Cosenza",39.309282,16.253253,bus,67,153,12
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4182,"Viale Guglielmo Marconi, 120 - Cosenza",39.310662,16.244943,bus,3,26,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4183,Viale Magna Grecia - Cosenza,39.318712,16.242063,bus,16,39,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4184,Viale Magna Grecia - Cosenza,39.310442,16.228793,bus,5,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4185,"Via Panebianco, 182 - Cosenza",39.309712,16.247153,bus,3,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4186,"Via Panebianco, 36 - Cosenza",39.307762,16.247513,bus,3,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4187,"Via Panebianco, 498 - Cosenza",39.314662,16.246303,bus,3,12,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4188,"Via Panebianco, 610 - Cosenza",39.320222,16.245353,bus,8,20,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4188,"Via Panebianco, 610 - Cosenza",39.320222,16.245353,bus,8,20,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4189,Strada Statale 19 delle Calabrie - Cosenza,39.290462,16.249083,bus,17,20,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4190,"Viale Sergio Cosmai, 21 - Cosenza",39.322132,16.248363,bus,42,122,20
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4191,"Viale Sergio Cosmai, 14 - Cosenza",39.322432,16.248573,bus,45,127,24
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4193,Autostazione Cosenza - Cosenza,39.30441,16.25329,bus,10,36,7
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4194,Autostazione Cosenza - Cosenza,39.304232,16.252903,bus,48,113,20
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4190,"Viale Sergio Cosmai, 21 - Cosenza",39.322132,16.248363,bus,42,122,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4191,"Viale Sergio Cosmai, 14 - Cosenza",39.322432,16.248573,bus,45,127,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4193,Autostazione Cosenza - Cosenza,39.30441,16.25329,bus,10,36,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4194,Autostazione Cosenza - Cosenza,39.304232,16.252903,bus,48,113,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4195,"Via della Resistenza, 7 - Castrolibero",39.306212,16.224003,bus,5,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4196,"Viale della Repubblica, 335 - Cosenza",39.302632,16.247843,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4197,"Via Panebianco, 498 - Cosenza",39.314842,16.246033,bus,5,25,0
@@ -4532,15 +4532,15 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4346,"Strada Provinciale 9
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4347,Strada Provinciale 90 - Rende,39.333591,16.191503,bus,19,32,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4349,"Strada Provinciale 90, 1 - Rende",39.333841,16.196983,bus,17,30,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4350,Strada Provinciale 86 - Rende,39.322801,16.185193,bus,7,11,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4351,"Via Carlo Bilotti, 16 - Rende",39.337022,16.239823,bus,17,61,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4352,"Via Don Giovanni Minzoni, 90 - Rende",39.334042,16.241763,bus,71,124,25
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4353,"Via Giuseppe Verdi, 226 - Rende",39.348042,16.244123,bus,50,130,26
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4351,"Via Carlo Bilotti, 16 - Rende",39.337022,16.239823,bus,17,61,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4352,"Via Don Giovanni Minzoni, 90 - Rende",39.334042,16.241763,bus,71,124,12
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4353,"Via Giuseppe Verdi, 226 - Rende",39.348042,16.244123,bus,50,130,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4354,"Via Londra, 5 - Rende",39.342662,16.237013,bus,2,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4355,"Via Fratelli Bandiera, 100 - Rende",39.33439,16.23913,bus,8,82,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4356,"Via Ciro Menotti, 86 - Rende",39.336872,16.239513,bus,3,0,11
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4357,"Via Giuseppe Verdi, 106A - Rende",39.342982,16.244093,bus,49,133,26
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4358,"Via Giuseppe Verdi, 166-180 - Rende",39.344922,16.244113,bus,45,125,26
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4359,"Via Giuseppe Verdi, 19 - Rende",39.340052,16.244063,bus,49,133,26
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4357,"Via Giuseppe Verdi, 106A - Rende",39.342982,16.244093,bus,49,133,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4358,"Via Giuseppe Verdi, 166-180 - Rende",39.344922,16.244113,bus,45,125,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4359,"Via Giuseppe Verdi, 19 - Rende",39.340052,16.244063,bus,49,133,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4360,"Via Alessandro Magno, 69 - Rende",39.360321,16.206533,bus,4,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4361,"Contrada Rocchi, 612 - Rende",39.375532,16.235893,bus,4,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4363,Via Alessandro Magno - Rende,39.375692,16.235963,bus,9,24,0
@@ -4556,25 +4556,25 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4372,"Contrada Maio, 10 - 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4374,"Via Roma, 4 - Rende",39.333211,16.183743,bus,3,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4375,"Via Alessandro Manzoni, 179 - Rende",39.324791,16.187963,bus,9,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4376,"Via Alessandro Manzoni, 179 - Rende",39.324771,16.188083,bus,11,17,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4377,Strada Statale 19 delle Calabrie - Rende,39.358012,16.242053,bus,43,126,24
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4378,"Via Alessandro Volta, 114 - Rende",39.355402,16.243693,bus,44,125,26
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4379,Strada Statale 19 delle Calabrie - Rende,39.355362,16.242023,bus,90,180,15
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4380,"Via Leonardo Da Vinci, 69 - Rende",39.353142,16.242353,bus,46,118,24
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4377,Strada Statale 19 delle Calabrie - Rende,39.358012,16.242053,bus,43,126,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4378,"Via Alessandro Volta, 114 - Rende",39.355402,16.243693,bus,44,125,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4379,Strada Statale 19 delle Calabrie - Rende,39.355362,16.242023,bus,90,180,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4380,"Via Leonardo Da Vinci, 69 - Rende",39.353142,16.242353,bus,46,118,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4381,"Via Leonardo Da Vinci, 38 - Rende",39.353322,16.242303,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4382,"Via U. Boccioni,11 - Rende",39.353572,16.238003,bus,27,97,13
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4382,"Via U. Boccioni,11 - Rende",39.353572,16.238003,bus,27,97,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4383,Via Tommaso Campanella - Rende,39.327481,16.198903,bus,9,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4384,Via Tommaso Campanella - Rende,39.327531,16.199083,bus,11,17,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4385,"Via Caduti di Nassirya, 252-298 - Rende",39.327682,16.239923,bus,45,156,24
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4385,"Via Caduti di Nassirya, 252-298 - Rende",39.327682,16.239923,bus,45,156,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4386,"Via Sandro Botticelli, 32 - Rende",39.322662,16.238093,bus,5,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4387,"Via Busento, 29 - Rende",39.326142,16.245183,bus,6,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4388,"Via Crati, 25-30 - Rende",39.326492,16.246783,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4389,"Via Genova, 30 - Rende",39.325542,16.243343,bus,45,153,20
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4389,"Via Genova, 30 - Rende",39.325542,16.243343,bus,45,153,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,439,"Via Prefetto M. Galatà , 3 - Anoia",38.431833,16.095394,bus,13,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4390,"Via Valle del Neto, 3 - Rende",39.327872,16.244533,bus,4,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4391,"Via Kennedy, 104-116 - Rende",39.329102,16.244193,bus,63,177,27
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4391,"Via Kennedy, 104-116 - Rende",39.329102,16.244193,bus,63,177,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4392,"Via Sandro Botticelli, 32 - Rende",39.322732,16.238063,bus,2,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4393,"Strada Statale 19 delle Calabrie, 144 - Rende",39.331292,16.244153,bus,48,110,26
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4394,Via Crati - Rende,39.325332,16.247253,bus,41,117,20
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4393,"Strada Statale 19 delle Calabrie, 144 - Rende",39.331292,16.244153,bus,48,110,11
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4394,Via Crati - Rende,39.325332,16.247253,bus,41,117,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4395,"Via Bari, 47 - Rende",39.322932,16.240063,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4396,"Traversa II Kennedy, 4 - Rende",39.326632,16.244343,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4397,"Via Trieste, 4 - Rende",39.324732,16.244233,bus,1,1,0
@@ -4596,11 +4596,11 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4410,"Via Alessandro Manzo
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4411,"Via Giovanni Boccaccio, 1 - Rende",39.327622,16.207573,bus,18,29,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4412,"Via Michele Molinaro, 31 - Rende",39.327562,16.205223,bus,15,35,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4413,"Via Michele Molinaro, 23-31 - Rende",39.327552,16.205013,bus,18,29,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4414,Via Pietro Bucci - Rende,39.354462,16.224073,bus,39,162,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4415,"Via Alberto Savinio, 9 - Rende",39.359552,16.227793,bus,35,136,26
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4416,Università della Calabria - Arcavacata - Rende,39.356022,16.227353,bus,99,338,28
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4417,"Via Settimio Severo, 83 - Rende",39.365942,16.227243,bus,17,67,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4418,"Via Alberto Savinio, 43 - Rende",39.356672,16.228003,bus,17,67,13
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4414,Via Pietro Bucci - Rende,39.354462,16.224073,bus,39,162,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4415,"Via Alberto Savinio, 9 - Rende",39.359552,16.227793,bus,35,136,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4416,Università della Calabria - Arcavacata - Rende,39.356022,16.227353,bus,99,338,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4417,"Via Settimio Severo, 83 - Rende",39.365942,16.227243,bus,17,67,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4418,"Via Alberto Savinio, 43 - Rende",39.356672,16.228003,bus,17,67,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4419,"Viale dei Giardini, 1H - Rende",39.340152,16.233983,bus,6,14,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,442,"Strada Statale 18 Tirrena Inferiore, 13 - Palmi",38.32979,15.844876,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4420,"Via Roald Amundsen, 7 - Rende",39.358722,16.256453,bus,11,29,0
@@ -4619,13 +4619,13 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4436,"Via Napoleone Bonapa
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4437,"Via Salerno Rosario, 146 - Rende",39.357772,16.211773,bus,10,23,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4438,"Via Salerno Rosario, 212 - Rende",39.356962,16.218003,bus,11,31,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,444,"Strada Statale 18, 516 - Rosarno",38.459167,15.934478,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4440,"Strada Statale 19 delle Calabrie, 5 - Rende",39.338522,16.241843,bus,20,85,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4441,"Via Fratelli Bandiera, 31 - Rende",39.334382,16.239763,bus,10,8,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4442,"Via Resistenza, 176 - Rende",39.337692,16.244133,bus,50,133,26
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4440,"Strada Statale 19 delle Calabrie, 5 - Rende",39.338522,16.241843,bus,20,85,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4441,"Via Fratelli Bandiera, 31 - Rende",39.334382,16.239763,bus,10,8,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4442,"Via Resistenza, 176 - Rende",39.337692,16.244133,bus,50,133,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4443,"Via Repaci, 52 - Rende",39.330292,16.247423,bus,2,5,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4444,"Via Resistenza, 38 - Rende",39.333222,16.244143,bus,39,72,26
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4444,"Via Resistenza, 38 - Rende",39.333222,16.244143,bus,39,72,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4445,"Via Repaci, 18 - Rende",39.338452,16.245453,bus,8,14,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4446,"Via Ciro Menotti, 3 - Rende",39.334902,16.239233,bus,19,59,24
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4446,"Via Ciro Menotti, 3 - Rende",39.334902,16.239233,bus,19,59,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4447,"Via Resistenza, 35 - Rende",39.336472,16.244163,bus,12,83,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4448,Via Don Minzoni - Rende,39.336392,16.241633,bus,14,48,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4449,"Via Londra, 8 - Rende",39.342792,16.240623,bus,2,8,0
@@ -4640,11 +4640,11 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4458,"Via Piemonte, 9 - Re
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4459,"Via Piemonte, 2 - Rende",39.341622,16.230823,bus,4,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4460,"Via Piemonte, 5 - Rende",39.341112,16.228913,bus,4,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4461,Via Buenos Aires - Rende,39.347272,16.240963,bus,3,0,11
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4462,"Via Guglielmo Marconi, 62-68 - Rende",39.353582,16.237793,bus,30,109,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4463,"Via Giuseppe Verdi, 250 - Rende",39.349262,16.244073,bus,28,106,15
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4464,"Strada Statale 19 delle Calabrie, 1111 - Rende",39.349042,16.242493,bus,72,147,25
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4465,"Via Alessandro Volta, 62A - Rende",39.353602,16.243823,bus,49,125,37
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4466,"Via Don Giovanni Minzoni, 147B - Rende",39.331802,16.241483,bus,39,89,24
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4462,"Via Guglielmo Marconi, 62-68 - Rende",39.353582,16.237793,bus,30,109,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4463,"Via Giuseppe Verdi, 250 - Rende",39.349262,16.244073,bus,28,106,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4464,"Strada Statale 19 delle Calabrie, 1111 - Rende",39.349042,16.242493,bus,72,147,12
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4465,"Via Alessandro Volta, 62A - Rende",39.353602,16.243823,bus,49,125,22
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4466,"Via Don Giovanni Minzoni, 147B - Rende",39.331802,16.241483,bus,39,89,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4467,"Via San Chiara, 91-95 - Rende",39.335802,16.252773,bus,2,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4468,Contrada Santa Rosa - Rende,39.343322,16.251773,bus,2,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4469,"Via Giorgio de Chirico, 113 - Rende",39.331682,16.224273,bus,18,29,0
@@ -4653,9 +4653,9 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4471,"Via Giorgio de Chiri
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4472,"Via Giorgio de Chirico, 80-82 - Rende",39.330322,16.221413,bus,18,29,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4473,IIIÂ° Traversa Giorgio De Chirico - Rende,39.330192,16.221273,bus,15,35,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4474,"Via Michele Molinaro, 44 - Rende",39.327482,16.208003,bus,15,35,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4475,"Via Tito Flavio, 70 - Rende",39.364512,16.227253,bus,21,71,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4476,"Via Tito Flavio, 70 - Rende",39.364572,16.227153,bus,18,69,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4478,"Via Settimio Severo, 83 - Rende",39.366042,16.227163,bus,34,130,26
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4475,"Via Tito Flavio, 70 - Rende",39.364512,16.227253,bus,21,71,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4476,"Via Tito Flavio, 70 - Rende",39.364572,16.227153,bus,18,69,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4478,"Via Settimio Severo, 83 - Rende",39.366042,16.227163,bus,34,130,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4479,Via Salerno Rosario - Rende,39.356622,16.225903,bus,17,40,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4480,"Via Cristoforo Colombo, 86 - Rende",39.370722,16.238913,bus,11,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4481,"Strada Statale 19 delle Calabrie, 115 - Rende",39.373632,16.237943,bus,11,19,0
@@ -4761,7 +4761,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4630,Contrada Salituri SP 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4631,"Strada Provinciale 148, 2 - Montegiordano",40.040283,16.570816,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4632,"Strada Provinciale 147, 7 - Canna",40.094734,16.505569,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4633,"Strada Provinciale 270, 8 - Tarsia",39.63562,16.232664,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4634,"Corso Giuseppe Garibaldi, 11 - Cassano all'Ionio",39.784389,16.319107,bus,36,55,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4634,"Corso Giuseppe Garibaldi, 11 - Cassano all'Ionio",39.784389,16.319107,bus,36,55,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4635,"Via Francesco Crispi, 20 - Castroregio",39.992142,16.478302,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4636,Piazzale della Stazione - Castrovillari,39.818871,16.202034,bus,22,32,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4638,"Strada Provinciale 263, 92 - Castrovillari",39.831668,16.248875,bus,5,9,0
@@ -4778,7 +4778,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,465,"Strada Provinciale 1 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4650,Strada Provinciale 263 - Francavilla Marittima,39.811123,16.38615,bus,5,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4651,Strada Provinciale 169 - Cassano all'Ionio,39.769745,16.374084,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4653,"Contrada Lattughelle, 2 - Cassano all'Ionio",39.713844,16.462584,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4654,"Via Sibari, 2a - Cassano all'Ionio",39.780777,16.337957,bus,8,12,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4654,"Via Sibari, 2a - Cassano all'Ionio",39.780777,16.337957,bus,8,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4656,"Via Amerigo Vespucci, 5 - Montegiordano",40.042755,16.534547,bus,4,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4657,"Via Polmo, 22 - Nocara",40.100658,16.479965,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4658,"Via Eraclea, 26 - Nova Siri",40.136105,16.631849,bus,4,6,0
@@ -4849,7 +4849,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,473,MTC Autorità Portuale
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4730,"Corso della Resistenza, 28 - Frascineto",39.833805,16.27244,bus,7,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4731,"Strada Provinciale 263, 10 - Frascineto",39.832127,16.261187,bus,5,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4732,Strada Provinciale 263 - Francavilla Marittima,39.811033,16.38601,bus,7,7,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4733,"Via Sibari, 37 - Cassano all'Ionio",39.7804,16.338571,bus,10,13,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4733,"Via Sibari, 37 - Cassano all'Ionio",39.7804,16.338571,bus,10,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4735,Piana Centrale  - Cerchiara di Calabria,39.816532,16.428857,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4736,Piana Palazzo Via Tesauro - Cerchiara di Calabria,39.824109,16.422331,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4737,Strada Provinciale 159 - Plataci,39.878351,16.444773,bus,1,1,0
@@ -4874,11 +4874,11 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4756,Contrada Salituri SP 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4757,Strada Statale 19 delle Calabrie - Tarsia,39.635682,16.299994,bus,6,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4758,"Contrada Lattughelle, 2 - Cassano all'Ionio",39.713954,16.46224,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4759,Le Caselle - Cassano all'Ionio,39.724401,16.419032,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,476,Via Letterio di Francia - Palmi,38.363877,15.858328,bus,34,41,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,476,Via Letterio di Francia - Palmi,38.363877,15.858328,bus,34,41,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4767,Autostazione Cosenza - Cosenza,39.303572,16.252973,bus,15,35,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,477,"Via G. Berto, 38 - Oppido Mamertina",38.269648,16.009246,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4771,"Viale Trieste, 34 - Cosenza",39.294512,16.254823,bus,7,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4773,"Viale Guglielmo Marconi, 120 - Cosenza",39.31066,16.2447,bus,2,0,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4773,"Viale Guglielmo Marconi, 120 - Cosenza",39.31066,16.2447,bus,2,0,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4777,"Via Panebianco, 161 - Cosenza",39.309822,16.247073,bus,5,25,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4778,"Via Panebianco, 17 - Cosenza",39.30781,16.24729,bus,5,25,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,478,"Strada Provinciale 4, 16 - Feroleto della Chiesa",38.47315,16.077614,bus,4,4,0
@@ -4908,7 +4908,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4854,"Via della Fontana, 1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4857,Via Morroni - Marano Marchesato,39.312751,16.173143,bus,1,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4858,"Via Guanni, 3 - Marano Marchesato",39.312951,16.169073,bus,1,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4859,"Via Tenuti, 17 - Marano Principato",39.295731,16.170933,bus,4,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,486,"via Lia, 23 - Reggio Calabria",38.1261,15.660611,bus,3,6,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,486,"via Lia, 23 - Reggio Calabria",38.1261,15.660611,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4860,"Via Tenuti, 17 - Marano Principato",39.295831,16.168533,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4861,"Via Moretti, 47/b - Marano Principato",39.295761,16.174113,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4862,"Via Annunziata, 149 - Marano Principato",39.299661,16.173943,bus,5,15,0
@@ -4916,7 +4916,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4863,"Strada Provinciale 8
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4864,"Strada Provinciale 86, 1627 - Marano Principato",39.300581,16.174973,bus,3,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4867,"Corso Italia, 194 - Montalto Uffugo",39.432392,16.229883,bus,11,23,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4869,"Via Benedetto Croce, 223 - Montalto Uffugo",39.409992,16.238793,bus,13,25,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,487,"Via Argine Destro Calopinace, 1H - Reggio Calabria",38.101367,15.636479,bus,3,6,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,487,"Via Argine Destro Calopinace, 1H - Reggio Calabria",38.101367,15.636479,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4871,"Via Trieste, 7 - Montalto Uffugo",39.395052,16.237693,bus,15,26,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4876,"Via Trieste, 168 - Montalto Uffugo",39.386432,16.236413,bus,15,27,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4877,Strada Statale 19 delle Calabrie - Montalto Uffugo,39.422982,16.239793,bus,11,23,0
@@ -4957,13 +4957,13 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4922,"Via Atene, 68 - Rend
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4923,"Via Atene, 4 - Rende",39.345412,16.238583,bus,2,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4925,"Via Londra, 6 - Rende",39.343092,16.242053,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4926,Via Giulio Cesare - Rende,39.371102,16.221433,bus,3,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4929,"Via Gioacchino Rossini, 60 - Rende",39.345842,16.242513,bus,47,119,24
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4929,"Via Gioacchino Rossini, 60 - Rende",39.345842,16.242513,bus,47,119,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,493,Via Stazione - Rosarno,38.48907,15.970492,bus,6,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4930,"Strada Statale 19 delle Calabrie, 265 - Rende",39.342452,16.242523,bus,42,114,24
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4930,"Strada Statale 19 delle Calabrie, 265 - Rende",39.342452,16.242523,bus,42,114,11
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,494,"Contrada San Fili, 49 - Melicucco",38.456126,16.033891,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4947,Via Portogallo - Rende,39.344331,16.194113,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4948,Via Salerno Rosario - Rende,39.357612,16.221443,bus,7,17,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4949,"Via Torino, 36 - Rende",39.32465,16.24201,bus,2,0,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4949,"Via Torino, 36 - Rende",39.32465,16.24201,bus,2,0,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,495,"Via Morgeto, 113 - San Giorgio Morgeto",38.386727,16.104923,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4951,"Via della Chiesa, 2 - Rende",39.35719,16.207005,bus,12,27,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,4952,"Via della Chiesa, 32 - Rende",39.357811,16.209083,bus,7,17,0
@@ -5002,27 +5002,27 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5006,Via Fratelli Bandiera
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5007,"Via Michele Bianchi, 3 - Belmonte Calabro",39.160836,16.079219,bus,4,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5008,"Piazza Giovanni Grossi, 49 - Belvedere Marittimo",39.62198,15.85093,bus,11,18,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5009,"Piazza Amellino, 14 - Belvedere Marittimo",39.61815,15.86275,bus,17,28,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5010,Strada Statale 18 Tirrena Inferiore - Acquappesa,39.496994,15.950916,bus,15,28,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5010,Strada Statale 18 Tirrena Inferiore - Acquappesa,39.496994,15.950916,bus,15,28,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5011,"Via Nazionale, 200 - Tortora",39.920206,15.770258,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5012,"Via Benedetto Croce, 29 - Belmonte Calabro",39.15935,16.06888,bus,21,27,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5013,Strada Statale 18 Tirrena Inferiore - Belvedere Marittimo,39.618085,15.857327,bus,16,31,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5013,Strada Statale 18 Tirrena Inferiore - Belvedere Marittimo,39.618085,15.857327,bus,16,31,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5015,"Corso Italia, 8 - Amantea",39.067506,16.092533,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5016,"Contrada Fontana, 3 - Castiglione Cosentino",39.367702,16.271384,bus,2,16,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5017,"Via Vittorio Veneto, 3 - Diamante",39.71753,15.8116,bus,35,46,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5018,"Strada Statale 18 Tirrena Inferiore, 79 - Bonifati",39.569619,15.872811,bus,13,26,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5017,"Via Vittorio Veneto, 3 - Diamante",39.71753,15.8116,bus,35,46,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5018,"Strada Statale 18 Tirrena Inferiore, 79 - Bonifati",39.569619,15.872811,bus,13,26,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5019,"Via Umberto Nobile, 36 - Rende",39.354393,16.247128,bus,10,24,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,502,"Piazza Municipio, 1 - Africo",38.051427,16.1348,bus,1,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5020,Strada Statale 18 Tirrena Inferiore - Diamante,39.6785,15.82313,bus,16,29,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5020,Strada Statale 18 Tirrena Inferiore - Diamante,39.6785,15.82313,bus,16,29,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5021,Strada Statale 18 Tirrena Inferiore - Fiumefreddo Bruzio,39.240264,16.06065,bus,15,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5022,Strada Provinciale 14 - Buonvicino,39.684862,15.863657,bus,4,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5023,"Via Umberto Nobile, 20 - Rende",39.357319,16.245123,bus,5,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5024,"Strada Statale 18 Tirrena Inferiore, 11 - Acquappesa",39.482114,15.959491,bus,15,28,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5024,"Strada Statale 18 Tirrena Inferiore, 11 - Acquappesa",39.482114,15.959491,bus,15,28,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5025,"Strada Provinciale 14, 20 - Buonvicino",39.67877,15.84103,bus,4,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5026,Strada Statale  585 - Trecchina,40.037333,15.800842,bus,7,16,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5027,"Strada Provinciale 48, 50 - Lago",39.163368,16.133316,bus,8,22,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5028,Strada Provinciale 11 - Diamante,39.718255,15.815291,bus,5,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,503,Via Amendolea - Condofuri,37.988705,15.892781,bus,3,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5030,Strada Statale 18 Tirrena Inferiore - Fuscaldo,39.417006,16.01175,bus,14,27,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5030,Strada Statale 18 Tirrena Inferiore - Fuscaldo,39.417006,16.01175,bus,14,27,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5031,Strada Provinciale 257 - Carolei,39.23872,16.21438,bus,17,26,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5034,Viale della Resistenza - Rovito,39.297572,16.303186,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5037,Strada Statale 18 Tirrena Inferiore - San Lucido,39.303558,16.052831,bus,4,4,0
@@ -5038,7 +5038,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5045,"Via Nazionale, 57 - 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5047,"Strada Provinciale 234, 25 - Zumpano",39.335435,16.260612,bus,6,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5048,Strada Provinciale 232 - Rovito,39.298625,16.300981,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5049,"Via Vittoria, 29 - Buonvicino",39.689517,15.884042,bus,4,9,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,505,"Corso Giosuà¨ Carducci, 170 - Ardore",38.175804,16.207052,bus,41,42,5
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,505,"Corso Giosuà¨ Carducci, 170 - Ardore",38.175804,16.207052,bus,41,42,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5050,"Strada Provinciale 229, 12 - Castiglione Cosentino",39.354561,16.265477,bus,9,17,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5051,Strada Statale 18 Tirrena Inferiore - Belmonte Calabro,39.183921,16.064887,bus,6,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5052,"Corso Italia, 8 - Amantea",39.067545,16.09261,bus,14,10,0
@@ -5073,7 +5073,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,508,"Strada Provinciale 2,
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5080,Piazza della Riforma - Cosenza,39.29222,16.25103,bus,31,63,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5081,"Viale Giacomo Mancini, 260/c - Cosenza",39.316436,16.252486,bus,6,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5083,"Viale Giacomo Mancini, 750 - Cosenza",39.309562,16.253976,bus,6,12,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5086,Autostazione Cosenza - Cosenza,39.304035,16.253417,bus,79,145,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5086,Autostazione Cosenza - Cosenza,39.304035,16.253417,bus,79,145,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5087,"Via Panoramica, 79 - Diamante",39.685534,15.823596,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5088,"Via Panoramica, 79 - Diamante",39.68335,15.82353,bus,27,30,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5089,"Via Preti M., 19-21 - Diamante",39.67838,15.82077,bus,13,18,0
@@ -5083,7 +5083,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5091,Via Terrati - Lago,39
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5092,Via Terrati - Lago,39.133905,16.143215,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5093,"Via Maggiore Alfonso Vaccari, 105 - Fuscaldo",39.409858,16.013381,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5094,Largo Stazione - Grisolia,39.7396,15.82138,bus,5,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5096,"Strada Provinciale 34, 79 - Guardia Piemontese",39.463628,15.980279,bus,15,28,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5096,"Strada Provinciale 34, 79 - Guardia Piemontese",39.463628,15.980279,bus,15,28,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5099,"Via Pittore Pasquale Mazzotti, 12 - Lago",39.166974,16.149216,bus,14,17,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,51,Svincolo Caselle A2 Mediterranea - Tarsia,39.625273,16.225174,bus,16,20,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,510,"Strada Provinciale 2, 20 - Benestare",38.183334,16.13463,bus,4,5,0
@@ -5104,7 +5104,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5116,"Strada Provinciale 2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5117,"Strada Provinciale 12, 20 - Maiera",39.7124,15.84778,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5118,"Strada Provinciale 1, 26 - Praia a Mare",39.879528,15.788512,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5119,Strada Provinciale 1 - Praia a Mare,39.870145,15.790774,bus,11,11,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,512,"Via Cristoforo Colombo, 115 - Bianco",38.089137,16.152871,bus,27,26,7
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,512,"Via Cristoforo Colombo, 115 - Bianco",38.089137,16.152871,bus,27,26,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5120,"Contrada Fontana, 28 - Castiglione Cosentino",39.367848,16.274611,bus,11,25,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5121,"Contrada Rocca, 95 - Belvedere Marittimo",39.63033,15.87228,bus,6,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5122,Via Lova - Carolei,39.2752,16.22282,bus,17,25,0
@@ -5152,17 +5152,17 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5161,"Via Due Forni, 22 - 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5162,"Via Due Forni, 33 - San Pietro in Guarano",39.337581,16.267753,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5163,"Strada Provinciale 40, 12 - Paola",39.384364,16.02205,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5164,"Viale Ippocrate, 57 - Paola",39.353946,16.043226,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5165,"Via Francesco Miceli Picardi, 12 - Paola",39.359356,16.043808,bus,4,14,8
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5165,"Via Francesco Miceli Picardi, 12 - Paola",39.359356,16.043808,bus,4,14,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5166,"Via San Agata Soprana, 22-24 - Paola",39.3644,16.029939,bus,3,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5167,"Via Nazionale, 71 - Paola",39.362247,16.039431,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5168,"Strada Provinciale 37, 9 - Paola",39.359091,16.041054,bus,8,7,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5169,Via Fiume Tacina - Paola,39.378847,16.024924,bus,5,6,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5170,Piazzale Antonio Bandiera - Paola,39.359572,16.033448,bus,9,19,8
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5169,Via Fiume Tacina - Paola,39.378847,16.024924,bus,5,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5170,Piazzale Antonio Bandiera - Paola,39.359572,16.033448,bus,9,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5172,"Via Nazionale, 159 - Paola",39.365161,16.042001,bus,3,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5173,Università della Calabria - Arcavacata - Rende,39.355895,16.227261,bus,27,36,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5173,Università della Calabria - Arcavacata - Rende,39.355895,16.227261,bus,27,36,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5175,"Via Salvo D' Acquisto, 8 - Maratea",39.995815,15.72177,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5176,"Via Filippo Giuliani, 1 - San Lucido",39.30763,16.05,bus,8,7,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5178,"Strada Provinciale 37, 9 - Paola",39.359091,16.041054,bus,3,12,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5178,"Strada Provinciale 37, 9 - Paola",39.359091,16.041054,bus,3,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5179,"Via San Sofia, 1 - Grisolia",39.7243,15.85273,bus,7,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,518,Contrada Canale - Benestare,38.175097,16.126211,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5180,"Piazza San Marco, 12 - Cetraro",39.510783,15.940236,bus,2,9,0
@@ -5171,7 +5171,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5182,"Strada Provinciale 2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5183,"Strada Provinciale 234, 25 - Castiglione Cosentino",39.361842,16.262378,bus,2,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5184,Via Lungo Crati Gergeri - Cosenza,39.294558,16.259936,bus,8,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5185,"Via P. Longo, 46 - Praia a Mare",39.899956,15.7789,bus,26,31,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5186,"Via Aieta, 8 - Praia a Mare",39.900205,15.779233,bus,24,42,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5186,"Via Aieta, 8 - Praia a Mare",39.900205,15.779233,bus,24,42,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5187,"Via Roma, 8 - Praia a Mare",39.89598,15.77995,bus,8,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5188,"Localita Santo Stefano, 22 - Praia a Mare",39.919328,15.779425,bus,11,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5189,Via delle Industrie - Praia a Mare,39.907133,15.778272,bus,22,29,0
@@ -5180,41 +5180,41 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5191,"Via Surani, 96 - Cas
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5192,Strada Statale  585 - Trecchina,40.034289,15.805039,bus,7,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5193,"Viale Europa, 2 - Zumpano",39.304569,16.288611,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5195,Strada Statale 18 Tirrena Inferiore - Paola,39.356576,16.045442,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5196,"Strada Statale 18 Tirrena Inferiore, 38 - Paola",39.36879,16.040686,bus,24,33,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5196,"Strada Statale 18 Tirrena Inferiore, 38 - Paola",39.36879,16.040686,bus,24,33,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5197,"Strada Statale 107 Silana Crotonese, 1 - Paola",39.35615,16.04708,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5198,Strada Statale 107 Silana Crotonese - San Fili,39.33625,16.13753,bus,25,34,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5198,Strada Statale 107 Silana Crotonese - San Fili,39.33625,16.13753,bus,25,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5199,"Via Guglielmo Marconi, 154 - Rende",39.35043,16.2226,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,52,"Via Guglielmo Marconi, 83-85 - Rende",39.353501,16.237622,bus,16,20,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,520,"Contrada San Antonio, 57B - Gioiosa Ionica",38.340486,16.285248,bus,4,5,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5200,"Strada Statale 107 Silana Crotonese, 400 - Rende",39.3466,16.1936,bus,25,34,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5200,"Strada Statale 107 Silana Crotonese, 400 - Rende",39.3466,16.1936,bus,25,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5201,Strada Statale 107 Silana Crotonese - Zumpano,39.299445,16.287728,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5202,"Strada Statale 107 Silana Crotonese, 23 - Paola",39.349375,16.050822,bus,6,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5203,"Via Soluzzo Cavalcanti, 2 - Cosenza",39.294713,16.267067,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5204,"Contrada Piano delle Donne, 2 - Belvedere Marittimo",39.660112,15.836203,bus,5,9,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5208,Strada Statale 18 Tirrena Inferiore - Fuscaldo,39.41322,16.01443,bus,17,30,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5208,Strada Statale 18 Tirrena Inferiore - Fuscaldo,39.41322,16.01443,bus,17,30,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5209,"Strada Provinciale 39, 21 - Amantea",39.15007,16.06592,bus,8,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,521,Strada Provinciale 1 di Gioia Tauro e Locri - Gerace,38.279625,16.207035,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5210,Corso Mediterraneo - Scalea,39.787305,15.794588,bus,26,38,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5211,"Strada Provinciale 39, 41 - Longobardi",39.21122,16.06563,bus,6,10,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5212,Strada Statale 18 Tirrena Inferiore - San Nicola Arcella,39.84078,15.7955,bus,24,44,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5213,"Strada Statale 18 Tirrena Inferiore, 55 - Sangineto",39.5883,15.86967,bus,13,26,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5216,Strada Statale 18 Tirrena Inferiore - Tortora,39.918244,15.775225,bus,21,33,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5212,Strada Statale 18 Tirrena Inferiore - San Nicola Arcella,39.84078,15.7955,bus,24,44,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5213,"Strada Statale 18 Tirrena Inferiore, 55 - Sangineto",39.5883,15.86967,bus,13,26,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5216,Strada Statale 18 Tirrena Inferiore - Tortora,39.918244,15.775225,bus,21,33,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5218,"Via Panoramica, 79 - Diamante",39.6847,15.819874,bus,6,12,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5219,Viale Giuseppe Garibaldi - Rende,39.33265,16.2391,bus,25,34,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5219,Viale Giuseppe Garibaldi - Rende,39.33265,16.2391,bus,25,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,522,"Strada Provinciale 2dir, 13a - Benestare",38.147179,16.14361,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5220,Strada Statale 18 Tirrena Inferiore - Cetraro,39.53022,15.92245,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5221,"Strada Statale 18 Tirrena Inferiore, 12 - Paola",39.382836,16.027405,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5222,"Strada Statale 18 Tirrena Inferiore, 254 - Belvedere Marittimo",39.64338,15.84042,bus,5,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5223,Strada Statale 18 Tirrena Inferiore - Fiumefreddo Bruzio,39.23078,16.0602,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5224,"Corso del Tirreno, 187 - Santa Maria del Cedro",39.75293,15.8048,bus,33,45,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5225,Via Variante - Grisolia,39.73567,15.80913,bus,32,43,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5224,"Corso del Tirreno, 187 - Santa Maria del Cedro",39.75293,15.8048,bus,33,45,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5225,Via Variante - Grisolia,39.73567,15.80913,bus,32,43,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5226,Strada Statale 18 Tirrena Inferiore - Longobardi,39.204643,16.06228,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5227,"Corso Mediterraneo, 427 - Scalea",39.80455,15.79063,bus,21,34,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5227,"Corso Mediterraneo, 427 - Scalea",39.80455,15.79063,bus,21,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5228,"Strada Statale 18 Tirrena Inferiore, 30 - San Lucido",39.31382,16.05305,bus,7,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,523,Contrada Gabelluccia - Careri,38.168291,16.106568,bus,10,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5231,"Via Pollella, 1444 - San Lucido",39.31893,16.05077,bus,8,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5232,"Via Nazionale, 11 - Fiumefreddo Bruzio",39.24495,16.06278,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5233,"Strada Statale 18 Tirrena Inferiore, 25 - Cetraro",39.512606,15.941999,bus,15,28,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5233,"Strada Statale 18 Tirrena Inferiore, 25 - Cetraro",39.512606,15.941999,bus,15,28,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5235,Viale Giuseppe Garibaldi - Rende,39.330983,16.245456,bus,6,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5236,"Via Valle del Neto, 7 - Rende",39.328131,16.244571,bus,6,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5237,"Via Vignale, 4 - San Pietro in Guarano",39.340483,16.304587,bus,13,23,0
@@ -5322,12 +5322,12 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,541,Strada Provinciale 1 d
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5410,Contrada Serralonga - Acri,39.509557,16.440015,bus,4,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5411,"Strada Provinciale 184, 18 - Acri",39.512171,16.441224,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5415,Via  Fontanelle - Corigliano Calabro,39.625421,16.511944,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5418,Strada statale  106 Jonica - Corigliano Calabro,39.611924,16.626753,bus,22,19,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5418,Strada statale  106 Jonica - Corigliano Calabro,39.611924,16.626753,bus,22,19,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,542,"Strada Provinciale 72, 42 - Bovalino",38.134266,16.136271,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5420,"Contrada  Petraro, 100 - Rossano",39.592501,16.594128,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5424,"Piazza  dei Caduti, 38 - Caloveto",39.505726,16.759671,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5427,"Strada provinciale 256, 20 - Spezzano della Sila",39.339908,16.446898,bus,6,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5428,"Strada statale  106bis, 529 - Corigliano Calabro",39.663586,16.449993,bus,27,22,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5428,"Strada statale  106bis, 529 - Corigliano Calabro",39.663586,16.449993,bus,27,22,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5430,"Strada statale  106bis, 6 - Corigliano Calabro",39.666183,16.432475,bus,3,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5432,Strada statale 106 - Cariati,39.49618,16.953294,bus,10,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5435,Castellano - Santa Sofia D'epiro,39.567921,16.285614,bus,3,4,0
@@ -5358,7 +5358,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5476,"Conttada Sant'Angelo
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5477,Contrada Costa - Corigliano Calabro,39.579474,16.495395,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5478,Strada statale 106 - Rossano,39.607496,16.749243,bus,14,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5479,"Strada statale 177, 12 - Longobucco",39.423138,16.560114,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,548,"Via Sant'Elena, 105 - Bovalino",38.154736,16.18721,bus,28,29,9
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,548,"Via Sant'Elena, 105 - Bovalino",38.154736,16.18721,bus,28,29,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5480,Strada Provinciale 187 Contrada Migliuri - Corigliano Calabro,39.569056,16.526343,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5481,Strada statale 177 - Longobucco,39.464643,16.651705,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5482,"Contrada  Montagnola, 38 - Acri",39.499144,16.418324,bus,2,2,0
@@ -5366,7 +5366,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5483,Strada statale 106 - 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5484,"Contrada Succiommo, 47 - Bisignano",39.501072,16.257228,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5485,"Strada statale 107, 22 - San Giovanni in Fiore",39.278562,16.669332,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5486,"Strada statale 177, 2 - Longobucco",39.489051,16.696815,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5489,"Strada statale  106r, 35 - Corigliano Calabro",39.635619,16.548552,bus,21,18,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5489,"Strada statale  106r, 35 - Corigliano Calabro",39.635619,16.548552,bus,21,18,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,549,"Via Fratelli Bandiera, 68 - Bovalino",38.150243,16.174763,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5490,Via Rio Seccagno - Bisignano,39.496706,16.269731,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5491,Strada Provinciale 237 Fravitta - Bisignano,39.546969,16.293788,bus,3,3,0
@@ -5420,7 +5420,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5557,"Via  Lungo Strada, 1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,556,"Via Ettaro, 47 - Brancaleone",37.972964,16.094468,bus,1,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5560,Strada Provinciale 186 - San Giorgio Albanese,39.583891,16.452799,bus,6,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5567,"Via  Panoramica, 11 - San Giovanni in Fiore",39.256812,16.697488,bus,6,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,557,"Strada Statale 106 Jonica, 49 - Brancaleone",37.965896,16.103127,bus,32,29,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,557,"Strada Statale 106 Jonica, 49 - Brancaleone",37.965896,16.103127,bus,32,29,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5570,"Strada statale  106 Jonica, 38 - Corigliano Calabro",39.619129,16.588646,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5572,"Via  Monsignor Armando Fares, 16 - Catanzaro",38.888528,16.595403,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5574,"Via  Giacomo Matteotti, 14 - Santa Sofia D'epiro",39.546858,16.329838,bus,7,8,0
@@ -5430,15 +5430,15 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,558,"Via Camillo Benso Con
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5585,Strada Statale 19 delle Calabrie - Rende,39.355354,16.243632,bus,29,36,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5586,Università della Calabria - Arcavacata - Rende,39.353085,16.242311,bus,1,0,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5587,"Via  Guglielmo Marconi, 117 - Rende",39.353556,16.237579,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5588,"Via  Nazionale, 6 - Corigliano Calabro",39.624319,16.516171,bus,38,33,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5588,"Via  Nazionale, 6 - Corigliano Calabro",39.624319,16.516171,bus,38,33,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,559,"Via Camillo Benso Conte di Cavour, 67 - Bruzzano Zeffirio",38.013058,16.08153,bus,1,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5591,Via  Nazionale - Corigliano Calabro,39.632584,16.506926,bus,19,15,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5591,Via  Nazionale - Corigliano Calabro,39.632584,16.506926,bus,19,15,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5592,Via  San Francesco D'Assisi - Corigliano Calabro,39.63032,16.516708,bus,8,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5598,"Via  Nazionale, 3 - Corigliano Calabro",39.631635,16.508487,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,56,"Via Giustino Fortunato, 56 - Belvedere Marittimo",39.62373,15.848843,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,560,Contrada Filici_C - Benestare,38.139569,16.127214,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5601,Via  Josemaria Escrivà  - Rossano,39.598781,16.642844,bus,6,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5602,"Piazza  Leonardo da Vinci, 20 - Rossano",39.602717,16.64076,bus,33,29,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5602,"Piazza  Leonardo da Vinci, 20 - Rossano",39.602717,16.64076,bus,33,29,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5603,"Via  Torre Pisani, 29 - Rossano",39.597004,16.632541,bus,18,16,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5604,"Via  Stazione, 11 - Montalto Uffugo",39.4401,16.244884,bus,14,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5610,Via  Archimede - Corigliano Calabro,39.648466,16.552762,bus,3,4,0
@@ -5446,7 +5446,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5613,"Via  Provinciale, 3 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5614,Strada statale 177 - Spezzano della Sila,39.384605,16.547044,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5615,Strada Provinciale 234 Sellitte - Luzzi,39.509427,16.243443,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5617,"Strada provinciale 19, 49 - Montalto Uffugo",39.384445,16.234331,bus,10,12,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5618,Piazza XV Agosto - Cassano allo Ionio,39.749221,16.456103,bus,11,11,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5618,Piazza XV Agosto - Cassano allo Ionio,39.749221,16.456103,bus,11,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5619,Contrada  Sofferetti - San Demetrio corone,39.577495,16.393563,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,562,"Strada Provinciale 2dir, 5a - Bovalino",38.142892,16.158671,bus,15,16,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5620,Contrada Soverano - Bisignano,39.540274,16.25288,bus,6,7,0
@@ -5468,7 +5468,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,564,Contrada Canale - Bene
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5641,"Via  Erodoto, 141 - Corigliano Calabro",39.695968,16.472407,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5643,"Strada statale  106r, 37 - Corigliano Calabro",39.661889,16.512805,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5644,"Strada statale  106r, 37 - Corigliano Calabro",39.677015,16.508073,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5645,"Contrada  Toscano Iole, 1 - Rossano",39.626125,16.577504,bus,18,15,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5645,"Contrada  Toscano Iole, 1 - Rossano",39.626125,16.577504,bus,18,15,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5646,"Via  dei Mulini, 150 - Vaccarizzo albanese",39.585226,16.433082,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5647,"Conttada Sant'Angelo, 150 - Acri",39.539916,16.401289,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5648,Pagania di Vallonecupo - Acri,39.561527,16.396053,bus,4,4,0
@@ -5476,7 +5476,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5651,"Strada statale 106, 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5653,"Strada statale  108bis, 43 - Aprigliano",39.219606,16.449579,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5655,"Strada provinciale 186, 97-99, strada statale 106 - San Giorgio albanese",39.647963,16.474285,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5656,"Strada provinciale 186, 97-99 - San Giorgio albanese",39.619434,16.461515,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,566,Galati_B - Brancaleone,37.930965,16.067341,bus,12,11,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,566,Galati_B - Brancaleone,37.930965,16.067341,bus,12,11,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5661,"Via Giuseppe Verdi,47 - Paludi",39.53012,16.682785,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5662,Strada Provinciale 250 - Corno Cherubini - Paludi,39.549999,16.685206,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5663,Strada Provinciale 191 - Corno Cherubini - Rossano,39.565412,16.69643,bus,1,1,0
@@ -5485,8 +5485,8 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5665,Policlinico Universit
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5667,"Via Margherita,54 - Corigliano Calabro",39.597681,16.519387,bus,16,14,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5669,Via Corsi - Cassano allo Ionio,39.721255,16.448825,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5670,Strada Statale 19 delle Calabrie - Tarsia,39.610442,16.275131,bus,2,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5673,"Contrada Amarelli, 13 - Rossano",39.611506,16.628714,bus,24,21,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5674,"Strada Statale 106 Jonica, 23 - Corigliano Calabro",39.662744,16.450631,bus,25,21,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5673,"Contrada Amarelli, 13 - Rossano",39.611506,16.628714,bus,24,21,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5674,"Strada Statale 106 Jonica, 23 - Corigliano Calabro",39.662744,16.450631,bus,25,21,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5676,"Strada Statale 106 Jonica, 285 - Corigliano Calabro",39.609633,16.516503,bus,10,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5677,"Strada Statale 106 Jonica, 27 - Corigliano Calabro",39.601944,16.513872,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5681,Strada Statale 106 Jonica - Corigliano Calabro,39.598867,16.548208,bus,3,3,0
@@ -5494,21 +5494,21 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5682,"Strada Statale 106 J
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5683,"Strada Statale 106 Jonica, 123 - Rossano",39.606453,16.571781,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5685,"Strada Provinciale 252, 7 - San Demetrio Corone",39.640975,16.385306,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5687,"Via Monsignor Armando Fares, 20 - Catanzaro",38.887728,16.594531,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5688,"Via Nazionale, 375/b - Corigliano Calabro",39.632472,16.506969,bus,33,28,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5689,"Piazza Leonardo da Vinci, 1 - Rossano",39.6026,16.640789,bus,32,28,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5688,"Via Nazionale, 375/b - Corigliano Calabro",39.632472,16.506969,bus,33,28,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5689,"Piazza Leonardo da Vinci, 1 - Rossano",39.6026,16.640789,bus,32,28,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,569,Careri Piazza La Cava_D - Careri,38.176462,16.114825,bus,7,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5690,"Via Torre Pisani, 9 - Rossano",39.597256,16.632292,bus,4,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5691,Strada Statale 19 delle Calabrie - Montalto Uffugo,39.422892,16.240128,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5692,"Via Caroianni, 6 - Tarsia",39.62005,16.272775,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5693,Strada Provinciale 270 - Spezzano Albanese,39.690953,16.293556,bus,11,9,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5694,"Strada Provinciale 252, 172-174 - Terranova da Sibari",39.657881,16.340511,bus,3,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5695,Contrada Toscano Iole - Rossano,39.6264,16.577447,bus,20,17,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5695,Contrada Toscano Iole - Rossano,39.6264,16.577447,bus,20,17,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5696,"Strada Statale 106 Jonica, 4 - Corigliano Calabro",39.643103,16.48545,bus,26,22,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5699,Strada Provinciale 186 - Corigliano Calabro,39.647875,16.474314,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,57,"Piazza Amellino, 14 - Belvedere Marittimo",39.617906,15.862667,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5703,"Strada Provinciale 186, 35 - San Giorgio Albanese",39.619434,16.461515,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,571,"Strada Provinciale 92, 15 - Stignano",38.382489,16.477226,bus,3,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5710,"Via Nazionale, 375/b - Corigliano Calabro",39.632472,16.506969,bus,19,17,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5710,"Via Nazionale, 375/b - Corigliano Calabro",39.632472,16.506969,bus,19,17,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5712,Strada Provinciale 252 - Terranova da Sibari,39.655947,16.408847,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5718,Via Lago Baical - Corigliano Calabro,39.700697,16.425228,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,572,"Strada Provinciale 92, 15 - Placanica",38.409952,16.452857,bus,3,5,0
@@ -5520,15 +5520,15 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,573,Strada Statale 501 - G
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5734,Strada Statale 106 Jonica - Corigliano-Rossano,39.652539,16.461389,bus,17,15,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5738,Piazza Montenero - Catanzaro,38.916322,16.584375,bus,8,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5740,"Strada Statale 106 Jonica, 27 - Corigliano-Rossano",39.601944,16.513872,bus,10,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5741,Strada Statale 106 radd Jonica - Corigliano-Rossano,39.634822,16.549725,bus,23,20,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5742,Policlinico Università Germaneto - Catanzaro,38.868093,16.577324,bus,38,19,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5741,Strada Statale 106 radd Jonica - Corigliano-Rossano,39.634822,16.549725,bus,23,20,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5742,Policlinico Università Germaneto - Catanzaro,38.868093,16.577324,bus,38,19,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5748,Contrada Sant'Irene - Corigliano-Rossano,39.618264,16.592308,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,575,"Via John Fitzgerald Kennedy, 11 - Nardodipace",38.441903,16.294555,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5752,"Via Torre Pisani, 9 - Rossano",39.597256,16.632292,bus,10,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5753,Strada Statale 19 delle Calabrie - Montalto Uffugo,39.422892,16.240128,bus,5,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5759,"Strada Provinciale 186, 96 - Acri",39.53655,16.449036,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5774,Strada Provinciale 178 - Corigliano-Rossano,39.698314,16.452017,bus,5,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,578,"Via Peripoli, 68 - Condofuri",37.928971,15.874631,bus,18,17,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,578,"Via Peripoli, 68 - Condofuri",37.928971,15.874631,bus,18,17,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5782,"Via Foresta, 71 - Forestella",39.491208,16.274361,bus,7,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5783,"BV.LUZZI - Contrada San Giuliano, 16 - Luzzi",39.453864,16.262934,bus,12,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5785,"BV.MONTALTO ROSE - Strada Provinciale 241, 15 -",39.400839,16.236522,bus,3,3,0
@@ -5569,7 +5569,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5823,"PONTE CESIRA R - Con
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5824,"Strada Provinciale 234, 27 - Bisignano",39.513823,16.24734,bus,8,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5825,"Strada Provinciale 239, 101 - Bisignano",39.518512,16.245237,bus,4,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5827,Strada Statale 534 di Cammarata e degli Stombi - Cassano allo Ionio,39.723355,16.365058,bus,3,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5828,Piazza XV Agosto - Cassano allo Ionio,39.749247,16.45596,bus,7,7,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5828,Piazza XV Agosto - Cassano allo Ionio,39.749247,16.45596,bus,7,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5829,Strada Statale 19 delle Calabrie - Castrovillari,39.727148,16.274166,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,583,Strada Statale 106 Jonica - Casignana,38.119011,16.158681,bus,10,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5830,Strada Statale 106 radd Jonica - Corigliano Calabro,39.677023,16.507622,bus,1,1,0
@@ -5637,10 +5637,10 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,590,"Contrada Esopo, 23A -
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5900,"Via Vincenzo de Filippis, 2 - Catanzaro",38.902836,16.582624,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5903,Regione Calabria (Cittadella) Germaneto - Catanzaro,38.86117,16.571922,bus,9,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5904,Policlinico Università Germaneto - Catanzaro,38.868198,16.57706,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5905,"Via Pietro De Crescenzi,2 - Rende",39.351712,16.222833,bus,39,162,13
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5905,"Via Pietro De Crescenzi,2 - Rende",39.351712,16.222833,bus,39,162,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,5908,"Corso Antonio Gramsci, 13 - Rende",39.336972,16.242593,bus,7,53,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,591,"Via Vittorio Veneto, 97 - Fabrizia",38.484671,16.299635,bus,3,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,592,"Via Giacomo Matteotti, 39 - Ferruzzano",38.017786,16.132923,bus,20,21,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,592,"Via Giacomo Matteotti, 39 - Ferruzzano",38.017786,16.132923,bus,20,21,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,593,Via Aurora - Ferruzzano,38.03834,16.087654,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,595,Strada Provinciale 98 - Placanica,38.430637,16.453423,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,596,"Strada Provinciale 1 di Gioia Tauro e Locri, 11 - Gerace",38.306557,16.177576,bus,3,3,0
@@ -5663,33 +5663,33 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,609,Strada Provinciale 2 -
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,61,"Via Giustino Fortunato, 220 - Belvedere Marittimo",39.629963,15.844699,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,610,Strada Provinciale 2 - Plati,38.202673,16.071144,bus,7,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,611,"Contrada Torre, 1 - Portigliola",38.208503,16.225419,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,612,"Via Peripoli, 136 - Condofuri",37.927424,15.866804,bus,8,8,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,612,"Via Peripoli, 136 - Condofuri",37.927424,15.866804,bus,8,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,613,"Viale I Maggio, 93 - Locri",38.230289,16.260939,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6150,"Piazza Municipio, 1 - Africo",38.051421,16.134838,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6155,"Via Provinciale, 10 - Africo",38.053277,16.1392,bus,14,13,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6155,"Via Provinciale, 10 - Africo",38.053277,16.1392,bus,14,13,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,616,"Strada Statale 106 Jonica, 61-69 - Locri",38.227905,16.259067,bus,9,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6162,"Via Nazionale Archi, 75 - Reggio di Calabria",38.148416,15.660408,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6163,"Largo Immacolata, 73 - Ardore",38.191496,16.168625,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6164,"Corso Giosuà¨ Carducci, 172 - Ardore",38.175829,16.206856,bus,44,44,5
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6164,"Corso Giosuà¨ Carducci, 172 - Ardore",38.175829,16.206856,bus,44,44,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6165,"E90, 127 - Ardore",38.18108,16.212207,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6166,"Piazza Umberto I, 5 - Ardore",38.192933,16.165912,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6167,"Strada Provinciale per Ardore Superiore, 20 - Ardore",38.18442,16.183634,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6169,"Viale delle Rimembranze, 160SCALA B - Gioiosa Ionica",38.323217,16.296501,bus,18,18,8
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6169,"Viale delle Rimembranze, 160SCALA B - Gioiosa Ionica",38.323217,16.296501,bus,18,18,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,617,"Via Giacomo Matteotti, 105 - Locri",38.236229,16.26412,bus,34,36,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6170,Strada Statale  682 - Gioiosa Ionica,38.322858,16.29601,bus,15,14,5
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6172,"Strada Provinciale 5, 124 - Mammola",38.359559,16.238889,bus,15,14,5
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6174,"Via Nazionale, 44 - Badolato",38.572115,16.566886,bus,43,34,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6170,Strada Statale  682 - Gioiosa Ionica,38.322858,16.29601,bus,15,14,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6172,"Strada Provinciale 5, 124 - Mammola",38.359559,16.238889,bus,15,14,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6174,"Via Nazionale, 44 - Badolato",38.572115,16.566886,bus,43,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6176,Via Provinciale - Badolato,38.568783,16.523237,bus,2,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6177,"Via Provinciale, 64 - Badolato",38.568357,16.521743,bus,6,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,618,Strada Provinciale 1 di Gioia Tauro e Locri - Locri,38.234775,16.245465,bus,7,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6180,"Strada Statale 106 Jonica, 150 - Bianco",38.087698,16.15222,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6181,"Via Cristoforo Colombo, 116 - Bianco",38.089441,16.152827,bus,37,40,5
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6181,"Via Cristoforo Colombo, 116 - Bianco",38.089441,16.152827,bus,37,40,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6182,"Via Marasà , 16 - Ardore",38.171648,16.19907,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6183,"E90, 13 - Ardore",38.184783,16.215885,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6184,"Via Ariella, 21 - Ardore",38.203794,16.178859,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6185,"Via Ariella, 21 - Ardore",38.203705,16.178867,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6187,Bivio S.S. 106 Jonica per Camini - Pensilina - Camini,38.416491,16.559725,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,619,"E90, 59 - Locri",38.234908,16.264996,bus,68,76,10
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,619,"E90, 59 - Locri",38.234908,16.264996,bus,68,76,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6191,"Via Rione Cacia, 126 - Cimina",38.242239,16.141563,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6192,Bivio Cirella_C - Plati,38.225423,16.107316,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6193,"Via Maresciallo Iannì, 20 - San Lorenzo",38.015676,15.83769,bus,6,11,0
@@ -5698,36 +5698,36 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6195,"Contrada Favaco, 2 -
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6196,Via Aguglia I - Caulonia,38.351206,16.477439,bus,5,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6197,"Strada Statale 106 Jonica, 16 - Caulonia",38.351385,16.477858,bus,6,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6198,"E90, 61 - Motta San Giovanni",37.981824,15.656748,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6199,"Strada Provinciale 9, 18 - Stilo",38.470938,16.481049,bus,15,14,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6199,"Strada Provinciale 9, 18 - Stilo",38.470938,16.481049,bus,15,14,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,62,"Viale Giovanni Grossi, 1 - Belvedere Marittimo",39.619709,15.852603,bus,2,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6200,"Strada Provinciale 9, 18 - Stilo",38.47088,16.48092,bus,14,13,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6200,"Strada Provinciale 9, 18 - Stilo",38.47088,16.48092,bus,14,13,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6202,"Contrada Agliona, 195 - Grotteria",38.313796,16.29321,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6203,"Strada Provinciale 3, 37 - Melito di Porto Salvo",37.936915,15.789526,bus,11,11,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6204,"Via Scylletion, 49 - Borgia",38.809954,16.596733,bus,1,3,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6205,"Via Scylletion, 123 - Borgia",38.810016,16.596786,bus,1,3,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6204,"Via Scylletion, 49 - Borgia",38.809954,16.596733,bus,1,3,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6205,"Via Scylletion, 123 - Borgia",38.810016,16.596786,bus,1,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6206,"Strada Provinciale 92, 7 - Stignano",38.387107,16.476473,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6208,"Via dei Monti, 1C - Reggio di Calabria",38.173903,15.650253,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6209,Rione Bruschiato - Caulonia,38.382972,16.414434,bus,8,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,621,"Via Dante Alighieri, 14 - Marina di Gioiosa Ionica",38.300069,16.330449,bus,92,104,13
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6210,"Via della Repubblica, 13 - Bivongi",38.481238,16.452238,bus,14,13,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6211,"Via Principe Umberto, 23 - Bivongi",38.484105,16.452145,bus,11,10,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6212,"Via Principe Umberto, 2 - Bivongi",38.48388,16.451887,bus,13,12,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6213,Strada Provinciale 9 - Stilo,38.465762,16.49531,bus,15,14,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6214,Strada Provinciale 9 - Stilo,38.465611,16.495431,bus,18,17,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6215,"Corso Mazzini, 129A - Borgia",38.826968,16.510577,bus,2,6,6
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6216,"E90, 1 - Bova Marina",37.928362,15.9019,bus,16,15,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,621,"Via Dante Alighieri, 14 - Marina di Gioiosa Ionica",38.300069,16.330449,bus,92,104,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6210,"Via della Repubblica, 13 - Bivongi",38.481238,16.452238,bus,14,13,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6211,"Via Principe Umberto, 23 - Bivongi",38.484105,16.452145,bus,11,10,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6212,"Via Principe Umberto, 2 - Bivongi",38.48388,16.451887,bus,13,12,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6213,Strada Provinciale 9 - Stilo,38.465762,16.49531,bus,15,14,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6214,Strada Provinciale 9 - Stilo,38.465611,16.495431,bus,18,17,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6215,"Corso Mazzini, 129A - Borgia",38.826968,16.510577,bus,2,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6216,"E90, 1 - Bova Marina",37.928362,15.9019,bus,16,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6219,"Corso Umberto I, 79 - Bova Marina",37.930378,15.917708,bus,12,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,622,"Via Roma, 25 - Gioiosa Ionica",38.350988,16.288149,bus,8,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6221,"Corso Umberto I, 81 - Bova Marina",37.930277,15.916468,bus,9,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6222,Strada Statale 106 Jonica - Bova Marina,37.937169,15.915321,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6223,Corso Umberto I - Stazione Ferroviaria - Bova Marina,37.930519,15.924094,bus,25,22,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6226,"Via Sant'Elena, 105 - Bovalino",38.154764,16.187123,bus,31,32,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6230,"Via XXIV Maggio, 113 - Bovalino",38.150666,16.179002,bus,5,4,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6230,"Via XXIV Maggio, 113 - Bovalino",38.150666,16.179002,bus,5,4,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6232,Strada Statale 106 Jonica - Bovalino,38.147249,16.167992,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6233,"Corso Umberto I, 5 - Brancaleone",37.967802,16.104404,bus,7,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6235,"Via Ettaro, 47 - Brancaleone",37.972883,16.094569,bus,8,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6236,"Via A. Carteri, 2 - Brancaleone",37.975467,16.090611,bus,8,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6238,"Corso Umberto, 78 - Stazione Ferroviaria - Brancaleone Marina",37.965661,16.102799,bus,14,13,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6238,"Corso Umberto, 78 - Stazione Ferroviaria - Brancaleone Marina",37.965661,16.102799,bus,14,13,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6239,"Strada Provinciale 90, 60 - Caulonia",38.453719,16.389584,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6241,"Via Vallone B, 34 - Canolo",38.315425,16.201356,bus,6,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6242,"Strada Provinciale Nuova da Sant'Agata del Bianco, 93 - Caraffa del Bianco",38.094253,16.089143,bus,4,4,0
@@ -5738,12 +5738,12 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6246,"Via Provinciale Mari
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6248,"Via Vittorio Emanuele, 54 - Casignana",38.101187,16.089194,bus,8,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6249,"Via Vittorio Emanuele, 9 - Casignana",38.099191,16.090768,bus,10,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,625,"Contrada Azzuria, 74 - Gerace",38.253922,16.211527,bus,5,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6251,"Viale Tommaso Campanella, 15 - Catanzaro",38.906068,16.578301,bus,11,13,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6253,"Via Nazionale, 6 - Catanzaro",38.821692,16.612163,bus,22,24,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6254,"Via Nazionale, 6 - Catanzaro",38.821222,16.610991,bus,25,28,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6251,"Viale Tommaso Campanella, 15 - Catanzaro",38.906068,16.578301,bus,11,13,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6253,"Via Nazionale, 6 - Catanzaro",38.821692,16.612163,bus,22,24,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6254,"Via Nazionale, 6 - Catanzaro",38.821222,16.610991,bus,25,28,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6255,"Via Gabriele Barrio, 49 - Catanzaro",38.905552,16.581905,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6256,"Viale Papa Pio X, 97 - Catanzaro",38.926773,16.58068,bus,1,3,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6257,"Viale Papa Pio X, 118-138 - Catanzaro",38.919985,16.583695,bus,1,3,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6256,"Viale Papa Pio X, 97 - Catanzaro",38.926773,16.58068,bus,1,3,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6257,"Viale Papa Pio X, 118-138 - Catanzaro",38.919985,16.583695,bus,1,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6258,"Via Francesco Acri, 13 - Catanzaro",38.910319,16.588718,bus,42,43,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6259,"Via Francesco Paglia, 4 - Catanzaro",38.919701,16.586342,bus,21,20,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,626,"Strada Statale 501, 14 - Mongiana",38.513706,16.319038,bus,3,4,0
@@ -5752,16 +5752,16 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6262,"Viale Lucrezia della
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6263,"Via Luigi Pascali, 27-29 - Catanzaro",38.915867,16.588607,bus,21,20,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6265,"Via Milelli, 52 - Catanzaro",38.907882,16.594062,bus,16,16,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6266,"Viale dei Normanni, 2 - Catanzaro",38.90759,16.593987,bus,12,13,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6267,"Via Nazionale, 17 - Caulonia",38.343994,16.466791,bus,50,49,5
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6268,"Via Nazionale, 17 - Caulonia",38.344038,16.4667,bus,62,64,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6267,"Via Nazionale, 17 - Caulonia",38.343994,16.466791,bus,50,49,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6268,"Via Nazionale, 17 - Caulonia",38.344038,16.4667,bus,62,64,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6269,"Via Tripoli, 14 - Caulonia",38.382591,16.410904,bus,6,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6270,"Rione Bruschiato, 17 - Caulonia",38.395439,16.414941,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6271,"Rione Bruschiato, 17 - Caulonia",38.39548,16.414849,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6272,Strada Provinciale 90 - Caulonia,38.408218,16.40751,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6274,"Via Tommaso Campanella, 14 - Caulonia",38.381774,16.408853,bus,11,11,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6275,"E90, 27 - Bovalino",38.133255,16.162049,bus,28,32,5
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6276,"E90, 27 - Bovalino",38.133677,16.162175,bus,28,29,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6278,Via Peripoli - Bivio Stazione Ferroviaria - Pensilina - Condofuri,37.928823,15.874735,bus,36,32,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6275,"E90, 27 - Bovalino",38.133255,16.162049,bus,28,32,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6276,"E90, 27 - Bovalino",38.133677,16.162175,bus,28,29,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6278,Via Peripoli - Bivio Stazione Ferroviaria - Pensilina - Condofuri,37.928823,15.874735,bus,36,32,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6279,"Contrada Agliona, 179 - Grotteria",38.312278,16.294837,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,628,"Via Diana, 4 - Bruzzano Zeffirio",38.025768,16.054878,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6280,"Contrada Zimbi, 78 - Guardavalle",38.55196,16.446842,bus,1,1,0
@@ -5784,12 +5784,12 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,63,Via Umberto Boccioni - 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,630,"Via Gorizia, 1 - Careri",38.185677,16.083086,bus,10,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6300,"Viale Vittorio Bachelet, 8 - Davoli",38.648249,16.487887,bus,21,21,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6303,"E90, 4 - Davoli",38.668402,16.546872,bus,39,31,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6305,"Viale Cassiodoro, 217-223 - Davoli",38.658757,16.546077,bus,29,23,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6305,"Viale Cassiodoro, 217-223 - Davoli",38.658757,16.546077,bus,29,23,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6306,"Viale XXV Aprile, 71-73 - Davoli",38.666778,16.536995,bus,10,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,631,Strada Provinciale 2 - Careri,38.187088,16.084093,bus,11,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6312,"Contrada Favaco, 7 - Stignano",38.360371,16.485406,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6313,"Contrada Favaco, 12 - Stignano",38.360245,16.485476,bus,3,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6314,"Via Giacomo Matteotti, 39 - Ferruzzano",38.0173,16.133552,bus,25,22,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6314,"Via Giacomo Matteotti, 39 - Ferruzzano",38.0173,16.133552,bus,25,22,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6315,"Via Focà , 53 - Caulonia",38.36331,16.461725,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6316,"Via Focà , 70 - Caulonia",38.363354,16.461782,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6317,"Via Castelvetere, 23a - Caulonia",38.371983,16.431712,bus,5,5,0
@@ -5797,28 +5797,28 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6318,"Via Provinciale Mari
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6319,"Via Castelvetere, 33 - Caulonia",38.367782,16.43922,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,632,"Via Camillo Benso Conte di Cavour, 14 - Careri",38.185429,16.085766,bus,10,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6320,"Via Castelvetere, 33 - Caulonia",38.367227,16.439542,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6321,Strada Statale 106 Jonica - Brancaleone,37.930771,16.067341,bus,24,20,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6321,Strada Statale 106 Jonica - Brancaleone,37.930771,16.067341,bus,24,20,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6322,"Via Nazionale Gallico, 166 - Reggio di Calabria",38.164587,15.654033,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6323,"Via Nazionale Gallico, 89 - Reggio di Calabria",38.164584,15.654121,bus,3,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6324,Strada Provinciale 141 - Stilo,38.464907,16.51161,bus,17,16,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6325,"Strada Provinciale 9, 14 - Stilo",38.464864,16.5115,bus,14,13,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6324,Strada Provinciale 141 - Stilo,38.464907,16.51161,bus,17,16,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6325,"Strada Provinciale 9, 14 - Stilo",38.464864,16.5115,bus,14,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6326,"Viale Europa, 35 - Catanzaro",38.858506,16.573257,bus,33,17,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6328,Strada Provinciale 141 - Guardavalle,38.499012,16.528467,bus,10,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6329,"Via Provinciale, 36 - Guardavalle",38.482712,16.577877,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,633,"Strada Comunale per Natile Vecchio, 19 - Careri",38.18836,16.051954,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6330,"Via Provinciale, 34 - Guardavalle",38.482661,16.577804,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6335,"Via Nazionale, 246 - Guardavalle",38.4803,16.578443,bus,41,29,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6335,"Via Nazionale, 246 - Guardavalle",38.4803,16.578443,bus,41,29,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6336,"Strada Provinciale 142, 11 - Guardavalle",38.505362,16.499602,bus,11,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6337,"Vico Vittorio Veneto, 52 - Isca sullo Ionio",38.600783,16.521128,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6338,Via Strada III - Isca sullo Ionio,38.603424,16.5558,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6339,Via Strada III - Isca sullo Ionio,38.603395,16.55577,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,634,Strada Statale 501 - Serra San Bruno,38.529105,16.320862,bus,3,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6340,"E90, 520 - Isca sullo Ionio",38.604187,16.557002,bus,42,30,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6340,"E90, 520 - Isca sullo Ionio",38.604187,16.557002,bus,42,30,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6341,"Strada Provinciale 3, 72 - Melito di Porto Salvo",37.964622,15.803742,bus,11,11,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6342,Aeroporto  Lamezia Terme - Lamezia Terme,38.910041,16.246548,bus,40,20,8
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6342,Aeroporto  Lamezia Terme - Lamezia Terme,38.910041,16.246548,bus,40,20,3
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6343,"Strada Provinciale 3, 20 - San Lorenzo",38.002176,15.818297,bus,8,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6344,"Via Nicola Trussardi, 1 - Motta San Giovanni",37.977456,15.661204,bus,19,18,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6345,"Via Peripoli, 149 - Condofuri",37.927359,15.866862,bus,11,10,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6344,"Via Nicola Trussardi, 1 - Motta San Giovanni",37.977456,15.661204,bus,19,18,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6345,"Via Peripoli, 149 - Condofuri",37.927359,15.866862,bus,11,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6346,Contrada Malvindi - Canolo,38.316811,16.18806,bus,4,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6348,"Strada Statale 106 Jonica, 380 - Squillace",38.792591,16.580265,bus,2,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6349,Strada Statale 106 Jonica - Santa Caterina dello Ionio,38.503926,16.576472,bus,2,2,0
@@ -5827,39 +5827,39 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6350,"Viale I Maggio, 87 -
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6351,"Corso Vittorio Emanuele, 114 - Locri",38.233687,16.263627,bus,10,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6352,"Strada Statale 106 Jonica, 70 - Locri",38.238334,16.268427,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6353,"Via Guglielmo Marconi, 72 - Locri",38.238722,16.268667,bus,20,24,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6355,"Via Giacomo Matteotti, 76 - Locri",38.239652,16.267487,bus,39,40,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6355,"Via Giacomo Matteotti, 76 - Locri",38.239652,16.267487,bus,39,40,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6356,"Via Cristoforo Colombo, 71 - Locri",38.227686,16.259003,bus,11,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6357,"Via Giacomo Matteotti, 160 - Locri",38.236602,16.264403,bus,29,32,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6359,"E90, 922 - Locri",38.234979,16.264927,bus,82,82,9
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6359,"E90, 922 - Locri",38.234979,16.264927,bus,82,82,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6360,"Via Giacomo Matteotti, 329 - Locri",38.228488,16.256459,bus,37,44,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6361,"Via Giacomo Matteotti, 408 - Locri",38.228704,16.256112,bus,53,58,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6362,"Via Margherita di Savoia, 60 - Locri",38.233503,16.264322,bus,7,9,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6364,"Via Carlo Maria, 48 - Marina di Gioiosa Ionica",38.300783,16.330535,bus,49,46,7
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6365,"Strada Provinciale 9, 23 - Monasterace",38.44669,16.534519,bus,16,15,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6364,"Via Carlo Maria, 48 - Marina di Gioiosa Ionica",38.300783,16.330535,bus,49,46,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6365,"Strada Provinciale 9, 23 - Monasterace",38.44669,16.534519,bus,16,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6366,Strada Statale 106 Jonica - Roccella Ionica,38.329327,16.427969,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6367,Strada Statale 106 Jonica - Roccella Ionica,38.329038,16.427457,bus,5,5,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6368,Via della Libertà  - Melito di Porto Salvo,37.921734,15.781352,bus,41,40,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6368,Via della Libertà  - Melito di Porto Salvo,37.921734,15.781352,bus,41,40,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6369,Via della Libertà  - Melito di Porto Salvo,37.921836,15.781435,bus,28,25,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,637,Passo Caracciolo_C - San Luca,38.138003,16.095875,bus,4,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6370,Strada Statale 106 Jonica - Melito di Porto Salvo,37.922703,15.788535,bus,12,11,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6371,Strada Statale 106 Jonica - Melito di Porto Salvo,37.922634,15.78848,bus,11,9,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6370,Strada Statale 106 Jonica - Melito di Porto Salvo,37.922703,15.788535,bus,12,11,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6371,Strada Statale 106 Jonica - Melito di Porto Salvo,37.922634,15.78848,bus,11,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6372,"Via Pallica, 59 - Melito di Porto Salvo",37.929943,15.790577,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6373,"Via Pallica, 40 - Melito di Porto Salvo",37.929905,15.790657,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6374,"Contrada Pantaleo, 90 - Siderno",38.29668,16.284139,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6375,"Vicolo Ferrovia, 4 - Monasterace",38.437378,16.575044,bus,72,69,8
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6376,"Strada Provinciale 9, 70 - Monasterace",38.434357,16.570112,bus,11,11,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6377,"Strada Provinciale 9, 9 - Monasterace",38.434128,16.570651,bus,9,9,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6375,"Vicolo Ferrovia, 4 - Monasterace",38.437378,16.575044,bus,72,69,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6376,"Strada Provinciale 9, 70 - Monasterace",38.434357,16.570112,bus,11,11,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6377,"Strada Provinciale 9, 9 - Monasterace",38.434128,16.570651,bus,9,9,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6378,"Via Madonna Dello Scoglio, 123 - Caulonia",38.386483,16.433392,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6379,"Via Madonna Dello Scoglio, 123 - Caulonia",38.386487,16.433468,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,638,"Strada Provinciale 72, 18 - Benestare",38.130887,16.124518,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6380,"Strada Provinciale 3, 55 - Melito di Porto Salvo",37.973171,15.804134,bus,11,11,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6381,"Via Nazionale, 121 - Palizzi",37.919024,15.986347,bus,28,23,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6382,"Via Nazionale, 121 - Palizzi",37.919113,15.986424,bus,15,13,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6381,"Via Nazionale, 121 - Palizzi",37.919024,15.986347,bus,28,23,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6382,"Via Nazionale, 121 - Palizzi",37.919113,15.986424,bus,15,13,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6383,"Via Manganello, 2 - Palizzi",37.966415,15.987788,bus,2,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6384,"Corso Italia, 24 - Palizzi",37.966443,15.987733,bus,2,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6385,"Via Antonio Altomonte, 10 - Palmi",38.365409,15.858686,bus,8,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6386,"Via Pardesca, 59 - Bianco",38.081438,16.1228,bus,14,18,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6387,"Strada Provinciale 9, 13 - Pazzano",38.475415,16.453113,bus,15,16,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6387,"Strada Provinciale 9, 13 - Pazzano",38.475415,16.453113,bus,15,16,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6388,Strada Provinciale 88 - Caulonia,38.400995,16.370514,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,639,Strada Comunale Crocefisso - San Luca,38.134987,16.103327,bus,7,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6390,"Via dei Monti Pettogallico, 609 - Reggio di Calabria",38.1872,15.698973,bus,1,1,0
@@ -5867,45 +5867,45 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6391,Strada Provinciale 88
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6392,"Strada Provinciale 3, 61 - San Lorenzo",38.013295,15.817249,bus,8,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6393,Strada Provinciale 23 - San Lorenzo,38.013297,15.817357,bus,11,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6394,"Strada Provinciale 3, 196 - San Lorenzo",37.978488,15.806003,bus,11,11,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6395,"Via Provinciale per Rosarno, 58 - San Ferdinando",38.481627,15.928928,bus,1,1,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6396,"Via Provinciale per Rosarno, 58 - San Ferdinando",38.481325,15.929173,bus,1,1,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6397,Porto di Gioia Tauro (Terminale MTC) - Gioia Tauro,38.468317,15.919409,bus,2,2,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6395,"Via Provinciale per Rosarno, 58 - San Ferdinando",38.481627,15.928928,bus,1,1,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6396,"Via Provinciale per Rosarno, 58 - San Ferdinando",38.481325,15.929173,bus,1,1,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6397,Porto di Gioia Tauro (Terminale MTC) - Gioia Tauro,38.468317,15.919409,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6398,"Contrada Vena, 11 - Sant'Ilario dello Ionio",38.210874,16.209424,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,64,Strada Provinciale 270 - San Marco Argentano,39.581407,16.126888,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,640,"Strada Provinciale 1 di Gioia Tauro e Locri, 13 - Canolo",38.293357,16.187959,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6400,"Strada Provinciale 3, 37 - San Lorenzo",37.981209,15.808098,bus,7,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6401,"Strada Provinciale 3, 19-33 - San Lorenzo",37.981188,15.808174,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6402,"Via Vallone Petrara, 37-39 - Reggio di Calabria",38.11425,15.659785,bus,44,44,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6403,"Viale Amendola, 8 - Reggio di Calabria",38.117484,15.654925,bus,14,14,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6402,"Via Vallone Petrara, 37-39 - Reggio di Calabria",38.11425,15.659785,bus,44,44,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6403,"Viale Amendola, 8 - Reggio di Calabria",38.117484,15.654925,bus,14,14,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6405,"Via Caprera, 8A - Reggio di Calabria",38.102788,15.636604,bus,5,5,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6406,"Via Missori, 39 - Reggio di Calabria",38.103485,15.636307,bus,51,52,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6406,"Via Missori, 39 - Reggio di Calabria",38.103485,15.636307,bus,51,52,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6407,"Via Kennedy, 94-102 - Rende",39.328724,16.244212,bus,13,8,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6409,"Strada Statale 106 Jonica, 21 - Riace",38.389106,16.528566,bus,32,30,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6409,"Strada Statale 106 Jonica, 21 - Riace",38.389106,16.528566,bus,32,30,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,641,"Strada Provinciale 1 di Gioia Tauro e Locri, 13 - Gerace",38.291411,16.187533,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6411,"Strada Provinciale 93, 10 - Riace",38.418434,16.480687,bus,9,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6412,"Strada Provinciale 93, 13 - Riace",38.418411,16.480853,bus,3,3,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6415,"Via Roma, 30 - Roccella Ionica",38.322418,16.406652,bus,44,43,5
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6415,"Via Roma, 30 - Roccella Ionica",38.322418,16.406652,bus,44,43,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6416,"Strada Statale 106 Jonica, 36 - Borgia",38.798403,16.587257,bus,19,15,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6417,"Strada Statale 106 Jonica, 36 - Borgia",38.798681,16.587357,bus,18,19,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6418,"Strada Statale 106 Jonica, 35 - Borgia",38.811384,16.600558,bus,43,34,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6419,Strada Provinciale 5 - Rosarno,38.471626,16.002942,bus,11,12,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6418,"Strada Statale 106 Jonica, 35 - Borgia",38.811384,16.600558,bus,43,34,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6419,Strada Provinciale 5 - Rosarno,38.471626,16.002942,bus,11,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,642,"Strada Provinciale 2dir, 13a - Bovalino",38.145069,16.146661,bus,15,16,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6420,"Strada Statale 106 Jonica, 86-90 - Sant'Andrea Apostolo dello Ionio",38.620071,16.552916,bus,87,72,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6421,"Via Nazionale, 27 - Santa Caterina dello Ionio",38.530426,16.570548,bus,41,30,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6420,"Strada Statale 106 Jonica, 86-90 - Sant'Andrea Apostolo dello Ionio",38.620071,16.552916,bus,87,72,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6421,"Via Nazionale, 27 - Santa Caterina dello Ionio",38.530426,16.570548,bus,41,30,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6422,"Via Roma, 48 - Santa Caterina dello Ionio",38.533617,16.521156,bus,9,11,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6423,Strada Statale 106 Jonica - Sant'Ilario dello Ionio,38.197668,16.228001,bus,43,43,5
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6423,Strada Statale 106 Jonica - Sant'Ilario dello Ionio,38.197668,16.228001,bus,43,43,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6424,"Viale Magna Grecia, 15 - Bova Marina",37.924431,15.948407,bus,7,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6425,Via Armerì - Montebello Ionico,37.941748,15.713308,bus,7,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6427,"Strada Provinciale 3, 75 - San Lorenzo",37.998898,15.818314,bus,9,9,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6428,"Via S. Leonardo, 2 - Melito di Porto Salvo",37.922136,15.763534,bus,22,22,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6428,"Via S. Leonardo, 2 - Melito di Porto Salvo",37.922136,15.763534,bus,22,22,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6429,"Via Salto la Vecchia, 180 - San Lorenzo",37.921886,15.833912,bus,20,18,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6430,Via Calatur - Caulonia,38.415588,16.37518,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6431,"Strada Provinciale 75, 511 - Ardore",38.205811,16.151962,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6432,"Strada Provinciale 75, 21 - Ardore",38.201989,16.146698,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6433,"Strada Comunale Ammendolara, 43 - San Lorenzo",37.987984,15.839841,bus,4,5,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6434,"Viale Stazione, 2 - San Sostene",38.651275,16.547463,bus,48,35,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6434,"Viale Stazione, 2 - San Sostene",38.651275,16.547463,bus,48,35,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6435,"Via San Sebastiano, 57 - San Sostene",38.63941,16.484958,bus,10,9,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6436,"Viale Cassiodoro, 88 - Catanzaro",38.869415,16.60693,bus,23,27,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6436,"Viale Cassiodoro, 88 - Catanzaro",38.869415,16.60693,bus,23,27,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6437,"Contrada Santa Maria, 196 - San Lorenzo",38.031664,15.846988,bus,6,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6439,"Corso Umberto I, 40 - Sant'Ilario dello Ionio",38.217912,16.196304,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6440,"Via San Trada, 19 - Satriano",38.662946,16.475098,bus,10,12,0
@@ -5926,23 +5926,23 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6453,"Strada Provinciale p
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6454,"Corso Giuseppe Garibaldi, 175 - Siderno",38.266732,16.293548,bus,2,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6455,"Strada Statale 106 Jonica, 272 - Siderno",38.28896,16.316833,bus,33,41,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6456,"Strada Statale 106 Jonica, 272 - Siderno",38.288834,16.316599,bus,35,39,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6457,"Corso Giuseppe Garibaldi, 22 - Siderno",38.272823,16.3009,bus,56,60,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6457,"Corso Giuseppe Garibaldi, 22 - Siderno",38.272823,16.3009,bus,56,60,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6458,"E90, 5 - Siderno",38.263642,16.28975,bus,60,64,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6459,"Via Cesare Battisti, 81-83 - Siderno",38.269336,16.297698,bus,21,21,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,646,"Via Roma, 57 - Plati",38.219807,16.047396,bus,7,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6460,Piazza Oreste Storace - Siderno,38.274666,16.29613,bus,33,34,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6460,Piazza Oreste Storace - Siderno,38.274666,16.29613,bus,33,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6461,"Via Santa Caterina, 81 - Siderno",38.290091,16.269054,bus,5,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6462,"Via Santa Caterina, 70 - Siderno",38.290154,16.269006,bus,5,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6463,"Via Trento e Trieste, 100 - Soverato",38.685579,16.548323,bus,129,110,4
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6464,"Strada Statale 106 Jonica, 16-24 - Palizzi",37.924586,16.037998,bus,23,19,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6463,"Via Trento e Trieste, 100 - Soverato",38.685579,16.548323,bus,129,110,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6464,"Strada Statale 106 Jonica, 16-24 - Palizzi",37.924586,16.037998,bus,23,19,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6465,"Strada Statale 106 Jonica, 40-54 - Squillace",38.781206,16.569893,bus,34,28,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6466,"Strada Statale 106 Jonica, 3 - Squillace",38.778924,16.567587,bus,43,34,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6466,"Strada Statale 106 Jonica, 3 - Squillace",38.778924,16.567587,bus,43,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6467,"Strada Provinciale Saiti, 22 - Staiti",37.999745,16.033656,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6468,Strada Provinciale 98 - Stignano,38.420192,16.469509,bus,4,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6469,"Strada Provinciale 94, 6 - Stignano",38.420169,16.469592,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,647,Strada Provinciale 2 - Plati,38.207142,16.061604,bus,7,8,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6470,"Strada Provinciale 9, 8 - Stilo",38.477313,16.468852,bus,17,18,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6471,"Strada Provinciale 9, 8 - Stilo",38.477362,16.468782,bus,17,18,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6470,"Strada Provinciale 9, 8 - Stilo",38.477313,16.468852,bus,17,18,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6471,"Strada Provinciale 9, 8 - Stilo",38.477362,16.468782,bus,17,18,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6472,Via Aspromonte - Caulonia,38.412128,16.398665,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6474,"Via Imperio Superiore, 147 - Calanna",38.196716,15.718223,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6476,"Via Nazario Sauro, 8 - Reggio di Calabria",38.189218,15.676284,bus,1,1,0
@@ -5951,22 +5951,22 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6479,Via Madonna Dello Sco
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,648,"Via Tre Ponti, 22 - Bovalino",38.159199,16.165237,bus,5,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6480,Via Madonna Dello Scoglio - Caulonia,38.396752,16.419856,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6481,Via III Gennaio - Roghudi,37.925669,15.767227,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6483,Strada Statale 106 Jonica - Bovalino,38.147392,16.16813,bus,18,17,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6483,Strada Statale 106 Jonica - Bovalino,38.147392,16.16813,bus,18,17,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6484,Contrada Colture - Stignano,38.387116,16.47656,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,6485,"Contrada Lembo, 171 - Melito di Porto Salvo",37.922064,15.763536,bus,11,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,649,Portello_D - Placanica,38.438953,16.424374,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,65,"Strada Provinciale 263, 45 - Belvedere Marittimo",39.611319,15.879971,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,650,"Corso Roma, 14 - Portigliola",38.227852,16.202179,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,651,"Via Ugo Foscolo, 100 - Bovalino",38.163036,16.162864,bus,5,6,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,653,Salerno-Reggio Calabria - Reggio di Calabria,38.118581,15.649796,bus,49,48,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,654,"Via Candeloro, 13 - Reggio di Calabria",38.120864,15.649776,bus,18,17,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,655,Viale Italo Falcomatà  - Reggio di Calabria,38.11462,15.65008,bus,41,41,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,656,"Via Tenente Carella, 4 - Roccella Ionica",38.322483,16.406699,bus,64,65,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,653,Salerno-Reggio Calabria - Reggio di Calabria,38.118581,15.649796,bus,49,48,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,654,"Via Candeloro, 13 - Reggio di Calabria",38.120864,15.649776,bus,18,17,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,655,Viale Italo Falcomatà  - Reggio di Calabria,38.11462,15.65008,bus,41,41,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,656,"Via Tenente Carella, 4 - Roccella Ionica",38.322483,16.406699,bus,64,65,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,657,Strada Provinciale Condofuri Superiore - Condofuri,37.973705,15.889539,bus,5,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,658,"Contrada Armerà , 25 - Benestare",38.16238,16.135276,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,659,"Via Carlo Ruffo, 115 - Condofuri",37.959898,15.887473,bus,7,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,66,"Strada Provinciale 270, 146 - San Marco Argentano",39.583753,16.120348,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,660,Strada Statale 106 Jonica - Sant'Ilario dello Ionio,38.197929,16.228098,bus,43,46,5
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,660,Strada Statale 106 Jonica - Sant'Ilario dello Ionio,38.197929,16.228098,bus,43,46,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,661,"Corso Corrado Alvaro, 147 - San Luca",38.146599,16.068163,bus,7,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,662,"Corso Corrado Alvaro, 72 - San Luca",38.146995,16.064801,bus,4,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,663,"Corso Corrado Alvaro, 118 - San Luca",38.147335,16.066376,bus,4,8,0
@@ -5985,11 +5985,11 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,676,"Strada Provinciale 2d
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,677,Strada Provinciale 2dir - Benestare,38.164544,16.11991,bus,11,12,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,678,"Corso Umberto I, 1 - Serra San Bruno",38.576668,16.329932,bus,4,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,68,Strada Provinciale 270 - San Marco Argentano,39.579133,16.133714,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,680,"Via Ionio, 96 - Siderno",38.262842,16.290845,bus,64,72,1
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,681,"Via Portosalvo, 1 - Siderno",38.26659,16.295749,bus,80,85,10
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,684,"Corso Giuseppe Garibaldi, 120 - Siderno",38.269562,16.296979,bus,83,85,8
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,680,"Via Ionio, 96 - Siderno",38.262842,16.290845,bus,64,72,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,681,"Via Portosalvo, 1 - Siderno",38.26659,16.295749,bus,80,85,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,684,"Corso Giuseppe Garibaldi, 120 - Siderno",38.269562,16.296979,bus,83,85,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,685,"Corso Vittorio Emanuele, 18 - Siderno",38.2714,16.301325,bus,45,51,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,686,"E90, 51 - Palizzi",37.924696,16.038384,bus,14,13,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,686,"E90, 51 - Palizzi",37.924696,16.038384,bus,14,13,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,687,"Via Cesare Battisti, 5 - Placanica",38.441848,16.434394,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,688,Tre Arie_C - Antonimina,38.278385,16.16311,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,689,Strada Statale 106 Jonica - Roccella Ionica,38.332653,16.437071,bus,3,4,0
@@ -6004,9 +6004,9 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,698,Via Amendolea - Condof
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,699,Anconi_C - Careri,38.16371,16.110666,bus,2,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,7,Via Fuscaldo - Fuscaldo,39.412309,16.014534,bus,2,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,70,"Strada Provinciale 270, 146 - San Marco Argentano",39.587897,16.113797,bus,4,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,700,"SS 106 E 90, Incrocio Via Stazione - Africo",38.053285,16.139345,bus,27,24,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,700,"SS 106 E 90, Incrocio Via Stazione - Africo",38.053285,16.139345,bus,27,24,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,702,"Via Roma, 100 - Agnana Calabra",38.302009,16.227617,bus,5,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,704,"Via Parigi, 26 - Melicucco",38.430889,16.06108,bus,13,13,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,704,"Via Parigi, 26 - Melicucco",38.430889,16.06108,bus,13,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,705,Strada Comunale Contrada Gioppo e Lauro - Plati,38.211936,16.105329,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,706,"Largo Immacolata, 73 - Ardore",38.191502,16.168546,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,707,"E90, 127 - Ardore",38.181063,16.212307,bus,3,3,0
@@ -6019,18 +6019,18 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,717,"Via Marasà , 2 - Ar
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,72,Strada Provinciale 263 - Belvedere Marittimo,39.612952,15.861569,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,720,"Via Baraccamento, 44 - Calanna",38.196765,15.718322,bus,5,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,722,"Via Rione Cacia, 126 - Cimina",38.24221,16.141673,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,723,"Via Stazione, 38 - Rosarno",38.489482,15.970494,bus,6,10,10
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,725,Avenue Cassiodorus - Catanzaro,38.869808,16.606861,bus,20,22,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,726,Strada Statale 106 Jonica - Montepaone,38.728377,16.537569,bus,39,31,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,723,"Via Stazione, 38 - Rosarno",38.489482,15.970494,bus,6,10,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,725,Avenue Cassiodorus - Catanzaro,38.869808,16.606861,bus,20,22,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,726,Strada Statale 106 Jonica - Montepaone,38.728377,16.537569,bus,39,31,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,727,Strada Statale 106 Jonica - Montepaone,38.707645,16.531015,bus,33,27,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,728,"Viale Italia, 10 - Villa San Giovanni",38.216863,15.634806,bus,20,19,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,73,"Strada Provinciale 94, 5 - San Marco Argentano",39.561048,16.12542,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,734,"Contrada Dragoni Inferiore, 273A - Grotteria",38.319821,16.28961,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,739,"Via Nazionale Archi, 73 - Reggio di Calabria",38.148454,15.660336,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,74,Via Nazionale - Bolano - Villa San Giovanni,38.21164,15.636972,bus,5,9,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,742,"Via della Repubblica, 13 - Bivongi",38.481299,16.452281,bus,13,13,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,742,"Via della Repubblica, 13 - Bivongi",38.481299,16.452281,bus,13,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,743,"Via Galileo Galilei, 2 - Ardore",38.204623,16.17485,bus,5,5,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,745,"E90, 1 - Bova Marina",37.928245,15.901693,bus,15,13,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,745,"E90, 1 - Bova Marina",37.928245,15.901693,bus,15,13,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,747,Strada Provinciale Bova Marina Bova - Bova Marina,37.940949,15.942956,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,749,"Via IV Novembre, 3 - Bova",37.994137,15.932961,bus,4,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,75,"Via Nazionale Archi, 7B - Reggio di Calabria",38.150863,15.660992,bus,5,9,0
@@ -6041,8 +6041,8 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,759,Contrada Malvindi - Ca
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,76,Strada Statale 18 Tirrena Inferiore - Bagnara Calabra,38.280538,15.79847,bus,12,23,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,760,"E90, 122 - Motta San Giovanni",37.97726,15.661181,bus,13,13,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,761,"Via Cosimo Carlino, 2 - Siderno",38.292241,16.254926,bus,5,4,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,766,"Viale Papa Pio X, 204 - Catanzaro",38.926802,16.580771,bus,1,3,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,767,"Viale Papa Pio X, 146 - Catanzaro",38.920461,16.583267,bus,5,7,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,766,"Viale Papa Pio X, 204 - Catanzaro",38.926802,16.580771,bus,1,3,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,767,"Viale Papa Pio X, 146 - Catanzaro",38.920461,16.583267,bus,5,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,769,"Via Francesco Paglia, 4 - Catanzaro",38.91948,16.586105,bus,23,23,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,77,"Corso G. Garibaldi, 202 - Bagnara Calabra",38.282615,15.799374,bus,12,23,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,770,"Via Antonino Panella, 3 - Catanzaro",38.916301,16.584234,bus,25,25,0
@@ -6052,7 +6052,7 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,775,Via Vincenzo Niutta - 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,777,"Via Tripoli, 14 - Caulonia",38.382592,16.410992,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,779,"Strada Provinciale 9, 5 - Pazzano",38.476072,16.396484,bus,1,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,78,"Strada Provinciale 2, 22 - Bagnara Calabra",38.277216,15.837786,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,780,"Piazza 4 Novembre, 42 - Pazzano",38.475466,16.453006,bus,17,18,1
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,780,"Piazza 4 Novembre, 42 - Pazzano",38.475466,16.453006,bus,17,18,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,781,Contrada Sena_C - Cimina,38.23938,16.158208,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,784,Strada Statale 106 Jonica - Santa Caterina dello Ionio,38.503911,16.576373,bus,4,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,788,Via Gallipari - Badolato,38.590344,16.56228,bus,4,3,0
@@ -6066,11 +6066,11 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,798,"Viale XXV Aprile, 48 
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8,"Strada Statale 18 Tirrena Inferiore, 11 - Acquappesa",39.482178,15.959497,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,80,"Corso G. Garibaldi, 83 - Bagnara Calabra",38.285975,15.803512,bus,19,21,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,800,"Contrada Carusetta, 52 - Siderno",38.286109,16.257097,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,801,"Via Provinciale, 121 - Staletti",38.761681,16.568418,bus,43,34,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,801,"Via Provinciale, 121 - Staletti",38.761681,16.568418,bus,43,34,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,806,"Viale Cassiodoro,16 - Davoli",38.668419,16.547043,bus,48,42,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,807,"Viale Cassiodoro, 217 - Davoli",38.658779,16.5462,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8091,"Via Nazionale Archi, 5 - Reggio di Calabria",38.15133,15.66109,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8098,"Via Nazionale Gallico, 66 - Reggio di Calabria",38.16826,15.65262,bus,3,6,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8091,"Via Nazionale Archi, 5 - Reggio di Calabria",38.15133,15.66109,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8098,"Via Nazionale Gallico, 66 - Reggio di Calabria",38.16826,15.65262,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,81,"Viale Filippo Turati, 4 - Bagnara Calabra",38.288205,15.803588,bus,12,22,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,810,"Via Tommaso Campanella, 14 - Caulonia",38.381824,16.408801,bus,4,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,811,"Contrada Agliona, 179 - Grotteria",38.312097,16.294775,bus,1,1,0
@@ -6093,18 +6093,18 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,832,"Via Focà , 53 - Cau
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,833,"E90, 61 - Motta San Giovanni",37.9817,15.656708,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,835,"Contrada Chiusa, 1 - Canolo",38.310223,16.212533,bus,5,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,837,"Via Campanile, 10 - San Lorenzo",38.011006,15.833155,bus,11,12,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8380,"Via Trapani Lombardo, 35-67 - Reggio di Calabria",38.17177,15.66362,bus,3,6,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8380,"Via Trapani Lombardo, 35-67 - Reggio di Calabria",38.17177,15.66362,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,839,"Viale del mare, 166 - Isca sullo Ionio",38.603296,16.557494,bus,33,28,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,84,"Strada Statale 18 Tirrena Inferiore, 9 - Seminara",38.310976,15.845529,bus,1,1,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,840,"Via Giordano A., 104 - Guardavalle",38.505369,16.499322,bus,10,10,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8400,"Strada Provinciale 3, 25 - Santo Stefano in Aspromonte",38.16742,15.83631,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8401,"Traversa 1á´¼ Via Nazionale, 18 - Santo Stefano in Aspromonte",38.17447,15.79845,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8402,"Corso Garibaldi, 62 - Santo Stefano in Aspromonte",38.16853,15.78976,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8403,Strada Provinciale 7 - Santo Stefano in Aspromonte,38.1672,15.77715,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8404,"Strada Provinciale 7, 54 - Sant'Alessio in Aspromonte",38.1729,15.75836,bus,2,5,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8405,"Strada Provinciale 7, 17 - Laganadi",38.16989,15.73678,bus,2,5,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8406,"Strada Provinciale 7, 17 - Laganadi",38.17071,15.73315,bus,2,5,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8407,"Strada Provinciale 7, 22 - Calanna",38.17417,15.72268,bus,2,5,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8400,"Strada Provinciale 3, 25 - Santo Stefano in Aspromonte",38.16742,15.83631,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8401,"Traversa 1á´¼ Via Nazionale, 18 - Santo Stefano in Aspromonte",38.17447,15.79845,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8402,"Corso Garibaldi, 62 - Santo Stefano in Aspromonte",38.16853,15.78976,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8403,Strada Provinciale 7 - Santo Stefano in Aspromonte,38.1672,15.77715,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8404,"Strada Provinciale 7, 54 - Sant'Alessio in Aspromonte",38.1729,15.75836,bus,2,5,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8405,"Strada Provinciale 7, 17 - Laganadi",38.16989,15.73678,bus,2,5,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8406,"Strada Provinciale 7, 17 - Laganadi",38.17071,15.73315,bus,2,5,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8407,"Strada Provinciale 7, 22 - Calanna",38.17417,15.72268,bus,2,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8417,"Rione San Sperato, 77-81 - Reggio di Calabria",38.09756,15.67232,bus,4,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8420,"Rione San Sperato, 21 - Reggio di Calabria",38.09633,15.66656,bus,4,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8422,"Rione San Sperato, 7 - Reggio di Calabria",38.09571,15.66315,bus,4,7,0
@@ -6113,13 +6113,13 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8426,"Via Reggio Modena, 5
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8427,"Via del Seminario, 8 - Reggio di Calabria",38.09453,15.65068,bus,4,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8430,"Viale Europa, 13 - Reggio di Calabria",38.09945,15.64838,bus,4,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8431,"Viale Pio XI, 57 - Reggio di Calabria",38.1002,15.64536,bus,4,7,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8462,"Via Domenico Romeo, 13 - Reggio di Calabria",38.11428,15.65204,bus,3,6,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8462,"Via Domenico Romeo, 13 - Reggio di Calabria",38.11428,15.65204,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,848,Via Veneto - Caulonia,38.425863,16.385877,bus,3,3,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,85,"Rione Cacilì, 3 - Bagnara Calabra",38.293864,15.811039,bus,16,20,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,852,"Strada Statale 106 Jonica, 19 - Riace",38.388903,16.528142,bus,34,30,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,852,"Strada Statale 106 Jonica, 19 - Riace",38.388903,16.528142,bus,34,30,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,853,"Via Lacco, 93 - Melito di Porto Salvo",37.96467,15.803705,bus,11,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8558,"Via Argine Destro Calopinace, 1H - Reggio di Calabria",38.10141,15.6362,bus,4,7,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8559,"Corso Giuseppe Garibaldi, 585 - Reggio di Calabria",38.10292,15.63758,bus,14,25,6
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8559,"Corso Giuseppe Garibaldi, 585 - Reggio di Calabria",38.10292,15.63758,bus,14,25,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,856,"Via Mannella, 9 - Calanna",38.184892,15.724152,bus,6,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8587,Via Zerba - Reggio di Calabria,38.09733,15.67493,bus,4,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8588,"Via Comunale San Lorenzello, 62 - Reggio di Calabria",38.08876,15.69879,bus,4,7,0
@@ -6132,27 +6132,27 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,865,"Via Nazionale, 55 - M
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,868,"Strada Provinciale 9, 5 - Stilo",38.483534,16.378125,bus,2,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,869,Strada Provinciale 88 - Caulonia,38.4011,16.370637,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,87,"Strada Provinciale 3, 4d - Sant'Eufemia d'Aspromonte",38.201833,15.847371,bus,1,0,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8711,"Strada Provinciale 3, 599 - Santo Stefano in Aspromonte",38.16734,15.83618,bus,2,5,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8712,"Traversa 1á´¼ Via Nazionale, 21 - Santo Stefano in Aspromonte",38.1745,15.79875,bus,2,5,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8713,"Corso Garibaldi, 60 - Santo Stefano in Aspromonte",38.16865,15.78971,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8714,Strada Provinciale 7 - Santo Stefano in Aspromonte,38.1673,15.777,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8715,"Strada Provinciale 7, 42 - Sant'Alessio in Aspromonte",38.17254,15.7579,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8716,"Strada Provinciale 7, 22 - Calanna",38.17426,15.72254,bus,3,6,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8711,"Strada Provinciale 3, 599 - Santo Stefano in Aspromonte",38.16734,15.83618,bus,2,5,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8712,"Traversa 1á´¼ Via Nazionale, 21 - Santo Stefano in Aspromonte",38.1745,15.79875,bus,2,5,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8713,"Corso Garibaldi, 60 - Santo Stefano in Aspromonte",38.16865,15.78971,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8714,Strada Provinciale 7 - Santo Stefano in Aspromonte,38.1673,15.777,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8715,"Strada Provinciale 7, 42 - Sant'Alessio in Aspromonte",38.17254,15.7579,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8716,"Strada Provinciale 7, 22 - Calanna",38.17426,15.72254,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,873,Strada Provinciale 88 - Caulonia,38.405428,16.367223,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8743,"Via Nazionale Gallico, 82 - Reggio di Calabria",38.16821,15.65272,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,875,Strada Provinciale 5 - Rosarno,38.470441,16.004758,bus,17,18,8
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8743,"Via Nazionale Gallico, 82 - Reggio di Calabria",38.16821,15.65272,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,875,Strada Provinciale 5 - Rosarno,38.470441,16.004758,bus,17,18,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,876,"Via Idomineo, 15 - Sant'Ilario dello Ionio",38.211477,16.194739,bus,5,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,878,"Strada Provinciale 3, 29 - Melito di Porto Salvo",37.936986,15.789415,bus,11,11,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,879,"Via Nazionale Bolano, 473 - Reggio di Calabria",38.173845,15.650173,bus,3,4,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,88,"Via Nazionale 18 Ceramida, 12 - Bagnara Calabra",38.297453,15.83112,bus,6,13,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,881,Via Ravagnese Inferiore - Reggio di Calabria,38.074088,15.65396,bus,14,14,4
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,881,Via Ravagnese Inferiore - Reggio di Calabria,38.074088,15.65396,bus,14,14,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,887,"Via Vittorio Emanuele II, 52 - San Lorenzo",37.987045,15.813271,bus,16,16,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,89,Strada Statale 18 Tirrena Inferiore - Palmi,38.333618,15.84776,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,890,"Via Risorgimento, 26 - Borgia",38.810875,16.600321,bus,33,27,2
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8925,"Via Trapani Lombardo, 28 - Reggio di Calabria",38.17173,15.66347,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8943,"Via Giuseppe De Nava, 19 - Reggio di Calabria",38.12028,15.65361,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8944,"Via Giuseppe De Nava, 96 - Reggio di Calabria",38.11614,15.65193,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8945,"Via Nazionale Archi, 7B - Reggio di Calabria",38.15093,15.66101,bus,3,6,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8925,"Via Trapani Lombardo, 28 - Reggio di Calabria",38.17173,15.66347,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8943,"Via Giuseppe De Nava, 19 - Reggio di Calabria",38.12028,15.65361,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8944,"Via Giuseppe De Nava, 96 - Reggio di Calabria",38.11614,15.65193,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8945,"Via Nazionale Archi, 7B - Reggio di Calabria",38.15093,15.66101,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,895,"Via Nazionale, SS 106 - San Sostene",38.65124,16.547572,bus,41,36,2
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,896,"Via Castello, 9 - Monasterace",38.453289,16.554591,bus,2,2,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,8961,"Viale Europa, 13 - Reggio di Calabria",38.09938,15.64832,bus,4,6,0
@@ -6200,16 +6200,16 @@ mdb-2668,Centrale Operativa REgionale (CORE) Calabria,92,"Via Cavour, 15-21 - Vi
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9242,"Via Argine Sinistro Calopinace, 242 - Reggio di Calabria",38.10112,15.63589,bus,4,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,930,Via Calvizzano - Plati,38.23225,16.101716,bus,7,7,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,931,"Contrada Marcinà  Inferiore, 51 - Grotteria",38.301376,16.310278,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,932,Strada Provinciale 5 - Mammola,38.359645,16.239003,bus,18,18,8
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,932,Strada Provinciale 5 - Mammola,38.359645,16.239003,bus,18,18,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,934,"Via Baraccamento, 17 - Calanna",38.201594,15.721769,bus,6,8,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,937,Via Calatur - Caulonia,38.41557,16.37524,bus,2,2,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9383,Viale Manfroce - Reggio di Calabria,38.12132,15.65444,bus,3,6,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9383,Viale Manfroce - Reggio di Calabria,38.12132,15.65444,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,94,"Via Nazionale Bolano, 132 - Reggio di Calabria",38.185471,15.64457,bus,6,10,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,942,"Corso Umberto I, 38 - Sant'Ilario dello Ionio",38.217875,16.196359,bus,5,5,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,943,"Strada Provinciale 9, 23 - Stilo",38.447137,16.534321,bus,17,16,2
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,943,"Strada Provinciale 9, 23 - Stilo",38.447137,16.534321,bus,17,16,1
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,944,"Contrada Agliona, 21 - Grotteria",38.313609,16.29317,bus,1,1,0
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9473,"Strada Provinciale 7, 17 - Laganadi",38.16994,15.73686,bus,3,6,3
-mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9474,"Strada Provinciale 7, 17 - Laganadi",38.1707,15.7332,bus,3,6,3
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9473,"Strada Provinciale 7, 17 - Laganadi",38.16994,15.73686,bus,3,6,0
+mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9474,"Strada Provinciale 7, 17 - Laganadi",38.1707,15.7332,bus,3,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,95,"Strada Statale 18 Tirrena Inferiore, 258-266 - Bagnara Calabra",38.302771,15.832453,bus,3,5,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9514,"Via Provinciale, 146 - Cardeto",38.08337,15.76251,bus,4,6,0
 mdb-2668,Centrale Operativa REgionale (CORE) Calabria,9515,"Via Milite Ignoto, 4 - Cardeto",38.08419,15.76321,bus,1,1,0
